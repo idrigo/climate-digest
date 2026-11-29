@@ -1,6 +1,6 @@
 {
-  "digest_date": "2026-11-28",
-  "metar": "DIGEST 280718Z NOV26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-11-29",
+  "metar": "DIGEST 290717Z NOV26 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
       "overview_html": "Copernicus reports <a href=\"https://en.mercopress.com/2026/11/27/earth-exceeds-2c-of-warming-for-seven-consecutive-days-for-the-first-time\" target=\"_blank\" rel=\"noopener\">seven consecutive days above 2°C</a> of warming from 18 to 24 November, a first. NOAA gives the El Niño about a <a href=\"https://latintimes.com/noaa-el-nino-2026-2027-latin-america-risks-601791\" target=\"_blank\" rel=\"noopener\">60% chance of becoming the strongest on record</a>. COP31 <a href=\"https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya\" target=\"_blank\" rel=\"noopener\">ended without a cover decision</a>, with talks resuming in Bonn in June.",
@@ -39,40 +39,68 @@
       "major_events": [
         {
           "name": "Southern Thailand monsoon rain",
-          "status": "Heavy rain warning, 14 provinces, 28 Nov",
-          "impact": "TMD flags flash-flood risk in Surat Thani and Nakhon Si Thammarat and rough seas in the lower Gulf. Floods earlier in the week affected nearly 12,000 people, mostly in Phatthalung."
+          "status": "Heavy rain warning, 15 provinces, 29 Nov",
+          "impact": "TMD expects a low-pressure cell over the lower South through 30 November. DDPM has 15 provinces on flood alert to 30 November; floods earlier in the week affected nearly 12,000 people in Phatthalung."
         },
         {
-          "name": "Thanksgiving storm aftermath, eastern US",
-          "status": "Exited; recovery and outages",
-          "impact": "More than 500,000 customers were still without power on Friday. Virginia declared a state of emergency; one death is under investigation on Staten Island."
+          "name": "Rockies and High Plains winter storm",
+          "status": "Warnings through Sat night; more snow Sunday",
+          "impact": "Up to 20 inches in the Wyoming, Colorado and Montana ranges, gusts to 65 mph, and high wind warnings on the Colorado plains and in the Texas Panhandle."
         },
         {
-          "name": "Western US mountain snow",
-          "status": "Winter storm warnings through Sat night",
-          "impact": "Colorado mountains expect 8-15 inches with gusts to 55 mph. An atmospheric river brings dense snow to the Cascades, northern Idaho and Montana, with another storm due Sunday."
+          "name": "Bulgaria snow and Black Sea gales",
+          "status": "Code red wind on coast, 29 Nov",
+          "impact": "Code orange for heavy snow in about a dozen districts including Sofia district, Plovdiv and Smolyan; code orange wind in three districts."
         },
         {
           "name": "Queensland severe storms",
           "status": "Severe storms possible through Sunday",
-          "impact": "BOM expects storms with heavy rain and damaging gusts moving from south-west to south-east Queensland, with the south-east most exposed on Sunday."
+          "impact": "BOM forecasts heavy rain and damaging gusts moving into south-east Queensland, with flood watches current over the weekend."
         }
       ],
-      "overview_html": "Southern Thailand faces another day of heavy rain, with the TMD <a href=\"https://thethaiger.com/hot-news/weather/thailand-weather-today-28-november-2026\" target=\"_blank\" rel=\"noopener\">warning 14 provinces</a> of flash-flood risk. On the US East Coast, <a href=\"https://washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm\" target=\"_blank\" rel=\"noopener\">more than 500,000 customers</a> were still without power on Friday after the Thanksgiving storm. Western mountains take the next system, with <a href=\"https://www.yahoo.com/news/weather-news/articles/winter-storm-warning-issued-15-095145657.html\" target=\"_blank\" rel=\"noopener\">up to 15 inches of snow</a> forecast for Colorado on Saturday. Queensland expects <a href=\"https://www.abc.net.au/news/2026-11-27/queensland-storms-rain-severe-weather-summer/107429386\" target=\"_blank\" rel=\"noopener\">severe storms through Sunday</a>. No tropical cyclones are active in the Atlantic or eastern Pacific.",
+      "overview_html": "Southern Thailand's rain warning widens to <a href=\"https://thethaiger.com/hot-news/weather/thailand-weather-today-29-november-2026\" target=\"_blank\" rel=\"noopener\">15 provinces</a> as a low moves into the lower South. A Rockies storm brings <a href=\"https://unofficialnetworks.com/2026/11/28/rockies-winter-storm-warnings-20-inches-snow/\" target=\"_blank\" rel=\"noopener\">up to 20 inches of snow</a> and 65 mph gusts to Wyoming, Colorado and Montana. Bulgaria has a <a href=\"https://sofiaglobe.com/2026/11/28/warning-of-dangerous-weather-in-bulgaria-on-november-29-because-of-forecast-heavy-snowfalls/\" target=\"_blank\" rel=\"noopener\">code red wind warning</a> on its Black Sea coast. Over half a million US customers were <a href=\"https://washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm\" target=\"_blank\" rel=\"noopener\">still without power</a> after the Thanksgiving storm on Friday. <a href=\"https://mb.com.ph/2026/11/28/lpa-exits-monitoring-domain-no-cyclone-near-parpagasa\" target=\"_blank\" rel=\"noopener\">PAGASA</a> reports no cyclone near the Philippines.",
       "items": [
         {
           "source": "The Thaiger",
-          "date": "2026-11-28",
-          "headline": "Thai Meteorological Department warns of heavy rain in 14 southern provinces",
-          "url": "https://thethaiger.com/hot-news/weather/thailand-weather-today-28-november-2026",
-          "summary": "The 5am bulletin puts the heaviest rain over Surat Thani and Nakhon Si Thammarat, with flash-flood risk in both. Residents near waterways and foothills are told to watch for overflows and landslides."
+          "date": "2026-11-29",
+          "headline": "Thai Meteorological Department widens heavy rain warning to 15 provinces",
+          "url": "https://thethaiger.com/hot-news/weather/thailand-weather-today-29-november-2026",
+          "summary": "Heavy rain is forecast for 15 provinces on 29 November, with the south still worst hit. A low-pressure cell is expected to move into the lower South through 30 November, keeping flash-flood and landslide risk high near waterways and foothills."
         },
         {
-          "source": "Nation Thailand",
+          "source": "Unofficial Networks",
           "date": "2026-11-28",
-          "headline": "Lower Gulf of Thailand seas turn rough as upper Thailand cools",
-          "url": "https://nationthailand.com/news/general/40074017",
-          "summary": "TMD paired the southern rain warning with rough-sea advice for the lower Gulf, while a cool air mass lowers temperatures over the north and northeast."
+          "headline": "Rockies winter storm warnings call for up to 20 inches of snow",
+          "url": "https://unofficialnetworks.com/2026/11/28/rockies-winter-storm-warnings-20-inches-snow/",
+          "summary": "NWS warnings cover ranges in Wyoming, Colorado and Montana, with gusts to 65 mph. Riverton expects 12-20 inches at higher elevations and Cheyenne 10-18 inches in the Sierra Madre and Snowy ranges."
+        },
+        {
+          "source": "Sofia Globe",
+          "date": "2026-11-28",
+          "headline": "Bulgaria issues code red wind warning for the Black Sea coast",
+          "url": "https://sofiaglobe.com/2026/11/28/warning-of-dangerous-weather-in-bulgaria-on-november-29-because-of-forecast-heavy-snowfalls/",
+          "summary": "The national weather service put about a dozen districts, including Plovdiv, Smolyan and Sofia district, under code orange for heavy snow on 29 November. The Black Sea coast is under the top code red level for dangerous winds."
+        },
+        {
+          "source": "14 News",
+          "date": "2026-11-28",
+          "headline": "Wind advisory and severe storm risk for the lower Ohio Valley on Sunday",
+          "url": "https://www.14news.com/2026/11/28/14-first-alert-weather-day-issued-sunday-november-29/",
+          "summary": "A wind advisory runs from 9am to midnight around Evansville. Strong to severe storms are possible from noon to 6pm, mainly south of the Ohio River in western Kentucky."
+        },
+        {
+          "source": "The Hans India",
+          "date": "2026-11-29",
+          "headline": "Chennai centre forecasts heavy rain in 10 Tamil Nadu districts",
+          "url": "https://www.thehansindia.com/tamilnadu/heavy-rain-likely-in-10-tn-districts-today-as-northeast-monsoon-intensifies-1146852",
+          "summary": "The Regional Meteorological Centre expects heavy rain with thunderstorms in districts including the Nilgiris, Coimbatore, Cuddalore and Kanniyakumari as the northeast monsoon strengthens. Moderate rain is likely in Chennai and Puducherry."
+        },
+        {
+          "source": "Manila Bulletin",
+          "date": "2026-11-28",
+          "headline": "PAGASA tracks no tropical cyclone near the Philippines",
+          "url": "https://mb.com.ph/2026/11/28/lpa-exits-monitoring-domain-no-cyclone-near-parpagasa",
+          "summary": "A low-pressure area left the monitoring domain and no gale warning is in effect over Philippine coastal waters."
         },
         {
           "source": "The Washington Post",
@@ -82,27 +110,6 @@
           "summary": "Outages and rain continued along the East Coast on Friday. Virginia Governor Abigail Spanberger declared a state of emergency to support recovery."
         },
         {
-          "source": "NBC News",
-          "date": "2026-11-27",
-          "headline": "Body recovered from a submerged vehicle on Staten Island after the storm",
-          "url": "https://www.nbcnews.com/news/us-news/much-country-thanksgiving-featured-nasty-weather-rcna611521",
-          "summary": "Police found a man's body after a vehicle was reported underwater near a coastal roadway on Thanksgiving. The cause of death was not immediately determined."
-        },
-        {
-          "source": "Yahoo News",
-          "date": "2026-11-27",
-          "headline": "Colorado mountains under winter storm warning for up to 15 inches of snow",
-          "url": "https://www.yahoo.com/news/weather-news/articles/winter-storm-warning-issued-15-095145657.html",
-          "summary": "The NWS warning runs from Friday evening through Saturday night, with 8-15 inches and gusts to 55 mph. Forecasters advise travelling on Friday or Sunday instead of Saturday."
-        },
-        {
-          "source": "OpenSnow",
-          "date": "2026-11-27",
-          "headline": "Atmospheric river carries dense snow from the Cascades into the Northern Rockies",
-          "url": "https://opensnow.com/dailysnow/usandcanada/post/45161",
-          "summary": "The storm brings snow to the Washington and Oregon Cascades, southeast British Columbia, northern Idaho and Montana through Saturday. In Bend, <a href=\"https://wisevoter.com/world/us/or/bend/2026/11/27/bend-rain-winds-return-weekend\" target=\"_blank\" rel=\"noopener\">another storm returns Sunday</a> after a brief Saturday break."
-        },
-        {
           "source": "Al Jazeera",
           "date": "2026-11-27",
           "headline": "Thanksgiving storms leave nearly a million US customers without power",
@@ -110,11 +117,11 @@
           "summary": "Outages across the East Coast neared one million customers, and more than 400 US flights were cancelled on the holiday."
         },
         {
-          "source": "ABC News (Australia)",
+          "source": "OpenSnow",
           "date": "2026-11-27",
-          "headline": "Severe storms forecast for Queensland through the weekend",
-          "url": "https://www.abc.net.au/news/2026-11-27/queensland-storms-rain-severe-weather-summer/107429386",
-          "summary": "The Bureau of Meteorology expects severe storms from Friday in south-west Queensland, spreading to the south-east by Sunday with heavy rain and damaging gusts. It also forecasts a hot, dry summer under El Niño."
+          "headline": "Atmospheric river carries dense snow from the Cascades into the Northern Rockies",
+          "url": "https://opensnow.com/dailysnow/usandcanada/post/45161",
+          "summary": "The storm brings snow to the Washington and Oregon Cascades, southeast British Columbia, northern Idaho and Montana through Saturday. In Bend, <a href=\"https://wisevoter.com/world/us/or/bend/2026/11/27/bend-rain-winds-return-weekend\" target=\"_blank\" rel=\"noopener\">another storm returns Sunday</a> after a brief Saturday break."
         }
       ]
     },
@@ -243,6 +250,12 @@
     },
     "industry": {
       "items": [
+        {
+          "date": "2026-11-27",
+          "title": "WMO approves WIS 2.0 technical rules and opens a first-mile data standard for review",
+          "body_html": "WMO's Infrastructure Commission <a href=\"https://wmo.int/media/news/wmo-members-strengthen-rules-behind-global-data-exchange\" target=\"_blank\" rel=\"noopener\">approved technical regulations for WIS 2.0</a>, now connecting 115 Members, and launched a six-month consultation on a First-mile Data Exchange Standard built with the HMEI industry body. The standard covers the link from sensors to national systems, so station and observation vendors can expect it in tender specs, with compliant equipment due in 2027.",
+          "source_html": "<a href=\"https://wmo.int/media/news/wmo-members-strengthen-rules-behind-global-data-exchange\">WMO</a>"
+        },
         {
           "date": "2026-11-27",
           "title": "Weatherstack moves sign-ups and billing onto the APILayer platform",
