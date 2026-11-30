@@ -1,9 +1,9 @@
 {
-  "digest_date": "2026-11-29",
-  "metar": "DIGEST 290717Z NOV26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-11-30",
+  "metar": "DIGEST 300720Z NOV26 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "Copernicus reports <a href=\"https://en.mercopress.com/2026/11/27/earth-exceeds-2c-of-warming-for-seven-consecutive-days-for-the-first-time\" target=\"_blank\" rel=\"noopener\">seven consecutive days above 2°C</a> of warming from 18 to 24 November, a first. NOAA gives the El Niño about a <a href=\"https://latintimes.com/noaa-el-nino-2026-2027-latin-america-risks-601791\" target=\"_blank\" rel=\"noopener\">60% chance of becoming the strongest on record</a>. COP31 <a href=\"https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya\" target=\"_blank\" rel=\"noopener\">ended without a cover decision</a>, with talks resuming in Bonn in June.",
+      "overview_html": "The hurricane season closes with <a href=\"https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic\" target=\"_blank\" rel=\"noopener\">10 Atlantic named storms and a record Pacific ACE</a>, which NOAA ties to El Niño. Copernicus data showed <a href=\"https://en.mercopress.com/2026/11/27/earth-exceeds-2c-of-warming-for-seven-consecutive-days-for-the-first-time\" target=\"_blank\" rel=\"noopener\">seven straight days above 2°C</a> of warming, and COP31 <a href=\"https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya\" target=\"_blank\" rel=\"noopener\">ended without a cover decision</a>.",
       "items": [
         {
           "source": "MercoPress",
@@ -11,6 +11,20 @@
           "headline": "Global temperature stays above 2°C for seven straight days, Copernicus says",
           "url": "https://en.mercopress.com/2026/11/27/earth-exceeds-2c-of-warming-for-seven-consecutive-days-for-the-first-time",
           "summary": "Copernicus data show 18-24 November each ran more than 2°C above the 1850-1900 average for the date, the first such run on record. Reports put the 23 November anomaly near 2.25°C; <a href=\"https://english.news.cn/20261127/5a6fb25b73cd44dd8d96286040ba9a25/c.html\" target=\"_blank\" rel=\"noopener\">Copernicus says</a> this is not a breach of the Paris long-term threshold."
+        },
+        {
+          "source": "Green Central Banking",
+          "date": "2026-11-25",
+          "headline": "Development banks announce finance side deals as COP31 deadlocks",
+          "url": "https://greencentralbanking.com/2026/11/25/cop-31-deadlock-side-deals-energy-finance-announced",
+          "summary": "Development banks and governments announced new climate finance initiatives outside the formal negotiations. Decisions on the just transition mechanism were deferred to 2027."
+        },
+        {
+          "source": "NOAA",
+          "date": "2026-11-24",
+          "headline": "NOAA says El Niño fueled a record Pacific season and a quiet Atlantic",
+          "url": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
+          "summary": "The Atlantic produced 10 named storms and one hurricane, with accumulated cyclone energy about 83% below the 1991-2020 normal. The eastern Pacific had 20 named storms and eight majors, and the central-eastern Pacific set an ACE record."
         },
         {
           "source": "Latin Times",
@@ -25,109 +39,102 @@
           "headline": "COP31 ends without a cover decision for the first time since 2009",
           "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
           "summary": "At least 32 countries rejected the final draft of the proposed Antalya Pact. Narrower texts on Article 2.1(c) and the Climate Finance Work Programme were adopted, along with a step to channel carbon-market revenue into the UN Adaptation Fund. None set a figure for tripling adaptation finance."
-        },
-        {
-          "source": "Green Central Banking",
-          "date": "2026-11-25",
-          "headline": "Development banks announce finance side deals as COP31 deadlocks",
-          "url": "https://greencentralbanking.com/2026/11/25/cop-31-deadlock-side-deals-energy-finance-announced",
-          "summary": "Development banks and governments announced new climate finance initiatives outside the formal negotiations. Decisions on the just transition mechanism were deferred to 2027."
         }
       ]
     },
     "weather": {
       "major_events": [
         {
-          "name": "Southern Thailand monsoon rain",
-          "status": "Heavy rain warning, 15 provinces, 29 Nov",
-          "impact": "TMD expects a low-pressure cell over the lower South through 30 November. DDPM has 15 provinces on flood alert to 30 November; floods earlier in the week affected nearly 12,000 people in Phatthalung."
+          "name": "Southern California atmospheric river",
+          "status": "WPC High Risk for LA area, peak Tue 1 Dec",
+          "impact": "NWS forecasts 2-10 inches of rain in 24 hours, with 1-2 in/hr rates and the most in the San Gabriel and San Bernardino mountains. Flood watches cover LA, Orange, Ventura and Santa Barbara counties; evacuation warnings are out for the Palisades, Hurst and Sunset burn scars."
         },
         {
-          "name": "Rockies and High Plains winter storm",
-          "status": "Warnings through Sat night; more snow Sunday",
-          "impact": "Up to 20 inches in the Wyoming, Colorado and Montana ranges, gusts to 65 mph, and high wind warnings on the Colorado plains and in the Texas Panhandle."
+          "name": "Storm Argos, Greece",
+          "status": "Final day 30 Nov, Crete on red alert",
+          "impact": "EMY red warnings moved from Epirus and the Ionian on 28 Nov to Attica on 29 Nov and Crete on 30 Nov. Winds reached force 10 in the Aegean; ferries were held at Piraeus, Rafina and Lavrio and schools closed in Attica."
         },
         {
-          "name": "Bulgaria snow and Black Sea gales",
-          "status": "Code red wind on coast, 29 Nov",
-          "impact": "Code orange for heavy snow in about a dozen districts including Sofia district, Plovdiv and Smolyan; code orange wind in three districts."
+          "name": "St. Johns River flood, Central Florida",
+          "status": "Record crests, flooding into January",
+          "impact": "Lake Monroe at Sanford reached a record of about 9 ft on 28-29 Nov against a 5.5 ft flood stage. At Cocoa the river broke its 1953 record and minor flooding is expected to last into January 2027."
         },
         {
-          "name": "Queensland severe storms",
-          "status": "Severe storms possible through Sunday",
-          "impact": "BOM forecasts heavy rain and damaging gusts moving into south-east Queensland, with flood watches current over the weekend."
+          "name": "Central Java floods and landslides",
+          "status": "4 dead, 2 missing (29 Nov)",
+          "impact": "Landslides in Banjarnegara killed four people and a river embankment breach in Cilacap flooded hundreds of homes. It follows deadly floods in Bali and West Java the previous week."
         }
       ],
-      "overview_html": "Southern Thailand's rain warning widens to <a href=\"https://thethaiger.com/hot-news/weather/thailand-weather-today-29-november-2026\" target=\"_blank\" rel=\"noopener\">15 provinces</a> as a low moves into the lower South. A Rockies storm brings <a href=\"https://unofficialnetworks.com/2026/11/28/rockies-winter-storm-warnings-20-inches-snow/\" target=\"_blank\" rel=\"noopener\">up to 20 inches of snow</a> and 65 mph gusts to Wyoming, Colorado and Montana. Bulgaria has a <a href=\"https://sofiaglobe.com/2026/11/28/warning-of-dangerous-weather-in-bulgaria-on-november-29-because-of-forecast-heavy-snowfalls/\" target=\"_blank\" rel=\"noopener\">code red wind warning</a> on its Black Sea coast. Over half a million US customers were <a href=\"https://washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm\" target=\"_blank\" rel=\"noopener\">still without power</a> after the Thanksgiving storm on Friday. <a href=\"https://mb.com.ph/2026/11/28/lpa-exits-monitoring-domain-no-cyclone-near-parpagasa\" target=\"_blank\" rel=\"noopener\">PAGASA</a> reports no cyclone near the Philippines.",
+      "overview_html": "The WPC has put Los Angeles at <a href=\"https://ktla.com/news/local-news/storm-upgraded-high-risk-of-heavy-rainfall-flash-floods-forecast-for-los-angeles/\" target=\"_blank\" rel=\"noopener\">High Risk of flash flooding</a> for Tuesday, with 2-10 inches of rain forecast and <a href=\"https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/\" target=\"_blank\" rel=\"noopener\">evacuation warnings for three burn scars</a>. Storm Argos ends in Greece with <a href=\"https://en.protothema.gr/2026/11/30/storm-argos-brings-gales-and-thunderstorms-on-its-final-day-after-flooding-fallen-trees-and-school-closures-the-10-areas-at-risk/\" target=\"_blank\" rel=\"noopener\">Crete on red alert</a> after three days of floods and ferry stoppages. In Florida the <a href=\"https://www.yahoo.com/news/weather-news/articles/st-johns-river-smashes-73-184614628.html\" target=\"_blank\" rel=\"noopener\">St. Johns River set record crests</a> and will stay in flood into January, and <a href=\"https://malaymail.com/news/world/2026/11/29/four-dead-two-missing-as-rains-trigger-landslides-and-floods-in-indonesias-central-java/245260\" target=\"_blank\" rel=\"noopener\">landslides killed four in Central Java</a>.",
       "items": [
+        {
+          "source": "KTLA",
+          "date": "2026-11-29",
+          "headline": "WPC puts Los Angeles at High Risk of flash flooding for Tuesday",
+          "url": "https://ktla.com/news/local-news/storm-upgraded-high-risk-of-heavy-rainfall-flash-floods-forecast-for-los-angeles/",
+          "summary": "The NWS now forecasts 2-10 inches of rain across the LA area within 24 hours, with the heaviest rain Monday night into Tuesday. Flood watches cover Los Angeles, Orange, Ventura and Santa Barbara counties."
+        },
+        {
+          "source": "ABC7 Los Angeles",
+          "date": "2026-11-29",
+          "headline": "Los Angeles issues evacuation warnings for three burn scars",
+          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+          "summary": "Warnings cover the Palisades, Hurst and Sunset burn areas, where debris flows are the main risk. The mayor asked residents to consider working from home on Tuesday."
+        },
+        {
+          "source": "Proto Thema",
+          "date": "2026-11-30",
+          "headline": "Storm Argos brings gales to Crete on its final day",
+          "url": "https://en.protothema.gr/2026/11/30/storm-argos-brings-gales-and-thunderstorms-on-its-final-day-after-flooding-fallen-trees-and-school-closures-the-10-areas-at-risk/",
+          "summary": "Ten areas remained at risk on Monday after three days of flooding, fallen trees and school closures. Crete is under red alert and ferries from Piraeus, Rafina and Lavrio stayed in port."
+        },
+        {
+          "source": "Greek Reporter",
+          "date": "2026-11-28",
+          "headline": "Greece raises red alerts as floods damage 40 homes in Igoumenitsa area",
+          "url": "https://greekreporter.com/2026/11/28/storm-argos-floods-greece/",
+          "summary": "EMY raised warnings to red for the Ionian, Epirus and western Central Greece, with winds up to force 10 forecast in the Aegean. Flooding and landslides were reported across the west."
+        },
+        {
+          "source": "Malay Mail",
+          "date": "2026-11-29",
+          "headline": "Landslides kill four in Central Java as rains flood Cilacap",
+          "url": "https://malaymail.com/news/world/2026/11/29/four-dead-two-missing-as-rains-trigger-landslides-and-floods-in-indonesias-central-java/245260",
+          "summary": "Rescuers said landslides in Banjarnegara killed four people and left two missing. A river embankment breach in Cilacap flooded hundreds of homes."
+        },
+        {
+          "source": "ABC News (Australia)",
+          "date": "2026-11-28",
+          "headline": "Storm weekend ends Australia's wettest El Niño spring on record",
+          "url": "https://www.abc.net.au/news/2026-11-28/australia-wild-weekend-weather-caps-off-wettest-el-nino-spring/107435544",
+          "summary": "A band of thunderstorms crossed eastern Australia, with severe storms possible on the ranges and parts of the coast. Spring 2026 is the wettest on record for an El Niño year."
+        },
+        {
+          "source": "Yahoo News",
+          "date": "2026-11-29",
+          "headline": "St. Johns River breaks a 73-year record, with flooding into 2027",
+          "url": "https://www.yahoo.com/news/weather-news/articles/st-johns-river-smashes-73-184614628.html",
+          "summary": "The river broke its 1953 crest record at Cocoa and set a record at Lake Monroe near Sanford, well above flood stage. Forecasters expect at least minor flooding at Cocoa into January."
+        },
         {
           "source": "The Thaiger",
           "date": "2026-11-29",
           "headline": "Thai Meteorological Department widens heavy rain warning to 15 provinces",
           "url": "https://thethaiger.com/hot-news/weather/thailand-weather-today-29-november-2026",
           "summary": "Heavy rain is forecast for 15 provinces on 29 November, with the south still worst hit. A low-pressure cell is expected to move into the lower South through 30 November, keeping flash-flood and landslide risk high near waterways and foothills."
-        },
-        {
-          "source": "Unofficial Networks",
-          "date": "2026-11-28",
-          "headline": "Rockies winter storm warnings call for up to 20 inches of snow",
-          "url": "https://unofficialnetworks.com/2026/11/28/rockies-winter-storm-warnings-20-inches-snow/",
-          "summary": "NWS warnings cover ranges in Wyoming, Colorado and Montana, with gusts to 65 mph. Riverton expects 12-20 inches at higher elevations and Cheyenne 10-18 inches in the Sierra Madre and Snowy ranges."
-        },
-        {
-          "source": "Sofia Globe",
-          "date": "2026-11-28",
-          "headline": "Bulgaria issues code red wind warning for the Black Sea coast",
-          "url": "https://sofiaglobe.com/2026/11/28/warning-of-dangerous-weather-in-bulgaria-on-november-29-because-of-forecast-heavy-snowfalls/",
-          "summary": "The national weather service put about a dozen districts, including Plovdiv, Smolyan and Sofia district, under code orange for heavy snow on 29 November. The Black Sea coast is under the top code red level for dangerous winds."
-        },
-        {
-          "source": "14 News",
-          "date": "2026-11-28",
-          "headline": "Wind advisory and severe storm risk for the lower Ohio Valley on Sunday",
-          "url": "https://www.14news.com/2026/11/28/14-first-alert-weather-day-issued-sunday-november-29/",
-          "summary": "A wind advisory runs from 9am to midnight around Evansville. Strong to severe storms are possible from noon to 6pm, mainly south of the Ohio River in western Kentucky."
-        },
-        {
-          "source": "The Hans India",
-          "date": "2026-11-29",
-          "headline": "Chennai centre forecasts heavy rain in 10 Tamil Nadu districts",
-          "url": "https://www.thehansindia.com/tamilnadu/heavy-rain-likely-in-10-tn-districts-today-as-northeast-monsoon-intensifies-1146852",
-          "summary": "The Regional Meteorological Centre expects heavy rain with thunderstorms in districts including the Nilgiris, Coimbatore, Cuddalore and Kanniyakumari as the northeast monsoon strengthens. Moderate rain is likely in Chennai and Puducherry."
-        },
-        {
-          "source": "Manila Bulletin",
-          "date": "2026-11-28",
-          "headline": "PAGASA tracks no tropical cyclone near the Philippines",
-          "url": "https://mb.com.ph/2026/11/28/lpa-exits-monitoring-domain-no-cyclone-near-parpagasa",
-          "summary": "A low-pressure area left the monitoring domain and no gale warning is in effect over Philippine coastal waters."
-        },
-        {
-          "source": "The Washington Post",
-          "date": "2026-11-27",
-          "headline": "More than 500,000 still without power a day after the Thanksgiving storm",
-          "url": "https://washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm",
-          "summary": "Outages and rain continued along the East Coast on Friday. Virginia Governor Abigail Spanberger declared a state of emergency to support recovery."
-        },
-        {
-          "source": "Al Jazeera",
-          "date": "2026-11-27",
-          "headline": "Thanksgiving storms leave nearly a million US customers without power",
-          "url": "https://www.aljazeera.com/news/2026/11/27/thanksgiving-storms-leave-nearly-a-million-without-power-across-the-us",
-          "summary": "Outages across the East Coast neared one million customers, and more than 400 US flights were cancelled on the holiday."
-        },
-        {
-          "source": "OpenSnow",
-          "date": "2026-11-27",
-          "headline": "Atmospheric river carries dense snow from the Cascades into the Northern Rockies",
-          "url": "https://opensnow.com/dailysnow/usandcanada/post/45161",
-          "summary": "The storm brings snow to the Washington and Oregon Cascades, southeast British Columbia, northern Idaho and Montana through Saturday. In Bend, <a href=\"https://wisevoter.com/world/us/or/bend/2026/11/27/bend-rain-winds-return-weekend\" target=\"_blank\" rel=\"noopener\">another storm returns Sunday</a> after a brief Saturday break."
         }
       ]
     },
     "renewables": {
-      "overview_html": "China's installed solar reached <a href=\"https://pv-magazine.com/2026/11/27/chinese-pv-industry-brief-china-hits-1-33-tw-of-cumulative-solar-capacity\" target=\"_blank\" rel=\"noopener\">about 1.33 TW</a> at the end of October. France <a href=\"https://www.pv-magazine.com/2026/11/26/france-triples-planned-renewable-energy-auction-volume-to-1-5-gw/\" target=\"_blank\" rel=\"noopener\">tripled its next renewable auction</a> to 1.5 GW. In South Australia, storm-downed transmission keeps the <a href=\"https://abc.net.au/news/2026-11-25/construction-temporary-transmission-towers-eyre-peninsula/107424404\" target=\"_blank\" rel=\"noopener\">Cathedral Rocks wind farm offline</a> while temporary towers go up.",
+      "overview_html": "Brazil's Copel <a href=\"https://www.windpowermonthly.com/article/1976235/brazilian-utility-halts-new-wind-farm-investment-amid-curtailment-surge\" target=\"_blank\" rel=\"noopener\">stopped new wind investment</a> after third-quarter curtailment reached 42%. The Netherlands opened a <a href=\"https://www.offshorewind.biz/2026/11/26/netherlands-opens-2-gw-tender-for-ijmuiden-ver-gamma-offshore-wind-sites\" target=\"_blank\" rel=\"noopener\">2 GW offshore wind tender</a> with bids due 10 December. Australia's grid added <a href=\"https://pv-magazine-australia.com/2026/11/27/nem-gains-890-mw-from-90000-rooftop-solar-systems-installed-in-q3-2026\" target=\"_blank\" rel=\"noopener\">890 MW of rooftop solar</a> in the third quarter as minimum demand hit a record low.",
       "items": [
+        {
+          "source": "pv magazine Australia",
+          "date": "2026-11-27",
+          "headline": "Australia's NEM adds 890 MW of rooftop solar in the third quarter",
+          "url": "https://pv-magazine-australia.com/2026/11/27/nem-gains-890-mw-from-90000-rooftop-solar-systems-installed-in-q3-2026",
+          "summary": "About 90,000 systems went in, the strongest September quarter on record. AEMO separately logged a record-low NEM minimum operational demand of 9,422 MW on 20 September, which raises the stakes for midday solar forecasts."
+        },
         {
           "source": "pv magazine",
           "date": "2026-11-27",
@@ -136,32 +143,25 @@
           "summary": "NEA data put installed solar at roughly 1.33 TW at the end of October, up 16.3% year on year. China Huaneng also started a 400 MW offshore solar project in Jiangsu sharing sea area with a working wind farm."
         },
         {
+          "source": "Windpower Monthly",
+          "date": "2026-11-26",
+          "headline": "Brazil's Copel halts new wind investment as curtailment hits 42%",
+          "url": "https://www.windpowermonthly.com/article/1976235/brazilian-utility-halts-new-wind-farm-investment-amid-curtailment-surge",
+          "summary": "Copel's third-quarter wind curtailment rose to 42.3% from 34.1% a year earlier, and it will focus on its existing 1.3 GW fleet. ONS data show 23.76 TWh of wind output curtailed so far in 2026."
+        },
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-11-26",
+          "headline": "Netherlands opens 2 GW IJmuiden Ver Gamma offshore wind tender",
+          "url": "https://www.offshorewind.biz/2026/11/26/netherlands-opens-2-gw-tender-for-ijmuiden-ver-gamma-offshore-wind-sites",
+          "summary": "Two 1 GW sites carry subsidy budgets of about €4.7bn each and bid caps of €116-117/MWh; applications close 10 December. Both farms will share a 2 GW TenneT platform due in 2032."
+        },
+        {
           "source": "pv magazine",
           "date": "2026-11-26",
           "headline": "France triples its planned renewable auction to 1.5 GW",
           "url": "https://www.pv-magazine.com/2026/11/26/france-triples-planned-renewable-energy-auction-volume-to-1-5-gw/",
           "summary": "The technology-neutral tender rises from 500 MW to 1.5 GW and opens to all renewable technologies, the government said on 25 November."
-        },
-        {
-          "source": "EnergyTrend",
-          "date": "2026-11-26",
-          "headline": "Sungrow and EVE Energy among six new storage orders and bid wins",
-          "url": "https://www.energytrend.com/news/20261126-52620.html",
-          "summary": "The roundup includes a 380 MW/1,500 MWh project in Spain involving Sungrow's renewables arm and a 1.2 GWh EVE Energy cooperation deal."
-        },
-        {
-          "source": "SolarQuarter",
-          "date": "2026-11-27",
-          "headline": "Global residential storage shipments reach 57.58 GWh in the first nine months of 2026",
-          "url": "https://solarquarter.com/2026/11/27/global-residential-energy-storage-shipments-reach-57-58-gwh-in-first-nine-months-of-2026/",
-          "summary": "Home battery shipments worldwide totalled 57.58 GWh from January to September 2026."
-        },
-        {
-          "source": "SolarQuarter",
-          "date": "2026-11-26",
-          "headline": "Egypt targets 31.9 GW of renewables and 14.42 GWh of storage by 2030",
-          "url": "https://solarquarter.com/2026/11/26/egypt-targets-31-9-gw-renewable-energy-capacity-and-14-42-gwh-battery-storage-by-2030",
-          "summary": "Egypt set a 2030 goal of 31.9 GW of renewable capacity paired with 14.42 GWh of battery storage."
         },
         {
           "source": "ABC News",
@@ -173,15 +173,14 @@
       ]
     },
     "science": {
-      "overview_html": "Two reviews of AI weather prediction landed this week: a <a href=\"https://www.nature.com/articles/s43017-026-00849-0\" target=\"_blank\" rel=\"noopener\">Nature Reviews survey of 2015-2025 work</a> and an <a href=\"https://www.nature.com/articles/s41612-026-01595-2\" target=\"_blank\" rel=\"noopener\">npj assessment of foundation models and LLM decision tools</a>. A GRL study links <a href=\"https://phys.org/news/2026-11-roller-coaster-flight-reveals-hidden.html\" target=\"_blank\" rel=\"noopener\">cloud-top charge to droplet size</a> in layer clouds, and an Earth's Future paper projects <a href=\"https://news.agu.org/press-release/lightning-could-strike-over-twice-as-often-in-a-warming-world/\" target=\"_blank\" rel=\"noopener\">76-140% more lightning</a> by 2100 under high emissions.",
+      "overview_html": "Antarctica dominates the week's observations: <a href=\"https://www.antarctica.gov.au/news/2026/antarctic-sea-ice-extent-hits-new-october-low/\" target=\"_blank\" rel=\"noopener\">sea ice set record daily lows for October</a> and Sentinel-5P shows the <a href=\"https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades\" target=\"_blank\" rel=\"noopener\">ozone hole among the largest in five decades</a>. On the ML side, NCAR posted a <a href=\"https://arxiv.org/abs/2611.30866v1\" target=\"_blank\" rel=\"noopener\">differentiable PyTorch port of WRF-Fire</a> that matches the Fortran bit for bit, and an <a href=\"https://www.nature.com/articles/s41612-026-01595-2\" target=\"_blank\" rel=\"noopener\">npj review of weather foundation models</a> assesses LLM decision tools.",
       "items": [
         {
-          "source": "Nature Reviews Earth & Environment",
-          "date": "2026-11-25",
-          "headline": "Review maps a decade of AI for short-to-medium range weather prediction",
-          "url": "https://www.nature.com/articles/s43017-026-00849-0",
-          "meta": "Nature Reviews Earth & Environment",
-          "summary": "The review covers machine-learning weather prediction from 2015 to 2025 and sets out recommendations for future research."
+          "source": "Australian Antarctic Division",
+          "date": "2026-11-27",
+          "headline": "Antarctic sea ice sets record daily lows for October",
+          "url": "https://www.antarctica.gov.au/news/2026/antarctic-sea-ice-extent-hits-new-october-low/",
+          "summary": "Mid-October extent ran about 12% below the long-term average after a winter maximum of 17.72 million km², the third-lowest since 1979. The four lowest winter maximums on record have all come in the last four years."
         },
         {
           "source": "npj Climate and Atmospheric Science",
@@ -200,6 +199,28 @@
           "summary": "Clouds with more charge at their tops tended to contain larger droplets. The link could matter for how droplets collide and grow toward drizzle."
         },
         {
+          "source": "ESA",
+          "date": "2026-11-26",
+          "headline": "2026 Antarctic ozone hole among the largest in almost five decades",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades",
+          "summary": "Sentinel-5P data show the hole reached about 27.3 million km² by 20 September, 31% above the 20-year average for that date. ESA blames a strong, long-lived polar vortex and says long-term recovery remains on track."
+        },
+        {
+          "source": "Nature Reviews Earth & Environment",
+          "date": "2026-11-25",
+          "headline": "Review maps a decade of AI for short-to-medium range weather prediction",
+          "url": "https://www.nature.com/articles/s43017-026-00849-0",
+          "meta": "Nature Reviews Earth & Environment",
+          "summary": "The review covers machine-learning weather prediction from 2015 to 2025 and sets out recommendations for future research."
+        },
+        {
+          "source": "ClimaMeter",
+          "date": "2026-11-24",
+          "headline": "ClimaMeter links heavier northeast Florida flood rain to warming",
+          "url": "https://zenodo.org/records/24486158",
+          "summary": "Similar weather patterns now bring up to 4% heavier rain and 9% stronger offshore winds than in 1950-1987, the rapid analysis finds. The event followed an upper-level low over the eastern Gulf that dropped more than a foot of rain in 24 hours from 17 November."
+        },
+        {
           "source": "AGU",
           "date": "2026-11-24",
           "headline": "Lightning could become 76-140% more common by 2100 under high emissions",
@@ -208,35 +229,20 @@
           "summary": "The projection compares the end of the century with 1995-2014. More lightning raises ignition risk for wildfires."
         },
         {
-          "source": "NOAA AOML",
+          "source": "arXiv",
           "date": "2026-11-23",
-          "headline": "NOAA study suggests flying G-IV hurricane missions closer to storm centers",
-          "url": "https://www.aoml.noaa.gov/optimizing-g-iv-hurricane-reconnaissance-flights/",
-          "summary": "The study quantifies the forecast impact of all reconnaissance data from NOAA's Gulfstream IV-SP jet, which has mostly sampled storm outskirts."
+          "headline": "NCAR rewrites WRF-Fire in PyTorch with bit-exact, differentiable output",
+          "url": "https://arxiv.org/abs/2611.30866v1",
+          "summary": "The PyTorch port matches the Fortran code bit for bit on the 2021 Marshall Fire, and one backward pass gives fire sensitivity to wind at every grid point. The team also swaps neural networks into the radiation and fire-spread steps of 24-hour coupled forecasts.",
+          "meta": "John S. Schreck, John Dennis, David John Gagne II et al. · arXiv 2611.30866"
         },
         {
-          "source": "ScienceBlog",
-          "date": "2026-11-25",
-          "headline": "Slower Atlantic overturning shrank the North Pacific's low-oxygen zone in the ice age",
-          "url": "https://scienceblog.com/when-iceberg-surges-slowed-the-atlantics-overturning-circulation-during-the-last-ice-age-the-north-pacifics-low-oxygen-zone-shrank-sometimes-almost-vanishing-fossil-seabed-shells-from-11-cores/",
-          "meta": "Nature Geoscience",
-          "summary": "Fossil shells from 11 sediment cores show the North Pacific oxygen minimum zone shrank, sometimes almost vanishing, during iceberg surges that slowed Atlantic overturning. The reconstruction carries a ±45% error margin and uses a coarse model."
-        },
-        {
-          "source": "Phys.org",
-          "date": "2026-11-25",
-          "headline": "Ocean iodine will not offset future ozone pollution, study finds",
-          "url": "https://phys.org/news/2026-11-global-ocean-iodine-wont-offset.html",
-          "summary": "York and UEA researchers project that iodine's ozone-removing and cooling effects stall by 2100 and weaken slightly, even as Arctic Ocean iodine emissions rise 143%.",
-          "meta": "University of York, UEA · Science Advances"
-        },
-        {
-          "source": "EurekAlert",
-          "date": "2026-11-24",
-          "headline": "Study probes why India and southern China set heat records together in May 2026",
-          "url": "https://www.eurekalert.org/news-releases/1153368",
-          "summary": "A team led by Gao Meng at Hong Kong Baptist University, with the Chinese Academy of Meteorological Sciences and NUIST, analyzed the intensity, duration and drivers of the concurrent heatwaves and assessed the human contribution.",
-          "meta": "Hong Kong Baptist University · Advances in Atmospheric Sciences"
+          "source": "arXiv",
+          "date": "2026-11-23",
+          "headline": "Dijkstra group computes the AMOC collapse edge state in a 1° ocean model",
+          "url": "https://arxiv.org/abs/2611.31448",
+          "summary": "The authors find the unstable saddle state that separates AMOC recovery from collapse in a 1-degree global ocean model. They use it to identify which ocean processes decide whether the circulation tips.",
+          "meta": "Börner, von der Heydt, Bastiaansen, Dijkstra · arXiv 2611.31448"
         },
         {
           "source": "arXiv",
@@ -251,6 +257,12 @@
     "industry": {
       "items": [
         {
+          "date": "2026-11-29",
+          "title": "Meteomatics opens a drone weather base at an Oklahoma airport",
+          "body_html": "Meteomatics has <a href=\"https://dronelife.com/2026/11/29/weather-drones-meteomatics-forecasting/\" target=\"_blank\" rel=\"noopener\">set up a Meteobase in southeastern Oklahoma</a>, its second operational site and the first at an active US airport. Its Meteodrones profile from 50 ft to nearly 20,000 ft and feed National Weather Service forecasts through NOAA's National Mesonet Program, which pays vendors for in-situ profiles.",
+          "source_html": "<a href=\"https://dronelife.com/2026/11/29/weather-drones-meteomatics-forecasting/\">DroneLife</a>"
+        },
+        {
           "date": "2026-11-27",
           "title": "WMO approves WIS 2.0 technical rules and opens a first-mile data standard for review",
           "body_html": "WMO's Infrastructure Commission <a href=\"https://wmo.int/media/news/wmo-members-strengthen-rules-behind-global-data-exchange\" target=\"_blank\" rel=\"noopener\">approved technical regulations for WIS 2.0</a>, now connecting 115 Members, and launched a six-month consultation on a First-mile Data Exchange Standard built with the HMEI industry body. The standard covers the link from sensors to national systems, so station and observation vendors can expect it in tender specs, with compliant equipment due in 2027.",
@@ -261,6 +273,12 @@
           "title": "Weatherstack moves sign-ups and billing onto the APILayer platform",
           "body_html": "Weatherstack's real-time, historical, forecast and marine endpoints are <a href=\"https://www.einnews.com/pr_news/959344092/weatherstack-is-now-available-on-apilayer-one-account-for-weather-data-and-more\" target=\"_blank\" rel=\"noopener\">now sold through APILayer accounts</a>, alongside the company's other APIs. Existing keys, subscriptions and endpoints keep working; new customers sign up through APILayer. It is a distribution change, not a new data product.",
           "source_html": "<a href=\"https://www.einnews.com/pr_news/959344092/weatherstack-is-now-available-on-apilayer-one-account-for-weather-data-and-more\">EIN Presswire</a>"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "Weathernews forecasts a mild, low-snow winter for most of Japan",
+          "body_html": "Weathernews' <a href=\"https://www.nikkei.com/article/DGXZRSP715799_W6A121C2000000/\" target=\"_blank\" rel=\"noopener\">December-March snowfall outlook</a> links a mild winter to the strong El Niño but flags heavy-snow risk in Kanto-Koshin and southern Tohoku. It puts the Pacific-side snow peak in early February.",
+          "source_html": "<a href=\"https://www.nikkei.com/article/DGXZRSP715799_W6A121C2000000/\">Nikkei</a>"
         },
         {
           "date": "2026-11-26",
@@ -282,9 +300,27 @@
         },
         {
           "date": "2026-11-24",
+          "title": "CMA and Shanghai AI Lab launch ZHU·GE agent platform for Earth-system research",
+          "body_html": "The China Meteorological Administration <a href=\"https://global.chinadaily.com.cn/a/202611/24/WS6b0564c4e4b03ebf8519e6b3.html\" target=\"_blank\" rel=\"noopener\">unveiled ZHU·GE</a> at the Xiong'an meteorological AI symposium. It draws on about 10 PB of public data, 1 PB of CMA-authorised data and 5,000 code tools, and runs literature search, data access and experiments from plain-language prompts. CMA institutes get it first.",
+          "source_html": "<a href=\"https://global.chinadaily.com.cn/a/202611/24/WS6b0564c4e4b03ebf8519e6b3.html\">China Daily</a>"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "OpenSnow says its PEAKS 2.0 model downscales forecasts to 1.5 miles",
+          "body_html": "OpenSnow's founder <a href=\"https://www.kpcw.org/show/local-news-hour/2026-11-24/open-snow-new-tech-advancing-weather-forecasting\" target=\"_blank\" rel=\"noopener\">described PEAKS 2.0</a>, a station-trained machine-learning engine that has run its forecasts since 15 October. It downscales coarse model output to about 1.5-mile resolution, down to 50 ft in places, and the company claims it beats the National Blend of Models. Coverage is CONUS only for now.",
+          "source_html": "<a href=\"https://www.kpcw.org/show/local-news-hour/2026-11-24/open-snow-new-tech-advancing-weather-forecasting\">KPCW</a>"
+        },
+        {
+          "date": "2026-11-24",
           "title": "SenseNet raises $43M to expand its wildfire detection network",
           "body_html": "Idealist Capital <a href=\"https://www.geekwire.com/2026/sensenet-lands-43m-financing-deal-for-early-wildfire-detection-and-intelligence/\" target=\"_blank\" rel=\"noopener\">led the Series B financing</a>, which mixes new equity, secondary sales and debt. SenseNet combines ground sensors, AI cameras, satellite data and predictive analytics, and says its monitored area grew from 130 million to over 450 million acres in a year.",
           "source_html": "<a href=\"https://www.geekwire.com/2026/sensenet-lands-43m-financing-deal-for-early-wildfire-detection-and-intelligence/\">GeekWire</a>"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "WMO and AIM for Scale widen AI forecast training from 6 to 15 countries",
+          "body_html": "The <a href=\"https://wmo.int/media/project-update/aim-scale-and-partners-expand-ai-weather-forecasting-training-strengthen-national-weather-services\" target=\"_blank\" rel=\"noopener\">AI Weather Forecasting for Agriculture Training Program</a> held its Abu Dhabi session on 9-13 November, funded by a UAE Presidential Court grant. The target is 30 national met services by 2027, which adds trained in-house users of open AI models in markets commercial vendors sell to.",
+          "source_html": "<a href=\"https://wmo.int/media/project-update/aim-scale-and-partners-expand-ai-weather-forecasting-training-strengthen-national-weather-services\">WMO</a>"
         },
         {
           "date": "2026-11-23",
