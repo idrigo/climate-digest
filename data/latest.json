@@ -1,16 +1,23 @@
 {
-  "digest_date": "2026-12-01",
-  "metar": "DIGEST 010718Z DEC26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-12-02",
+  "metar": "DIGEST 020718Z DEC26 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "Australia's annual climate statement projects emissions <a href=\"https://www.abc.net.au/news/2026-11-26/australia-emissions-fall-short-2035-climate-target/107418552\" target=\"_blank\" rel=\"noopener\">48% below 2005 by 2035</a>, short of the 62-70% target. The <a href=\"https://www.ipcc.ch/2026/10/29/ipcc-65/\" target=\"_blank\" rel=\"noopener\">resumed IPCC-65 session</a> opens virtually this week to settle the AR7 report timetable. The <a href=\"https://climate.copernicus.eu/climate-bulletin\" target=\"_blank\" rel=\"noopener\">Copernicus bulletin for November</a> is not out yet. Few major climate datasets or policy decisions landed in the window.",
+      "overview_html": "Copernicus data put the global daily mean at <a href=\"https://time.com/article/2026/11/30/climate-2C-november-global-temperatures/\" target=\"_blank\" rel=\"noopener\">2.3°C above pre-industrial on 28 November</a>, the 10th straight day above 2°C. <a href=\"https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/\" target=\"_blank\" rel=\"noopener\">November 2026 is on track</a> to be the warmest November on record. The official C3S monthly bulletin had not been published at the time of writing.",
       "items": [
         {
-          "source": "ABC News (Australia)",
-          "date": "2026-11-26",
-          "headline": "Australia's emissions fall 1.3% but stay off track for its 2035 target",
-          "url": "https://www.abc.net.au/news/2026-11-26/australia-emissions-fall-short-2035-climate-target/107418552",
-          "summary": "The government's annual statement shows emissions fell 6.2 Mt in the year to June 2026. Projections reach 42% below 2005 by 2030 against a 43% target, and 48% by 2035 against 62-70%."
+          "source": "TIME",
+          "date": "2026-11-30",
+          "headline": "Global temperature peaks at 2.3°C above pre-industrial on 28 November",
+          "url": "https://time.com/article/2026/11/30/climate-2C-november-global-temperatures/",
+          "summary": "Copernicus data show the 28 November daily mean at 2.3°C above pre-industrial, the 10th straight day above 2°C. The previous record streak was three days, in February 2024."
+        },
+        {
+          "source": "Inside Climate News",
+          "date": "2026-11-30",
+          "headline": "November 2026 heads for the warmest November on record",
+          "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/",
+          "summary": "Global temperatures held above 2°C for the first full week on record, putting November on course to beat the previous warmest November. The Copernicus monthly bulletin is due in early December."
         }
       ]
     },
@@ -18,205 +25,213 @@
       "major_events": [
         {
           "name": "Southern California atmospheric river",
-          "status": "Peak Tue 1 Dec, burn-scar evacuations",
-          "impact": "Los Angeles declared a local emergency and ordered about 215 properties near the Palisades, Hurst and Sunset burn scars evacuated. Up to 10 in of rain is possible in the mountains."
+          "status": "Peak passed; 1 presumed dead",
+          "impact": "Thousand Oaks logged 10.11 in of rain (preliminary NWS). A 72-year-old man is presumed dead after a debris flow hit his Lake Sherwood home; about 215 properties near burn scars were under evacuation orders."
+        },
+        {
+          "name": "Eastern Australia heatwave",
+          "status": "Extreme warning for Sydney to Fri 4 Dec",
+          "impact": "BoM forecasts 35°C Thursday and 37°C Friday in Sydney, near 40°C in western suburbs. Extreme fire danger warnings cover parts of Victoria, South Australia and New South Wales."
         },
         {
           "name": "Southeast Brazil record rain",
-          "status": "Juiz de Fora on maximum alert",
-          "impact": "Juiz de Fora logged about 117 mm in 3 h on 28-29 Nov and its wettest November on record. Matias Barbosa and Poços de Caldas declared emergencies."
+          "status": "Juiz de Fora at level 5 alert",
+          "impact": "Juiz de Fora passed 450 mm in November, its wettest on record, and raised landslide risk to its top contingency level. INMET has a yellow alert for 3 Dec; about 130,000 people live in risk areas."
         },
         {
           "name": "St. Johns River flood, Central Florida",
-          "status": "Record levels, Seminole crest ~3 Dec",
-          "impact": "River is above record crest near DeLand; Seminole County expects a crest near 9 ft around Thursday with high water into mid-December."
+          "status": "Major flood, slow decline",
+          "impact": "The Sanford gauge is near 9.2 ft, above its previous record, and DeLand is forecast to crest at 6.6 ft midweek. Volusia County is opening a shelter for Lake Harney-area residents."
+        },
+        {
+          "name": "Ecuador and northern Peru El Niño floods",
+          "status": "36 dead in Ecuador since August",
+          "impact": "Ecuador's risk agency reports 36 dead, more than 136,000 affected and 36,121 homes damaged since the 29 August red alert. About 2,000 families in Piura, Peru, were hit after 12 hours of rain."
+        },
+        {
+          "name": "South Wales heavy rain",
+          "status": "Amber warning to noon Wed 2 Dec",
+          "impact": "The Met Office forecasts 40-60 mm widely and up to 175 mm in the wettest spots, centred on Merthyr Tydfil. Flooding of homes and businesses is expected."
         },
         {
           "name": "Central Java landslides",
           "status": "5 dead, 2 missing (Banjarnegara)",
-          "impact": "BNPB reports 170 people displaced in Susukan District; a breached embankment flooded hundreds of homes in Cilacap."
+          "impact": "The 27 Nov landslide in Susukan District buried homes in three villages. About 170 people are displaced; the toll is unchanged since the last update."
         }
       ],
-      "overview_html": "Los Angeles declared a local emergency and <a href=\"https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639\" target=\"_blank\" rel=\"noopener\">ordered about 215 properties evacuated</a> near burn scars as the atmospheric river peaks Tuesday. In Brazil, <a href=\"https://www.acessa.com/cidade/2026/11/345200-juiz-de-fora-registra-o-novembro-mais-chuvoso-da-historia-e-segue-em-alerta-maximo.html\" target=\"_blank\" rel=\"noopener\">Juiz de Fora</a> had its wettest November on record after 117 mm in three hours. Storm Argos reached <a href=\"https://cyprus-mail.com/2026/11/29/storm-argos-batters-famagusta-district-with-hail-and-flooding\" target=\"_blank\" rel=\"noopener\">Cyprus with hail and flooding</a>, and the <a href=\"https://www.natureworldnews.com/articles/74161/20261130/landslide-buries-homes-central-javas-banjarnegara-killing-five-leaving-two-missing-after-heavy.htm\" target=\"_blank\" rel=\"noopener\">Central Java landslide toll</a> rose to five.",
+      "overview_html": "Southern California's atmospheric river left <a href=\"https://www.kclu.org/2026-12-01/search-underway-for-72-year-old-man-swept-away-by-debris-flow-in-ventura-county\" target=\"_blank\" rel=\"noopener\">a man presumed dead in a Ventura County debris flow</a> and 10.11 in of rain at Thousand Oaks. The Bureau of Meteorology issued an <a href=\"https://www.thenewdaily.com.au/news/weather/2026/12/02/states-brace-for-heatwave\" target=\"_blank\" rel=\"noopener\">extreme heatwave warning for Sydney</a>, with 37°C forecast Friday. In Brazil, <a href=\"https://climainfo.org.br/2026/12/01/nove-meses-apos-tragedia-chuvas-fazem-juiz-de-fora-entrar-em-alerta-maximo-para-deslizamentos/\" target=\"_blank\" rel=\"noopener\">Juiz de Fora passed 450 mm</a> for November and moved to its top landslide alert. The Met Office has an <a href=\"https://www.newshub.co.uk/world/2026/12/01/amber-rain-warning-for-south-wales-as-mild-winter-begins/\" target=\"_blank\" rel=\"noopener\">amber rain warning for South Wales</a> through Wednesday noon.",
       "items": [
         {
-          "source": "ABC News",
-          "date": "2026-11-30",
-          "headline": "Los Angeles orders about 215 properties evacuated before atmospheric river peak",
-          "url": "https://abcnews.com/US/socal-bracing-life-threatening-flooding-mayor-karen-bass/story?id=138530639",
-          "summary": "Mayor Karen Bass declared a local emergency, with the Palisades burn scar seen as the highest debris-flow risk. Forecasts call for up to 10 in of rain in the mountains, and residents were urged to work from home Tuesday."
-        },
-        {
-          "source": "Acessa",
-          "date": "2026-11-30",
-          "headline": "Juiz de Fora records its wettest November after 117 mm in three hours",
-          "url": "https://www.acessa.com/cidade/2026/11/345200-juiz-de-fora-registra-o-novembro-mais-chuvoso-da-historia-e-segue-em-alerta-maximo.html",
-          "summary": "The city passed 450 mm for the month and stayed at its highest alert level, with <a href=\"https://tnsul.com/2026/11/30/chuva-em-juiz-de-fora/\" target=\"_blank\" rel=\"noopener\">232 incidents and 65 properties condemned</a> by Sunday morning. No deaths were reported in the city."
-        },
-        {
-          "source": "Cyprus Mail",
-          "date": "2026-11-30",
-          "headline": "Cyprus issues orange warning as Storm Argos arrives from Greece",
-          "url": "https://cyprus-mail.com/2026/11/30/orange-weather-warning-issued-for-storm-argos",
-          "summary": "The Met Office warned of rain rates up to 55-70 mm/h and hail until 03:00 on 1 Dec. On 29 Nov fire crews answered <a href=\"https://cyprus-mail.com/2026/11/29/storm-argos-batters-famagusta-district-with-hail-and-flooding\" target=\"_blank\" rel=\"noopener\">about 17 flooding calls</a> in Famagusta district."
-        },
-        {
-          "source": "Nature World News",
-          "date": "2026-11-30",
-          "headline": "Banjarnegara landslide raises Central Java death toll to five",
-          "url": "https://www.natureworldnews.com/articles/74161/20261130/landslide-buries-homes-central-javas-banjarnegara-killing-five-leaving-two-missing-after-heavy.htm",
-          "summary": "BNPB counted 5 dead, 2 missing, 4 injured and 170 people displaced in Susukan District as of 29 Nov. The same rain breached a river embankment downstream in Cilacap."
-        },
-        {
-          "source": "ABC News (Australia)",
+          "source": "KCLU",
           "date": "2026-12-01",
-          "headline": "Fitzroy Crossing hits 47.1°C, its hottest November day on record",
-          "url": "https://www.abc.net.au/news/2026-12-01/wa-weather-photos-of-month-november/107438088",
-          "summary": "Perth reached 38°C on 29 Nov, its hottest November day since 2023, as Western Australia closed spring with heat and hail."
+          "headline": "Debris flow sweeps away a 72-year-old man in Ventura County",
+          "url": "https://www.kclu.org/2026-12-01/search-underway-for-72-year-old-man-swept-away-by-debris-flow-in-ventura-county",
+          "summary": "The flow hit his Lake Sherwood home just after 7 a.m. Tuesday; <a href=\"https://abc7.com/story/72-year-old-man-presumed-dead-debris-flow-ventura-county-amid-severe-storm-southern-california-officials-say/20108436/\" target=\"_blank\" rel=\"noopener\">ABC7 reports</a> he is presumed dead and the search is now a recovery. Thousand Oaks recorded 10.11 in of rain, the first site in the region past 10 in."
         },
         {
-          "source": "Spectrum News 13",
-          "date": "2026-11-27",
-          "headline": "Seminole County expects the St. Johns River to crest near 9 ft on Thursday",
-          "url": "https://mynews13.com/fl/orlando/weather/2026/11/27/seminole-county-emergency-managers-estimate-waters-could-crest-thursday-near-st-johns-river-estates",
-          "summary": "Emergency managers estimate 30 or more homes flooded near St. Johns River Estates. High water is expected to last into mid-December."
+          "source": "The New Daily",
+          "date": "2026-12-02",
+          "headline": "BoM issues extreme heatwave warning for Sydney through Friday",
+          "url": "https://www.thenewdaily.com.au/news/weather/2026/12/02/states-brace-for-heatwave",
+          "summary": "Sydney is forecast to reach 35°C Thursday and 37°C Friday, with about 40°C in western Sydney and overnight lows near 25°C. Kimberley and Pilbara warnings run up to 43°C."
+        },
+        {
+          "source": "ClimaInfo",
+          "date": "2026-12-01",
+          "headline": "Juiz de Fora passes 450 mm and moves to its top landslide alert",
+          "url": "https://climainfo.org.br/2026/12/01/nove-meses-apos-tragedia-chuvas-fazem-juiz-de-fora-entrar-em-alerta-maximo-para-deslizamentos/",
+          "summary": "The city's November rainfall topped 450 mm, a record, and it raised its contingency plan to level 5. The move comes nine months after the deadly 2026 Zona da Mata floods."
+        },
+        {
+          "source": "Newshub",
+          "date": "2026-12-01",
+          "headline": "Met Office upgrades South Wales rain warning to amber",
+          "url": "https://www.newshub.co.uk/world/2026/12/01/amber-rain-warning-for-south-wales-as-mild-winter-begins/",
+          "summary": "The warning runs from 9 p.m. Tuesday to noon Wednesday, centred on Merthyr Tydfil, with up to 175 mm in the wettest spots. Three flood warnings and 31 flood alerts were already in force."
+        },
+        {
+          "source": "Malay Mail",
+          "date": "2026-12-02",
+          "headline": "Flash floods trap nearly 700 at a Shah Alam school",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/02/nearly-700-pupils-and-teachers-evacuated-after-flash-floods-hit-setia-alam-school/245570",
+          "summary": "Firefighters evacuated 631 pupils and 65 teachers from SK Setia Alam in Selangor after flash floods on 1 December. The rescue finished late that night."
+        },
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-01",
+          "headline": "Cold front brings tornado risk to Louisiana and Mississippi on Thursday",
+          "url": "https://weather.com/2026/12/01/storms/severe/video/severe-storms-texas-louisiana-mississippi-jackson-baton-rouge",
+          "summary": "Baton Rouge, Shreveport and Jackson sit in the highest-threat area for damaging winds and a few tornadoes on 3 December. Another round is possible in east Texas Saturday night."
         }
       ]
     },
     "renewables": {
-      "overview_html": "Britain's grid operator issued <a href=\"https://www.indexbox.io/blog/uk-power-system-margin-tightens-as-cold-snap-persists/\" target=\"_blank\" rel=\"noopener\">margin notices four days running</a> as cold weather met wind output about 2.5 GW below forecast. EIA data show the <a href=\"https://ess-news.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia\" target=\"_blank\" rel=\"noopener\">US battery fleet grew 49%</a> to 55.7 GW in 12 months. New York committed <a href=\"https://dredgewire.com/new-york-commits-228-million-to-ports-for-future-offshore-wind/\" target=\"_blank\" rel=\"noopener\">$228 million to offshore wind ports</a>.",
+      "overview_html": "AEMO says <a href=\"https://www.energy-storage.news/australian-energy-market-operator-says-10-4gwh-of-battery-energy-storage-would-close-snowy-2-0-reliability-gaps/\" target=\"_blank\" rel=\"noopener\">about 10.4 GWh of four-hour batteries</a> would close reliability gaps opened by Snowy 2.0's delay to 2029. In the US, a <a href=\"https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress\" target=\"_blank\" rel=\"noopener\">permitting reform bill cleared Congress</a> with transmission at its core, and solar reached <a href=\"https://now.solar/2026/12/02/us-solar-hits-9-66-of-generation-nears-10-milestone-news-and-statistics-indexbox\" target=\"_blank\" rel=\"noopener\">9.66% of 12-month generation</a>.",
       "items": [
         {
-          "source": "IndexBox",
-          "date": "2026-11-27",
-          "headline": "NESO issues fourth straight margin notice as cold and weak wind tighten supply",
-          "url": "https://www.indexbox.io/blog/uk-power-system-margin-tightens-as-cold-snap-persists/",
-          "summary": "The 27 Nov notice expected shortfalls near 2,500 MW in the morning peak, with about 6 GW of capacity unavailable. On 26 Nov <a href=\"https://gsmglobalnews.com/article/d20261127-ukgrid1.html\" target=\"_blank\" rel=\"noopener\">wind ran about 2.5 GW below forecast</a>, against a shortfall above 2.7 GW."
-        },
-        {
-          "source": "ESS News",
-          "date": "2026-11-30",
-          "headline": "US adds 18.2 GW of batteries in 12 months, a 49% rise, EIA data show",
-          "url": "https://ess-news.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia",
-          "summary": "Utility-scale battery capacity reached 55.7 GW at the end of September 2026."
-        },
-        {
-          "source": "DredgeWire",
+          "source": "Energy-Storage.news",
           "date": "2026-12-01",
-          "headline": "New York commits $228 million to five ports for offshore wind",
-          "url": "https://dredgewire.com/new-york-commits-228-million-to-ports-for-future-offshore-wind/",
-          "summary": "The US now has five fully operating offshore wind farms totalling more than 1,600 MW after Vineyard Wind 1 and Revolution Wind reached commercial operation in October."
+          "headline": "AEMO says 10.4 GWh of batteries would close gaps left by Snowy 2.0 delay",
+          "url": "https://www.energy-storage.news/australian-energy-market-operator-says-10-4gwh-of-battery-energy-storage-would-close-snowy-2-0-reliability-gaps/",
+          "summary": "Snowy 2.0's six units now come online between March and September 2029, pulling NSW and Victorian reliability gaps forward a year. About 2.6 GW of four-hour storage would close them, AEMO says."
         },
         {
-          "source": "SolarQuarter",
+          "source": "Canary Media",
           "date": "2026-12-01",
-          "headline": "ACME Solar commissions about 1,343 MWh of battery storage in India",
-          "url": "https://solarquarter.com/2026/12/01/acme-solar-strengthens-8370-mw-renewable-portfolio-with-new-commissioning-ppas-and-inr-10696-crore-financing/",
-          "summary": "The batteries sit at Bikaner, Fatehgarh and Neemuch within an 8,370 MW portfolio. The company also reported INR 10,696 crore of new financing."
+          "headline": "US permitting reform bill clears both chambers of Congress",
+          "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
+          "summary": "The bill mainly speeds approval of new power lines but also helps fossil plants and pipelines, and is expected to be signed. Sierra Club and Earthjustice oppose it in its current form."
+        },
+        {
+          "source": "TaiyangNews",
+          "date": "2026-12-01",
+          "headline": "Elements Green starts building a 400 MW, 1,600 MWh battery in Lower Saxony",
+          "url": "https://taiyangnews.info/storage/global-battery-storage-news-snippets-december-1-2026",
+          "summary": "Construction has begun on the Stadorf project in Germany, one of the larger four-hour batteries in the country's pipeline."
+        },
+        {
+          "source": "pv magazine USA via now.solar",
+          "date": "2026-12-02",
+          "headline": "Solar supplies 9.66% of US electricity over the 12 months to September",
+          "url": "https://now.solar/2026/12/02/us-solar-hits-9-66-of-generation-nears-10-milestone-news-and-statistics-indexbox",
+          "summary": "The share is on a rolling 12-month basis. Section 232 tariffs on solar imports take effect on 4 December."
         }
       ]
     },
     "science": {
-      "overview_html": "A NeurIPS workshop paper <a href=\"https://arxiv.org/abs/2611.36626\" target=\"_blank\" rel=\"noopener\">corrects AIFS cyclone winds with satellite fixes</a> as they arrive, cutting wind error 6.3%. <a href=\"https://www.nature.com/articles/s41612-026-01591-6\" target=\"_blank\" rel=\"noopener\">UniCast</a> runs hourly precipitation and 6-hourly upper-air forecasts in one open model. A drifter-based study finds <a href=\"https://www.nature.com/articles/s41612-026-01605-3\" target=\"_blank\" rel=\"noopener\">near-inertial wind work rose about 8%</a> since 1979, which affects upper-ocean mixing.",
+      "overview_html": "A training-free fix called <a href=\"https://arxiv.org/abs/2611.38793\" target=\"_blank\" rel=\"noopener\">HADRIAN</a> keeps FourCastNet 3 stable for two-year rollouts by correcting hydrostatic imbalance. <a href=\"https://arxiv.org/abs/2611.39581\" target=\"_blank\" rel=\"noopener\">SphereTTC</a> calibrates frozen global forecasters in closed form and cuts nRMSE 4.2% across 11 models. A Melbourne-led study finds warming made the forecast 2026-27 El Niño <a href=\"https://phys.org/news/2026-12-climate-potentially-el-nio.html\" target=\"_blank\" rel=\"noopener\">about six times as likely</a>.",
       "items": [
         {
           "source": "arXiv",
-          "date": "2026-11-26",
-          "headline": "Satellite-fix correction cuts AIFS tropical cyclone wind error 6.3%",
-          "url": "https://arxiv.org/abs/2611.36626",
-          "meta": "Pritthijit Nath · NeurIPS 2026 CCAI workshop",
-          "summary": "AIFS-TCSAT issues an intensity forecast with what is known at the time, then revises it as satellite and operational fixes arrive. Tested on 30 Atlantic and eastern Pacific storms from 2023 using AIFS hindcasts."
-        },
-        {
-          "source": "npj Climate and Atmospheric Science",
-          "date": "2026-11-27",
-          "headline": "UniCast runs hourly rain and 6-hourly upper-air forecasts in one model",
-          "url": "https://www.nature.com/articles/s41612-026-01591-6",
-          "meta": "Zheng, Ling, Feng et al. · npj Clim Atmos Sci",
-          "summary": "A large backbone handles upper-air fields while a small plug-in precipitation module is trained with a water-vapour constraint. The authors report gains over deep-learning baselines, and the code is open."
-        },
-        {
-          "source": "Communications Earth & Environment",
-          "date": "2026-11-26",
-          "headline": "Deep learning on screened SHIPS predictors beats operational typhoon intensity guidance",
-          "url": "https://www.nature.com/articles/s43247-026-04229-w",
-          "meta": "Li, Fei, Huang, Cheng · Commun Earth Environ",
-          "summary": "The model uses physically screened SHIPS predictors and outperforms operational western North Pacific intensity guidance at 24-48 h."
+          "date": "2026-11-28",
+          "headline": "Training-free hydrostatic fix gives FourCastNet 3 stable two-year rollouts",
+          "url": "https://arxiv.org/abs/2611.38793",
+          "meta": "Xin Wang et al. · arXiv physics.ao-ph",
+          "summary": "Hydrostatic imbalance in the tropical lower stratosphere shows up before rollouts fail; adjustment plus climatology-based limiters keep the weights unchanged. Global 2 m temperature drifts 0.14-0.44 K cold against ERA5, and 93-97% of storm-track variance is kept."
         },
         {
           "source": "arXiv",
-          "date": "2026-11-27",
-          "headline": "Met Office ML downscaling to 300 m transfers to new areas after five training patches",
-          "url": "https://arxiv.org/abs/2611.37369",
-          "meta": "Blunn, Bull Green, Wetherell, Booth · Met Office",
-          "summary": "The model downscales near-surface temperature from 2.2 km to 300 m over Paris and is 5.6% better than the 2.2 km input. Static high-resolution surface descriptors drive the transfer to unseen terrain."
+          "date": "2026-11-29",
+          "headline": "Vernier downscales HRRR to 100 m using only station supervision",
+          "url": "https://arxiv.org/abs/2611.39922",
+          "meta": "Allen Institute for AI et al. · arXiv cs.LG",
+          "summary": "It learns a residual on a terrain-adjusted physical prior for 2 m temperature, dew point and 10 m wind, then is finetuned to produce ensembles. At unseen stations in held-out 2026 its CRPS beats every probabilistic baseline tested."
         },
         {
           "source": "arXiv",
-          "date": "2026-11-27",
-          "headline": "WRF-AeroMELD tracks particle-resolved aerosol with 10 learned tracers",
-          "url": "https://arxiv.org/abs/2611.36744",
-          "meta": "Curtis, Tang, Riemer, West · submitted to JAMES",
-          "summary": "In an idealized 12 h California run, mean error across six aerosol properties is about 4%, against 12-19% for MOSAIC, TOMAS, MAM4 and MATRIX, which carry 25-362 tracers."
+          "date": "2026-11-29",
+          "headline": "SphereTTC calibrates frozen global forecasters, cutting nRMSE 4.2%",
+          "url": "https://arxiv.org/abs/2611.39581",
+          "meta": "Ziyu Zhou, Jianyu Lai, Tian Zhou, Yuxuan Liang, James Kwok · arXiv",
+          "summary": "Corrections are fitted in closed form in a truncated spherical-harmonic subspace from past forecast-observation pairs, with no retraining. The 4.2% average gain holds across 11 forecasting backbones on ERA5."
         },
         {
           "source": "arXiv",
-          "date": "2026-11-25",
-          "headline": "AlignPre nowcasts precipitation in pixel space with skill-aligned post-training",
-          "url": "https://arxiv.org/abs/2611.34101",
-          "meta": "Yu, Lin, Li · cs.LG",
-          "summary": "The generative nowcaster skips latent compression and is refined by post-training aligned to forecast skill scores rather than reconstruction loss."
+          "date": "2026-11-28",
+          "headline": "AIMIP benchmark finds some AI climate models miss satellite-era warming",
+          "url": "https://arxiv.org/abs/2611.38495",
+          "meta": "Ian Baxter, Katharine Rucker, Bingrui Wu, Pedram Hassanzadeh, Tiffany Shaw · arXiv physics.ao-ph",
+          "summary": "The best AI Model Intercomparison Project entries match physics-based models on land warming and tropical vertical warming structure; others show almost no trend. Fitting the training record does not guarantee physical consistency."
         },
         {
-          "source": "npj Climate and Atmospheric Science",
-          "date": "2026-11-30",
-          "headline": "Global near-inertial wind work rose about 8% from 1979 to 2025",
-          "url": "https://www.nature.com/articles/s41612-026-01605-3",
-          "summary": "A damped-slab model combined with NOAA Global Drifter Program data attributes the rise to stronger near-inertial wind-stress variability, partly offset by mixed-layer depth changes."
+          "source": "Environmental Research Letters",
+          "date": "2026-12-01",
+          "headline": "Warming made the forecast 2026-27 El Niño about six times as likely",
+          "url": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+          "meta": "Aditya Sengupta et al. · Environ. Res. Lett.",
+          "summary": "An event this strong goes from about 1-in-2,000 years preindustrial to about 1-in-300 years now (range 3-18 times as likely). It is also 0.61°C stronger than an equally rare preindustrial event; the analysis uses a forecast that has not yet peaked."
         },
         {
-          "source": "npj Climate and Atmospheric Science",
-          "date": "2026-11-30",
-          "headline": "Passing typhoons suppress hydroxyl radicals over the South China Sea",
-          "url": "https://www.nature.com/articles/s41612-026-01612-4",
-          "meta": "Mei, Zhang, Li · npj Clim Atmos Sci",
-          "summary": "A multitask U-Net applied to 97 typhoons from 2018-2025 finds the strongest low-level OH suppression near closest approach over the central South China Sea."
+          "source": "arXiv",
+          "date": "2026-12-01",
+          "headline": "Genevra emulates monthly climate variability with flow matching",
+          "url": "https://arxiv.org/abs/2612.02227",
+          "meta": "Violette Launeau, Mathieu Vrac, Pierre Gentine et al. · arXiv physics.ao-ph",
+          "summary": "A deterministic forced-response model is paired with a conditional flow-matching model for internal variability, trained on an Earth system model large ensemble. Fine-tuning on reanalysis corrects mean and extreme statistics."
         },
         {
-          "source": "EurekAlert",
-          "date": "2026-11-30",
-          "headline": "Aged toluene products open a missing route to new particle formation",
-          "url": "https://www.eurekalert.org/news-releases/1153630",
-          "meta": "Ojala et al. · Nature Communications",
-          "summary": "Calculations, lab work and modelling trace toluene oxidation through cresols to methylcatechol, whose acidic products form particles. Secondary organic aerosol models omit this pathway."
+          "source": "arXiv",
+          "date": "2026-12-01",
+          "headline": "NimbusAI wraps Pangu, FuXi and Aurora in a multi-agent forecasting platform",
+          "url": "https://arxiv.org/abs/2612.00613",
+          "meta": "Bayley Knights, Erick Giovani Sperandio Nascimento · arXiv",
+          "summary": "Open-weight language models orchestrate six swappable forecast sources, including NWP and on-premise AI models, with declared provenance for every field. It is an orchestration system with no new forecast model."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-01",
+          "headline": "Box-model method forecasts both AMOC tipping points from a pre-collapse state",
+          "url": "https://arxiv.org/abs/2612.01716",
+          "meta": "Conner W. Lester, Dylan E. McNamara, Till J. W. Wagner · arXiv physics.geo-ph",
+          "summary": "The authors constrain the freshwater-forcing and salt-transport balance at the saddle-node folds and cusps, then derive two forecasting methods. This is Part II of a theory series."
         }
       ]
     },
     "industry": {
       "items": [
         {
-          "date": "2026-11-30",
-          "title": "Op-ed urges Congress to fund Space Force's first commercial weather data buy",
-          "body_html": "A <a href=\"https://defensescoop.com/2026/11/30/space-force-commercial-weather-data-congress/\" target=\"_blank\" rel=\"noopener\">DefenseScoop op-ed</a> argues Congress should approve the Space Force's first request to buy environmental monitoring data as a service, noting its next weather satellite replacement has slipped to 2027.",
-          "source_html": "<a href=\"https://defensescoop.com/2026/11/30/space-force-commercial-weather-data-congress/\">DefenseScoop</a>"
+          "date": "2026-12-01",
+          "title": "Envision says its Tianji AI weather model cuts Chinese data-centre power costs",
+          "body_html": "Envision's Tianji model forecasts up to 45 days ahead at 5 km and 10-minute resolution, <a href=\"https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs\" target=\"_blank\" rel=\"noopener\">SCMP reports</a>. The company claims better than 95% accuracy on next-day provincial power demand; Tianji has also placed ahead of 20+ teams in several rounds of ECMWF's AI Weather Quest.",
+          "source_html": "<a href=\"https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs\">South China Morning Post</a>"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "The Weather Network for Business pitches demand and logistics products for El Niño winter",
+          "body_html": "Pelmorex's business arm <a href=\"https://www.globenewswire.com/news-release/2026/12/01/3412700/0/en/milder-winter-higher-stakes-the-weather-network-for-business-warns-canadian-companies-not-to-plan-for-an-easy-season.html\" target=\"_blank\" rel=\"noopener\">forecasts a milder Canadian winter</a> with short, high-impact storms under a strong El Niño. The release pitches its WxDemand, WxImpact and WxContext products for demand forecasting, logistics and advertising.",
+          "source_html": "<a href=\"https://www.globenewswire.com/news-release/2026/12/01/3412700/0/en/milder-winter-higher-stakes-the-weather-network-for-business-warns-canadian-companies-not-to-plan-for-an-easy-season.html\">GlobeNewswire</a>"
         },
         {
           "date": "2026-11-30",
-          "title": "Kepler Communications raises $430M to scale its optical data-relay constellation",
-          "body_html": "Kepler's <a href=\"https://globenewswire.com/news-release/2026/11/30/3411790/0/en/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure.html\" target=\"_blank\" rel=\"noopener\">Series D, led by Georgian</a>, follows a $92M Series C in 2023. Kepler markets the relay network to Earth observation, space domain awareness and defence missions.",
-          "source_html": "<a href=\"https://globenewswire.com/news-release/2026/11/30/3411790/0/en/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure.html\">GlobeNewswire</a>"
+          "title": "Spain becomes fifth signatory of the Mercator International Centre for the Ocean",
+          "body_html": "Spain <a href=\"https://ecomagazine.com/news/research/spain-joins-mercator-international-centre-for-the-ocean-as-fifth-signatory/\" target=\"_blank\" rel=\"noopener\">signed the convention</a> creating the intergovernmental successor to Mercator Ocean International, which runs the Copernicus Marine Service. The treaty moves the operator of Europe's main ocean forecasting service toward intergovernmental status.",
+          "source_html": "<a href=\"https://ecomagazine.com/news/research/spain-joins-mercator-international-centre-for-the-ocean-as-fifth-signatory/\">Environment Coastal &amp; Offshore</a>"
         },
         {
-          "date": "2026-11-30",
-          "title": "PERILS lifts its Raphaela hail and storm loss estimate to EUR 3.655bn",
-          "body_html": "The second estimate for the 26-28 August convective storms in France, Germany, Switzerland and Italy is <a href=\"https://www.insurancebusinessmag.com/uk/news/catastrophe/raphaela-storm-losses-revised-up-to-3-66bn-as-swiss-damage-deepens-599237.aspx\" target=\"_blank\" rel=\"noopener\">about 11% above the first</a>. Switzerland carries the largest share, over 40% of it motor damage, per <a href=\"https://www.artemis.bm/news/perils-lifts-insured-loss-estimate-for-scs-raphaela-to-eur-3-6bn/\" target=\"_blank\" rel=\"noopener\">Artemis</a>. A third estimate is due 28 Feb 2027.",
-          "source_html": "<a href=\"https://www.insurancebusinessmag.com/uk/news/catastrophe/raphaela-storm-losses-revised-up-to-3-66bn-as-swiss-damage-deepens-599237.aspx\">Insurance Business</a>"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "ADB and Japan back $6M of parametric drought cover for three Pacific nations",
-          "body_html": "The <a href=\"https://artemis.bm/news/adb-and-japan-back-6m-pacific-parametric-drought-insurance-pilot-amid-el-nino-risks\" target=\"_blank\" rel=\"noopener\">index-based policies</a> have run since September, and the first early-response payout triggered on 10 Nov in Yap Outer Islands. Payouts depend on pre-agreed drought index thresholds set against El Niño risk.",
-          "source_html": "<a href=\"https://artemis.bm/news/adb-and-japan-back-6m-pacific-parametric-drought-insurance-pilot-amid-el-nino-risks\">Artemis</a>"
+          "date": "2026-12-01",
+          "title": "Planet A closes €200M second fund and widens its remit beyond climate tech",
+          "body_html": "The Berlin VC firm's <a href=\"https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/\" target=\"_blank\" rel=\"noopener\">second fund of about $215M</a> is larger than its €160M first fund. It will now back early-stage European companies outside climate tech as well.",
+          "source_html": "<a href=\"https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/\">TechCrunch</a>"
         }
       ]
     }
