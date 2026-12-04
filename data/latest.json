@@ -1,257 +1,268 @@
 {
-  "digest_date": "2026-12-03",
-  "metar": "DIGEST 030721Z DEC26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-12-04",
+  "metar": "DIGEST 040718Z DEC26 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "Copernicus data show <a href=\"https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat\" target=\"_blank\" rel=\"noopener\">November 2026 averaged more than 2.05°C above pre-industrial</a>, the warmest November on record. In Brussels, EU negotiators <a href=\"https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/\" target=\"_blank\" rel=\"noopener\">extended the carbon border levy to 417 downstream products</a>, and Parliament's environment committee groups <a href=\"https://www.bloomberg.com/news/articles/2026-12-02/eu-environment-lawmakers-reach-deal-on-carbon-reform-changes\" target=\"_blank\" rel=\"noopener\">agreed ETS reform amendments</a>. It was otherwise a quiet week for major datasets.",
+      "overview_html": "WMO says the <a href=\"https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027\" target=\"_blank\" rel=\"noopener\">record El Niño will last until at least March 2027</a>, with central and eastern Pacific anomalies projected near +3.6°C this winter. In Luxembourg, the <a href=\"https://www.euronews.com/2026/12/02/eu-court-limits-brussels-authority-over-industrial-carbon-allowances\" target=\"_blank\" rel=\"noopener\">EU General Court ruled</a> that the Commission overstepped its powers in designating German chemical plants under emissions rules. No new national targets or headline datasets beyond Copernicus' November bulletin, covered yesterday.",
       "items": [
         {
-          "source": "NPR",
+          "source": "WMO",
           "date": "2026-12-03",
-          "headline": "Copernicus puts November 2026 above 2.05°C over pre-industrial, a record",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-          "summary": "The anomaly beat the previous highest monthly anomaly, set in December 2023, by more than a quarter degree Celsius. Copernicus's Samantha Burgess said this El Niño may be adding about twice the typical 0.2°C to global temperatures. The figures are preliminary ahead of the full C3S bulletin."
+          "headline": "WMO expects the record El Niño to last until at least March 2027",
+          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "summary": "WMO gives near-100% odds of El Niño conditions through December-February and January-March, with central and eastern Pacific anomalies projected at a record +3.6°C. Its <a href=\"https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027\" target=\"_blank\" rel=\"noopener\">seasonal update</a> favours above-normal temperatures over nearly all land except parts of North America and northern Asia."
         },
         {
-          "source": "Bloomberg",
+          "source": "Euronews",
           "date": "2026-12-02",
-          "headline": "EU Parliament environment groups agree amendments to carbon market reform",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/eu-environment-lawmakers-reach-deal-on-carbon-reform-changes",
-          "summary": "Five political groups agreed to fewer international credits, slightly faster domestic emission cuts and more free allowances for industry. The committee vote is due next week, and environment ministers meet on 11 December to set the Council's position."
-        },
-        {
-          "source": "Eunews",
-          "date": "2026-12-01",
-          "headline": "EU institutions agree to extend the carbon border levy to 417 downstream products",
-          "url": "https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/",
-          "summary": "The provisional deal brings 417 downstream product codes, mainly steel and aluminium goods, into CBAM from 1 January 2028. It adds temporary exemptions for import price surges and an annual scope review, and still needs Parliament and Council approval."
+          "headline": "EU court rules the Commission exceeded its powers in a carbon allowance case",
+          "url": "https://www.euronews.com/2026/12/02/eu-court-limits-brussels-authority-over-industrial-carbon-allowances",
+          "summary": "The General Court partly annulled a Commission decision that designated specific INEOS and Dow plants in Germany as exceeding emissions thresholds. The wider ETS framework is unaffected, and the rulings <a href=\"https://www.eunews.it/en/2026/12/02/industrial-emissions-court-rules-against-the-commission-it-does-not-have-the-power-to-designate-non-compliant-plants/\" target=\"_blank\" rel=\"noopener\">can be appealed</a> on points of law."
         }
       ]
     },
     "weather": {
       "major_events": [
         {
-          "name": "Gulf Coast severe storms (Louisiana, Mississippi)",
-          "status": "Level 2 risk Thu night into Fri morning",
-          "impact": "SPC slight risk (level 2 of 5) from East Texas into the lower Mississippi Valley, including Shreveport and Monroe, with damaging gusts and a few tornadoes. A level 2 of 4 flash flood risk covers Louisiana, Mississippi and Alabama."
-        },
-        {
-          "name": "Southern California atmospheric river",
-          "status": "Over; flood threat shifted to Southwest",
-          "impact": "Parts of Ventura County topped 10 inches in 24 hours and Lancaster logged 4.67 inches, its wettest day on record. A Lake Sherwood resident swept away by a debris flow is presumed dead."
-        },
-        {
           "name": "Eastern Australia heatwave",
-          "status": "Extreme warning, peak Fri 4 Dec",
-          "impact": "BoM's top-level warning covers Sydney, the Illawarra and the South Coast. Central Sydney is forecast to reach 35°C Thursday and 37°C Friday, with western suburbs near 40°C."
-        },
-        {
-          "name": "Southeast Brazil record rain",
-          "status": "Storm alert for Juiz de Fora Thu 3 Dec",
-          "impact": "After a record November above 450 mm, about 100 mm fell on 2 Dec. Inmet warns of 50-100 mm a day, hail and gusts of 60-100 km/h."
-        },
-        {
-          "name": "St. Johns River flood, Central Florida",
-          "status": "Major flood, slow fall into mid-December",
-          "impact": "The river near DeLand is forecast to hold near 6.6 ft, above its former record (flood stage 4.0 ft). Volusia County counts more than 1,700 damaged properties and about $40.5M in losses."
+          "status": "Peaked Fri 4 Dec; warning into weekend",
+          "impact": "Sydney Observatory Hill reached 39.4°C, its hottest December day since 2005, with Richmond 41.7°C and Penrith 41°C. Severe to extreme heatwave warnings and total fire bans continue."
         },
         {
           "name": "Ecuador and northern Peru El Niño floods",
-          "status": "Peru red alert for Tumbes and Piura",
-          "impact": "Ecuador reports 35 dead and 136,368 affected since 29 August. Senamhi has a red alert for extreme rain on Peru's north coast, with up to 80 mm a day possible by Friday."
+          "status": "Peru red alert extended to Sat 5 Dec",
+          "impact": "Senamhi extended its red alert for Tumbes and Piura with 70-80 mm a day and locally over 100 mm. More than 900 people are affected in Piura; Ecuador's toll stands at 35 dead."
         },
         {
-          "name": "Malaysia monsoon flash floods",
-          "status": "Evacuations rising; unsettled to 7 Dec",
-          "impact": "Flash floods forced 696 pupils and teachers out of a Shah Alam school on 1 Dec, and evacuee numbers rose in Selangor, Perak and Melaka. Selangor has readied 1,161 relief centres."
+          "name": "St. Johns River flood, Central Florida",
+          "status": "Record crest near DeLand, slow fall",
+          "impact": "The river near DeLand stands at 6.5 ft, above its former record and 3 ft over bankfull, and should ease only to about 6.3 ft next week. Volusia and Lake counties remain under warnings."
         },
         {
           "name": "Southeast and Central Europe cold snap",
-          "status": "Frost and freezing rain, 2-6 Dec",
-          "impact": "Minimums near −20°C are forecast in Bulgaria, Serbia, Romania and southern Poland, with freezing rain and icy roads. Poland's Czarny Dunajec fell to −23.2°C in late November."
+          "status": "Freezing rain risk through 6 Dec",
+          "impact": "Kosanica, Montenegro fell to −24.8°C on 2 Dec, reported as a December record. Romania's alert runs to Monday, and freezing rain is forecast for Bulgaria, Serbia, Romania, Slovakia, Poland and Ukraine."
         },
         {
-          "name": "Great Basin and Wasatch snowstorm",
-          "status": "Warnings Thu 3 Dec to Sat 5 Dec",
-          "impact": "NWS Elko expects 30-48 inches in Nevada's Ruby Mountains. Utah's Wasatch could get 8-16 inches, over 20 at Alta and Brighton."
+          "name": "Wasatch and Great Basin snowstorm",
+          "status": "Snow Thu night to early Sun 6 Dec",
+          "impact": "NWS Salt Lake City expects 8-16 inches in the mountains and 20 inches or more in the Upper Cottonwoods. Valleys may get 0.5-3 inches Friday evening into Saturday."
         },
         {
-          "name": "Bay of Bengal low and Tamil Nadu rain",
-          "status": "Low moving west; rain to 6 Dec",
-          "impact": "IMD tracks a low over the southeast Bay of Bengal that may become a depression heading toward Sri Lanka and south Tamil Nadu. Heavy rain is forecast in 11 Tamil Nadu districts on Thursday."
+          "name": "Malaysia monsoon floods",
+          "status": "Thunderstorm warnings for 8 states",
+          "impact": "MetMalaysia warned of heavy rain in Kedah, Kelantan, Selangor, Negeri Sembilan, Johor, Sabah and others, with seas up to 4.5 m. Selangor evacuees fell to 135 while Perak's numbers rose."
+        },
+        {
+          "name": "Tamil Nadu rain, Bay of Bengal low",
+          "status": "Heavy rain in 4 southern districts",
+          "impact": "The low over the southwest Bay of Bengal drifts west through 5 Dec. Ramanathapuram closed schools; Chennai expects only light rain."
+        },
+        {
+          "name": "Gulf Coast severe storms",
+          "status": "Over; damage surveys pending",
+          "impact": "A tornado watch covered 39 counties and parishes in Louisiana, East Texas and Arkansas on 3 Dec, with warnings on the Mississippi coast. No touchdown had been confirmed at last report."
         }
       ],
-      "overview_html": "A cold front brings <a href=\"https://weather.com/2026/12/01/storms/severe/video/severe-storms-texas-louisiana-mississippi-jackson-baton-rouge\" target=\"_blank\" rel=\"noopener\">tornado and flash flood risk to Louisiana and Mississippi</a> tonight. Southern California's storm has passed after <a href=\"https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles\" target=\"_blank\" rel=\"noopener\">Lancaster's 4.67-inch record day</a>, while Sydney's extreme heatwave peaks Friday near 40°C in the west. Peru has a <a href=\"https://www.infobae.com/peru/2026/12/02/senamhi-activa-alerta-roja-por-lluvias-extremas-en-tumbes-y-piura-y-advierte-precipitaciones-en-la-sierra/\" target=\"_blank\" rel=\"noopener\">red alert for El Niño rain in Tumbes and Piura</a>.",
+      "overview_html": "Sydney had its <a href=\"https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave/107451878\" target=\"_blank\" rel=\"noopener\">hottest December day since 2005</a> at 39.4°C, with western suburbs above 41°C. Peru <a href=\"https://larepublica.pe/sociedad/2026/12/03/senamhi-alerta-por-lluvias-de-hasta-70-mm-y-noches-de-27-c-en-piura-y-tumbes-desde-hoy-hasta-el-domingo-6-de-diciembre-130827\" target=\"_blank\" rel=\"noopener\">extended its red alert</a> for Tumbes and Piura through the weekend as El Niño rain continues, and the <a href=\"https://www.defconlevel.com/alert/2026-12-04-nws-noaa-weather-flood-warning-st-johns-river-near-deland-lake-volusia\" target=\"_blank\" rel=\"noopener\">St. Johns River near DeLand</a> sits above its old record. Utah braces for <a href=\"https://ksl.com/article/51649506/winter-storm-watch-advisories-issued-ahead-of-storm-heading-to-utah\" target=\"_blank\" rel=\"noopener\">up to 2 feet of mountain snow</a> by Sunday.",
       "items": [
         {
-          "source": "The Weather Channel",
+          "source": "ABC News",
+          "date": "2026-12-04",
+          "headline": "Sydney hits 39.4°C, its hottest December day since 2005",
+          "url": "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave/107451878",
+          "summary": "Richmond reached 41.7°C, Penrith 41°C and Bankstown 40.8°C as the heatwave peaked on Friday. The Bureau of Meteorology's severe to extreme heatwave warning stays in force into the weekend."
+        },
+        {
+          "source": "Nation Press",
+          "date": "2026-12-04",
+          "headline": "Heavy rain narrows to four southern Tamil Nadu districts",
+          "url": "https://www.nationpress.com/all/heavy-rain-for-4-tn-districts-schools-shut",
+          "summary": "The Chennai Regional Meteorological Centre forecast heavy rain in four southern districts on Friday, down from 11 a day earlier, and Ramanathapuram shut schools. The Bay of Bengal low is expected to drift west through 5 December."
+        },
+        {
+          "source": "RTM",
+          "date": "2026-12-04",
+          "headline": "MetMalaysia issues thunderstorm and heavy rain warnings for eight states",
+          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/amaran-ribut-petir-hujan-lebat-di-lapan-negeri-hingga-4-petang-ini/",
+          "summary": "Warnings cover parts of Kedah, Kelantan, Selangor, Negeri Sembilan, Johor and Sabah until 4 pm. In Selangor, <a href=\"https://mediaselangor.com/ms/2026/12/410917\" target=\"_blank\" rel=\"noopener\">four relief centres have closed</a> and 135 evacuees remain in three."
+        },
+        {
+          "source": "NWS Melbourne",
+          "date": "2026-12-04",
+          "headline": "St. Johns River near DeLand holds at 6.5 ft, above its former record",
+          "url": "https://www.defconlevel.com/alert/2026-12-04-nws-noaa-weather-flood-warning-st-johns-river-near-deland-lake-volusia",
+          "summary": "Bankfull stage is 3.5 ft, and the river is forecast to fall only to about 6.3-6.4 ft next week. Near Astor it holds near 4.3 ft, just under the 4.5 ft major flood stage."
+        },
+        {
+          "source": "La República",
+          "date": "2026-12-03",
+          "headline": "Senamhi extends red alert for Tumbes and Piura through Saturday",
+          "url": "https://larepublica.pe/sociedad/2026/12/03/senamhi-alerta-por-lluvias-de-hasta-70-mm-y-noches-de-27-c-en-piura-y-tumbes-desde-hoy-hasta-el-domingo-6-de-diciembre-130827",
+          "summary": "The warning covers rain of 70-80 mm a day and nights near 27°C, with <a href=\"https://andina.pe/agencia/noticia-alerta-roja-tumbes-y-piura-lluvias-fuertes-a-extremas-caerian-nuevamente-este-viernes-1102350.aspx\" target=\"_blank\" rel=\"noopener\">locally over 100 mm</a> in Tumbes, Sullana and Piura. Peru's agriculture minister <a href=\"https://rpp.pe/politica/gobierno/lluvias-en-piura-dejan-mas-de-900-damnificados-senalo-marco-vinelli-titular-del-midagri-noticia-1721148\" target=\"_blank\" rel=\"noopener\">counts more than 900 people affected</a> in Piura."
+        },
+        {
+          "source": "Nacionale",
+          "date": "2026-12-03",
+          "headline": "Tornado watch covers 39 counties from East Texas to Mississippi",
+          "url": "https://www.nacionale.com/en/articles/is-there-a-tornado-warning-right-now-mississippi-louisiana-texas-december-3",
+          "summary": "Tornado warnings moved from East Texas and Louisiana onto the Mississippi Gulf Coast on Thursday evening, including Hancock, Harrison and Pearl River counties. No touchdown had been confirmed at the time of writing."
+        },
+        {
+          "source": "PhilNews",
           "date": "2026-12-02",
-          "headline": "Flash flood threat shifts from Los Angeles into the desert Southwest",
-          "url": "https://weather.com/2026/12/02/forecast/regional/high-risk-flood-threat-severe-storms-southwest-los-angeles",
-          "summary": "Lancaster logged 4.67 inches on Tuesday, beating its single-day record of 3.59 inches from August 2023. Parts of Ventura County topped 10 inches in 24 hours before the storm moved inland toward the Southwest."
-        },
-        {
-          "source": "Infobae",
-          "date": "2026-12-02",
-          "headline": "Senamhi issues red alert for extreme rain in Tumbes and Piura",
-          "url": "https://www.infobae.com/peru/2026/12/02/senamhi-activa-alerta-roja-por-lluvias-extremas-en-tumbes-y-piura-y-advierte-precipitaciones-en-la-sierra/",
-          "summary": "Peru's weather service expects up to 80 mm a day on the north coast by Friday as El Niño rains spread. Civil defence warns of debris flows in Piura, and Senamhi says rain may reach Lima's coast by late December."
-        },
-        {
-          "source": "El Diario (Ecuador)",
-          "date": "2026-11-30",
-          "headline": "Ecuador's El Niño rain death toll rises to 35",
-          "url": "https://www.eldiario.ec/ecuador/las-lluvias-no-dan-tregua-35-muertos-y-mas-de-136000-afectados-por-las-lluvias-en-ecuador-30112026/",
-          "summary": "Rains since 29 August have affected 136,368 people, up from 77,510 in mid-November. Most flooding is on the coast, led by Guayas and Manabí."
-        },
-        {
-          "source": "Spectrum News 13",
-          "date": "2026-11-30",
-          "headline": "Volusia County counts more than 1,700 properties damaged by St. Johns flooding",
-          "url": "https://mynews13.com/fl/orlando/news/2026/11/30/more-than-1700-volusia-county-properties-damaged-by-flooding",
-          "summary": "Estimated losses stand at about $40.5 million, and Volusia was added to the presidential disaster declaration. Officials warn water could take weeks to recede in some neighbourhoods."
-        },
-        {
-          "source": "Malay Mail",
-          "date": "2026-12-01",
-          "headline": "MetMalaysia warns of heavy rain and strong winds for KL, Selangor and seven states",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/01/storm-alert-heavy-rain-and-strong-winds-forecast-for-kl-selangor-and-seven-states/245514",
-          "summary": "The warning came hours before flash floods trapped nearly 700 pupils and teachers at a Setia Alam school. Evacuee numbers have since risen in Selangor, Perak and Melaka."
-        },
-        {
-          "source": "Acessa.com",
-          "date": "2026-12-02",
-          "headline": "Inmet puts Juiz de Fora on storm alert with gusts up to 100 km/h",
-          "url": "https://www.acessa.com/cidade/2026/12/345343-juiz-de-fora-tem-alerta-de-tempestade-com-risco-de-granizo-e-ventos-de-ate-100-km-h-para-esta-quinta-feira-3.html",
-          "summary": "The yellow alert for Thursday 3 December calls for 50-100 mm of rain a day and possible hail. The city had its wettest November on record, above 450 mm."
-        },
-        {
-          "source": "Pogodnik",
-          "date": "2026-12-01",
-          "headline": "Arctic air brings frost near −20°C to southeast Europe through 6 December",
-          "url": "https://pogodnik.com/en/news/arctic-cold-outbreak-europe-december-2-6-2026-freezing-rain",
-          "summary": "The coldest nights are forecast in Bulgaria, Serbia, Romania and southern Poland, with freezing rain and icy roads. Bulgaria's met service has a yellow cold and ice warning for nearly the whole country."
+          "headline": "PAGASA flags flood and landslide risk in Northern Luzon from a shear line",
+          "url": "https://philnews.ph/2026/12/02/scattered-rains-thunderstorms-to-persist-across-ph-wednesday-pagasa-flags-flood-landslide-risk-in-northern-luzon-mindanao",
+          "summary": "PAGASA forecast scattered rain and thunderstorms nationwide, with the shear line and northeast monsoon driving heavy rain over Cagayan Valley and the Cordillera. No tropical cyclone is active near the Philippines."
         }
       ]
     },
     "renewables": {
-      "overview_html": "A cold, windless spell drove Europe's biggest power price spike of the season, with German day-ahead power <a href=\"https://www.energyconnects.com/news/gas-lng/2026/december/europe-power-prices-surge-to-2022-high-as-wind-output-collapses/\" target=\"_blank\" rel=\"noopener\">doubling to €558/MWh</a> for Thursday as wind output was forecast to collapse. BloombergNEF found <a href=\"https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/\" target=\"_blank\" rel=\"noopener\">battery pack prices rose 5%</a> in 2026. In Australia, NSW reserve margins <a href=\"https://apac.dtn.com/energy/nsw-energy-demand-to-rise-as-western-sydney-hits-the-low-40s/\" target=\"_blank\" rel=\"noopener\">narrow into Friday's heatwave peak</a>.",
+      "overview_html": "Europe's low-wind cold spell pushed <a href=\"https://cphpost.dk/2026-12-03/news/round-up/electricity-prices-in-denmark-set-to-reach-their-highest-level-in-13-years-today/\" target=\"_blank\" rel=\"noopener\">Danish power prices to a 13-year high</a> and a German quarter-hour to <a href=\"https://pollar.news/en/event/german-power-hits-994-euros\" target=\"_blank\" rel=\"noopener\">€994/MWh</a> on 3 December. In Texas, <a href=\"https://pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project\" target=\"_blank\" rel=\"noopener\">automated hail stow</a> kept module damage under 0.02% at a 452 MW solar site. AEMO flagged a <a href=\"https://wattclarity.com.au/articles/2026/12/04dec-forecast-lor3-sa/\" target=\"_blank\" rel=\"noopener\">possible reserve shortfall in South Australia</a> for Friday evening during the first summer heat.",
       "items": [
         {
-          "source": "Bloomberg via Energy Connects",
+          "source": "WattClarity",
+          "date": "2026-12-04",
+          "headline": "AEMO flags a possible LOR3 shortfall in South Australia for Friday evening",
+          "url": "https://wattclarity.com.au/articles/2026/12/04dec-forecast-lor3-sa/",
+          "summary": "AEMO's market notice covered a short evening window on 4 December and said it was checking whether the forecast was valid; WattClarity judged it spurious. It came during the season's first heat event across the southeast."
+        },
+        {
+          "source": "Copenhagen Post",
+          "date": "2026-12-03",
+          "headline": "Danish electricity prices reach their highest level in 13 years",
+          "url": "https://cphpost.dk/2026-12-03/news/round-up/electricity-prices-in-denmark-set-to-reach-their-highest-level-in-13-years-today/",
+          "summary": "The spike came as cold, still weather cut wind output across northern Europe. Germany's day-ahead market cleared <a href=\"https://pollar.news/en/event/german-power-hits-994-euros\" target=\"_blank\" rel=\"noopener\">€994.19/MWh</a> for the 16:45-17:00 quarter-hour the same day."
+        },
+        {
+          "source": "Le Private Banker",
           "date": "2026-12-02",
-          "headline": "German day-ahead power doubles to €558/MWh as wind output collapses in a cold snap",
-          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-power-prices-surge-to-2022-high-as-wind-output-collapses/",
-          "summary": "German wind output was forecast to fall from more than 20 GW to around 2 GW, while UK day-ahead power for Thursday settled at £327/MWh on Epex Spot. TransnetBW asked southwest German consumers to cut evening use for the first time in 2026 because of grid congestion."
+          "headline": "UK day-ahead power hits £327/MWh as wind falls toward 4.5 GW",
+          "url": "https://leprivatebanker.com/2026/12/02/uk-and-german-power-prices-hit-highest-since-2022-as-wind-output-collapses-in-a-cold-snap/",
+          "summary": "Thursday power settled at its highest since 2022 on Epex Spot, with peak demand above 42 GW. <a href=\"https://www.bloomberg.com/news/articles/2026-12-02/icy-december-blast-and-low-wind-pressure-europe-s-energy-markets\" target=\"_blank\" rel=\"noopener\">Bloomberg reports</a> that some models bring milder air back to western Europe late next week, but forecasters warn the cold could linger."
         },
         {
-          "source": "BloombergNEF",
-          "date": "2026-12-01",
-          "headline": "BloombergNEF finds lithium-ion pack prices rose 5% to $117/kWh in 2026",
-          "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
-          "summary": "Stationary storage packs rose the most, up 23% to $89/kWh, as storage demand, material costs and Chinese tax and export-rebate changes pushed prices up. It is only the second annual rise since 2010. BNEF expects prices to fall back to about $112/kWh in 2027."
+          "source": "pv magazine USA",
+          "date": "2026-12-02",
+          "headline": "Hail stow keeps damage under 0.02% at a 452 MW Texas solar project",
+          "url": "https://pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project",
+          "summary": "Fewer than 200 of 1,097,778 modules were damaged when hail hit the West Texas site, and no insurance claims were tied to the arrays. Clearway is rolling out forecast-triggered tracker stowing across its fleet."
         },
         {
-          "source": "DTN",
-          "date": "2026-12-01",
-          "headline": "NSW reserve margin set to narrow to about 1,770 MW as Western Sydney heads for 41°C",
-          "url": "https://apac.dtn.com/energy/nsw-energy-demand-to-rise-as-western-sydney-hits-the-low-40s/",
-          "summary": "AEMO's 1 December outlook showed NSW reserves falling from about 3,850 MW on Wednesday to 1,690 MW on Saturday, though no Lack of Reserve conditions were forecast. Warm nights are expected to keep demand high into the evening peaks."
+          "source": "ABC News",
+          "date": "2026-12-02",
+          "headline": "Portland wind farm operators face 20 safety charges after a 2024 turbine fire",
+          "url": "https://abc.net.au/news/2026-12-02/portland-wind-farm-faces-20-charges-over-alleged-safety-breaches/107450984",
+          "summary": "Energy Safe Victoria alleges bearing defects in the turbine that burned went unaddressed for more than a year. Similar problems were found in four other turbines."
         }
       ]
     },
     "science": {
-      "overview_html": "Barnes and colleagues argue that AI emulators trained on coupled Earth-system output <a href=\"https://arxiv.org/abs/2612.03601\" target=\"_blank\" rel=\"noopener\">cannot learn true causal sensitivity between components</a>. A JEDI study finds the <a href=\"https://arxiv.org/abs/2612.02723\" target=\"_blank\" rel=\"noopener\">137-level AIFS passes observation screening for most data types</a>. A U-Net ocean-bias correction <a href=\"https://www.nature.com/articles/s41612-026-01611-5\" target=\"_blank\" rel=\"noopener\">cuts projected late-century ENSO amplitude from 1.20 to 0.86 °C</a>.",
+      "overview_html": "Two arXiv preprints target cheaper probabilistic forecasts: <a href=\"https://arxiv.org/abs/2612.05152\" target=\"_blank\" rel=\"noopener\">Hyan</a> cuts CRPS about 8% against IFS ENS at a tenth of ArchesWeatherGen's cost, and <a href=\"https://arxiv.org/abs/2612.05767\" target=\"_blank\" rel=\"noopener\">Rescene-S2S</a> gets 99% sign accuracy on its most confident week-3 temperature calls. A <a href=\"https://arxiv.org/abs/2612.04572\" target=\"_blank\" rel=\"noopener\">diffusion model</a> extends a 12.5 km Arctic sea-ice record back to 1987. A <a href=\"https://arxiv.org/abs/2612.06265\" target=\"_blank\" rel=\"noopener\">cloud study</a> finds ignoring emission plumes halves estimated aerosol cooling.",
       "items": [
         {
           "source": "arXiv",
+          "date": "2026-12-03",
+          "headline": "Hyan generates weather ensembles with one forward pass per member",
+          "url": "https://arxiv.org/abs/2612.05152",
+          "meta": "arXiv cs.LG",
+          "summary": "The model injects state-dependent noise into hidden layers instead of running diffusion sampling. On WeatherBench2 at 1.5°, its deep-ensemble variant cuts CRPS about 8.2% against IFS ENS over days 1-5 and matches ArchesWeatherGen at about 10.5% of the inference cost."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "headline": "Rescene-S2S gets 99% sign accuracy on its most confident week-3 forecasts",
+          "url": "https://arxiv.org/abs/2612.05767",
+          "meta": "Cheon · arXiv cs.LG",
+          "summary": "A latent 'slow clock' generates weekly means while two grid 'fast clocks' step the 1.5° state for weeks 3-6. Its top 5% most confident week-3 temperature forecasts have the right sign 99.0% of the time, against 89.7% for IFS and 91.8% for FuXi-S2S."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "headline": "Resolving emission plumes doubles stratocumulus aerosol cooling estimates",
+          "url": "https://arxiv.org/abs/2612.06265",
+          "meta": "Hernandez, Mayer & Glassmeier · arXiv physics.ao-ph",
+          "summary": "Mesoscale anthropogenic aerosol plumes perturb stratocumulus initial conditions in at least 3% of cases. Accounting for them doubles the cooling from cloud transitions, implying current estimates of cloud-mediated aerosol forcing are too low."
+        },
+        {
+          "source": "arXiv",
           "date": "2026-12-02",
-          "headline": "Barnes group finds AI Earth-system emulators lose true causal sensitivity",
-          "url": "https://arxiv.org/abs/2612.03601",
-          "meta": "Barnes et al. · arXiv physics.ao-ph",
-          "summary": "Using a two-component Lorenz-96 system where causal links can be computed exactly, the authors show autoregressive emulators fail to recover cross-component sensitivity because each component's data already carries the others' imprint. Training on a deliberately non-physical forcing sequence restored it."
+          "headline": "Diffusion model extends a 12.5 km Arctic sea-ice record back to 1987",
+          "url": "https://arxiv.org/abs/2612.04572",
+          "meta": "Kvanum et al. · arXiv physics.ao-ph",
+          "summary": "The Norwegian Meteorological Institute team converts SSM/I data into AMSR-like brightness temperatures, then derives sea-ice concentration at 12.5 km. The reconstruction shows smaller ice extent than existing records, and its leads behave like AMSR-derived ones."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-02",
+          "headline": "AOG-Net pairs ocean graphs with bidirectional Mamba for SST forecasts",
+          "url": "https://arxiv.org/abs/2612.02988",
+          "meta": "Zhou et al. · IEEE TGRS (accepted)",
+          "summary": "The model builds a Gaussian-kernel graph over ocean grid cells and runs Mamba blocks in both time directions. It beats all baselines on every dataset and horizon tested, with the largest gain on the Bohai Sea."
+        },
+        {
+          "source": "Nature Climate Change",
+          "date": "2026-12-02",
+          "headline": "Northern Indian Ocean marine heatwaves tied to stronger coastal monsoon rain",
+          "url": "https://www.nature.com/articles/s41558-026-02840-5",
+          "meta": "Research highlight on Gupta et al. · Climatic Change",
+          "summary": "After removing El Niño and Indian Ocean Dipole signals, more marine heatwaves over 1993-2024 went with heavier rain on the eastern Arabian Sea coast and northern Bay of Bengal. The authors suggest persistent heatwaves could help predict monsoon rainfall."
         },
         {
           "source": "arXiv",
           "date": "2026-12-01",
-          "headline": "JEDI interface checks AIFS and NeuralGCM against raw observations",
-          "url": "https://arxiv.org/abs/2612.02723",
-          "meta": "Hardy Gas et al. · arXiv",
-          "summary": "A new JEDI interface computes observation-minus-forecast departures for radiosondes, aircraft, satellite winds and radiances over daily 30-hour runs. The 137-level AIFS met screening criteria for most observation types, while missing variables such as cloud dominated other results."
+          "headline": "Learned cyclone intensity estimator disagrees with itself by 9.71 kt across satellites",
+          "url": "https://arxiv.org/abs/2612.00055",
+          "meta": "Biswas, Alam & Moni · NeurIPS 2026 CCAI workshop",
+          "summary": "Using HURSAT-B1 cases where two geostationary satellites imaged the same storm in the same slot, the authors find a 9.71 kt gap that grows with viewing-angle difference."
         },
         {
-          "source": "arXiv",
-          "date": "2026-12-02",
-          "headline": "Axolotl writes NWS-style forecast discussions from Aurora's internal state",
-          "url": "https://arxiv.org/abs/2612.03043",
-          "meta": "Panos et al. · arXiv cs.LG",
-          "summary": "The framework links an AI weather model's latent representation directly to a language model, trained on more than 800,000 pairs of weather states and NWS area forecast discussions across ten regions from 2007 to 2022. It is model-agnostic, which opens a path to automated forecaster text from any AI model."
-        },
-        {
-          "source": "arXiv",
-          "date": "2026-12-01",
-          "headline": "SamudrACE coupled emulator reproduces ENSO feedbacks but misses very strong events",
-          "url": "https://arxiv.org/abs/2612.02784",
-          "meta": "Rivera Tello et al. · arXiv physics.ao-ph",
-          "summary": "Five 500-year control runs were compared with GFDL-CM4, reanalyses and 37 CMIP6 models. The emulator keeps the tropical Pacific mean state and recharge-oscillator period, but weaker stochastic forcing gives smaller, more regular ENSO and almost no very strong events. Submitted to Journal of Climate."
-        },
-        {
-          "source": "npj Climate and Atmospheric Science",
-          "date": "2026-12-02",
-          "headline": "U-Net ocean-bias correction cuts projected late-century ENSO amplitude to 0.86 °C",
-          "url": "https://www.nature.com/articles/s41612-026-01611-5",
-          "summary": "A U-Net trained on forced ocean-only simulations was applied to coupled-model output. Under high emissions, the multi-model end-of-century ENSO amplitude falls from 1.20 °C to 0.86 °C and inter-model spread narrows from 0.31 °C to 0.24 °C."
-        },
-        {
-          "source": "npj Climate and Atmospheric Science",
-          "date": "2026-12-01",
-          "headline": "Earth's seasonal temperature centroid swing narrowed about 2.76 km a year since 1982",
-          "url": "https://www.nature.com/articles/s41612-026-01602-6",
-          "summary": "The authors define a temperature-weighted centroid of global surface temperature and track its seasonal migration over 1982 to 2021. Its southern limit moved equatorward about 3.06 km a year while the northern limit barely shifted, driven mainly by Northern Hemisphere high-latitude warming."
-        },
-        {
-          "source": "Nature Communications",
-          "date": "2026-12-02",
-          "headline": "Hokkaido team traces glacial CO₂ drawdown to two-layer deep-ocean carbon storage",
-          "url": "https://www.nature.com/articles/s41467-026-79497-3",
-          "meta": "Iwasaki et al. · Nature Communications",
-          "summary": "Four South Pacific sediment cores from 1,000 to 4,000 m, read with X-ray CT of foraminifera shells, show carbon-rich water at 1,000 to 2,000 m above carbon-poor water below 3,000 m. Pacific water flowing into the Atlantic added about 66 billion tonnes of stored carbon, roughly 62% of one major CO₂ decline."
-        },
-        {
-          "source": "Global Biogeochemical Cycles",
-          "date": "2026-12-02",
-          "headline": "High-latitude warming will temporarily push oxygen into tropical subsurface waters",
-          "url": "https://phys.org/news/2026-12-global-ocean-deoxygenating-tropical.html",
-          "meta": "Gao et al. · Global Biogeochemical Cycles",
-          "summary": "Model experiments that warmed and freshened only the tropics or only higher latitudes show the projected tropical oxygen gain comes from high-latitude change deepening density layers. The gain should fade over several centuries, and observations so far still show tropical thermocline oxygen declining."
+          "source": "Biogeosciences",
+          "date": "2026-12-04",
+          "headline": "Tropical Pacific and Southern Ocean CO₂ fluxes vary together over 66 years",
+          "url": "https://bg.copernicus.org/articles/23/8779/2026/index.html",
+          "meta": "Wong et al. · Biogeosciences 23",
+          "summary": "Using the LDEO-Hybrid Physics Data product for 1959-2024, the leading decadal mode of air-sea CO₂ flux shows the two regions moving with the same sign. Pan-Pacific climate variability organizes the pattern."
         }
       ]
     },
     "industry": {
       "items": [
         {
-          "date": "2026-12-02",
-          "title": "AccuWeather puts Southern California storm losses at $8-12 billion",
-          "body_html": "The <a href=\"https://www.tampafp.com/southern-california-storm-leaves-up-to-12-billion-in-damage-as-one-day-rain-shatters-records/\" target=\"_blank\" rel=\"noopener\">preliminary estimate</a> covers Southern California, Arizona and southern Nevada, with losses centered in Los Angeles and Ventura counties and indirect business disruption as the largest share. AccuWeather separately <a href=\"https://www.tampafp.com/gusts-batter-post-holiday-commute-as-northeast-u-s-tallies-17-billion-storm-toll/\" target=\"_blank\" rel=\"noopener\">put the Thanksgiving coastal storm</a> at $14-17 billion in total damage and economic loss.",
-          "source_html": "<a href=\"https://www.tampafp.com/southern-california-storm-leaves-up-to-12-billion-in-damage-as-one-day-rain-shatters-records/\">Tampa Free Press</a>"
+          "date": "2026-12-03",
+          "title": "Helios AI and Barchart launch a daily crop climate-risk index",
+          "body_html": "The <a href=\"https://www.prnewswire.com/news-releases/helios-ai-and-barchart-launch-climate-risk-index-first-daily-measure-of-climate-stress-on-major-crops-302956438.html\" target=\"_blank\" rel=\"noopener\">Helios Climate Risk Index</a> starts with more than 200 daily series across six crops in 22 countries, scored 0-100 for drought, excess rain, cold and heat stress, with history to 2016. Distribution through Barchart's cmdtyView puts weather-derived signals directly on commodity traders' screens.",
+          "source_html": "<a href=\"https://www.prnewswire.com/news-releases/helios-ai-and-barchart-launch-climate-risk-index-first-daily-measure-of-climate-stress-on-major-crops-302956438.html\">PR Newswire</a>"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Tencent opens CarbonX 3.0 with an AI typhoon and rainfall forecasting track",
+          "body_html": "The <a href=\"https://www.prnewswire.com/apac/news-releases/tencent-launches-carbonx-3-0-to-bring-ai-into-the-physical-world-for-climate-action-302955586.html\" target=\"_blank\" rel=\"noopener\">programme</a> commits more than RMB 350M across three phases, with the forecasting track piloted in the Greater Bay Area and ECMWF listed as a supporter. Applications close 31 May 2027 and field tests run June to December 2027.",
+          "source_html": "<a href=\"https://www.prnewswire.com/apac/news-releases/tencent-launches-carbonx-3-0-to-bring-ai-into-the-physical-world-for-climate-action-302955586.html\">PR Newswire</a>"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "NOAA closes a 2026 hurricane season of a quiet Atlantic and active Pacific",
+          "body_html": "NOAA's <a href=\"https://rigzone.com/news/noaa_dubs_2026_hurricane_season_a_year_of_contrasts-03-dec-2026-185234-article\" target=\"_blank\" rel=\"noopener\">season recap</a> contrasts the El Niño-suppressed Atlantic with a record Pacific and notes NHC adopted a new track cone graphic this year.",
+          "source_html": "<a href=\"https://rigzone.com/news/noaa_dubs_2026_hurricane_season_a_year_of_contrasts-03-dec-2026-185234-article\">Rigzone</a>"
         },
         {
           "date": "2026-12-02",
-          "title": "Saildrone Voyager completes its first Arctic Circle mission for NOAA",
-          "body_html": "The 10-meter uncrewed Voyager covered about <a href=\"https://oceannews.com/news/milestones/saildrone-voyager-completes-first-arctic-circle-mission-with-noaa\" target=\"_blank\" rel=\"noopener\">3,600 nautical miles over three months</a>, sailing from Dutch Harbor, Alaska, and crossing the Bering Strait twice. It collected weather and ocean observations near the ice edge, the first time a Voyager has operated north of the Arctic Circle.",
-          "source_html": "<a href=\"https://oceannews.com/news/milestones/saildrone-voyager-completes-first-arctic-circle-mission-with-noaa\">Ocean News &amp; Technology</a>"
+          "title": "EIB and ECMWF launch ClimateSET, a free climate-hazard screening tool",
+          "body_html": "<a href=\"https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/\" target=\"_blank\" rel=\"noopener\">ClimateSET</a> lets users pick an activity, its lifetime to 2100 and up to 10 locations, then flags hazards from Copernicus C3S projections. Built with Lobelia Earth and AtkinsRéalis, it supports the EIB's €30bn adaptation target and is <a href=\"https://www.edie.net/eu-launches-new-tool-to-screen-climate-risks-in-investment-projects/\" target=\"_blank\" rel=\"noopener\">free to use</a>, beside paid screening products from climate-risk vendors.",
+          "source_html": "<a href=\"https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/\">ESG Today</a>"
         },
         {
-          "date": "2026-12-02",
-          "title": "Senate appropriators urge NOAA to build its own reanalysis for AI weather models",
-          "body_html": "AGU's policy blog says the <a href=\"https://thebridge.agu.org/2026/12/02/fy2027-senate-appropriations-update-noaa/\" target=\"_blank\" rel=\"noopener\">Senate FY2027 NOAA report</a> strongly encourages the agency to develop a national reanalysis dataset for AI-based weather models. Most current AI global models, including GraphCast and Aurora, are trained on ECMWF's ERA5 reanalysis.",
-          "source_html": "<a href=\"https://thebridge.agu.org/2026/12/02/fy2027-senate-appropriations-update-noaa/\">AGU The Bridge</a>"
+          "date": "2026-12-01",
+          "title": "Arianespace sets 17 December for the Metop-SG B1 launch on Ariane 6",
+          "body_html": "Flight <a href=\"https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1\" target=\"_blank\" rel=\"noopener\">VA272</a> will lift off at 21:36 Kourou time for a roughly 800 km sun-synchronous orbit, with separation about 65 minutes later. Airbus built the satellite and EUMETSAT will operate it; <a href=\"https://www.alextech.ai/en/news/ariane-6-to-launch-europes-metop-sgb1-weather-satellite-on-17-december\" target=\"_blank\" rel=\"noopener\">it is Ariane 6’s 11th flight</a>.",
+          "source_html": "<a href=\"https://www.alextech.ai/en/news/ariane-6-to-launch-europes-metop-sgb1-weather-satellite-on-17-december\">AlexTech</a>"
         },
         {
-          "date": "2026-11-30",
-          "title": "SEADRIF launches three-year Philippine disaster cover with a people-affected trigger",
-          "body_html": "Two policies, for the Bureau of the Treasury and the World Food Programme, pair an impact trigger based on official counts of people affected with a <a href=\"https://www.artemis.bm/news/seadrif-launches-philippine-disaster-insurance-policies-combining-parametric-and-modelled-loss-triggers/\" target=\"_blank\" rel=\"noopener\">modelled-loss layer driven by barangay-level windspeed or earthquake intensity</a>. Gallagher Re is calculation agent and Swiss Re leads the reinsurance; limits and premiums were not disclosed.",
-          "source_html": "<a href=\"https://www.artemis.bm/news/seadrif-launches-philippine-disaster-insurance-policies-combining-parametric-and-modelled-loss-triggers/\">Artemis</a>"
+          "date": "2026-11-27",
+          "title": "ECMWF assimilates about 1,500 Metop GRAS2 occultation profiles a day",
+          "body_html": "ECMWF's <a href=\"https://www.ecmwf.int/node/38454\" target=\"_blank\" rel=\"noopener\">early-use report</a> says GRAS2 radio occultation has been operational since 11 March and the MWS microwave sounder since August, despite an on-orbit gain anomaly.",
+          "source_html": "<a href=\"https://www.ecmwf.int/node/38454\">ECMWF</a>"
         }
       ]
     }
