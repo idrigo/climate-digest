@@ -1,0 +1,196 @@
+{
+  "digest_date": "2026-12-05",
+  "metar": "DIGEST 050718Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "A quiet week for climate datasets beyond the El Niño and November temperature items already covered. WMO's <a href=\"https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027\" target=\"_blank\" rel=\"noopener\">December-February seasonal update</a> keeps the very strong El Niño at the centre of its outlook, and NOAA's <a href=\"https://www.ecoticias.com/en/noaa-december-2026-outlook-very-strong-el-nino-warm-northern-us/54772/\" target=\"_blank\" rel=\"noopener\">December outlook</a> gives the upper Great Lakes 70-80% odds of a warm month.",
+      "items": [
+        {
+          "source": "WMO",
+          "date": "2026-12-03",
+          "headline": "WMO publishes its December-February seasonal outlook with El Niño near its peak",
+          "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+          "summary": "The <a href=\"https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027\" target=\"_blank\" rel=\"noopener\">Global Seasonal Climate Update</a> for December 2026 to February 2027 forecasts a seasonal Niño 3.4 anomaly of about +3.7°C, with warming peaking between December and January. National services use it as the common baseline for winter temperature and rainfall anomalies."
+        },
+        {
+          "source": "NOAA CPC via Ecoticias",
+          "date": "2026-11-30",
+          "headline": "NOAA gives the upper Great Lakes 70-80% odds of a warm December",
+          "url": "https://www.ecoticias.com/en/noaa-december-2026-outlook-very-strong-el-nino-warm-northern-us/54772/",
+          "summary": "The Climate Prediction Center's <a href=\"https://www.ecoticias.com/en/noaa-december-2026-outlook-very-strong-el-nino-warm-northern-us/54772/\" target=\"_blank\" rel=\"noopener\">updated December outlook</a> leans warm across the northern US and wet across the southern half, with Niño 3.4 at +2.4°C. Parts of Arizona and New Mexico are the only areas favoured for below-normal temperatures."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "~150 km/h, strengthening, moving W",
+          "impact": "Near 5.6°S 87.9°E, about 3,860 km from La Réunion on 4 Dec. RSMC La Réunion expects intense tropical cyclone status this weekend and winds near 195 km/h by midweek. No ensemble scenario brings it close to Mauritius or Réunion."
+        },
+        {
+          "name": "Tennessee Valley severe storms",
+          "status": "SPC Level 3 of 5 on Sun 6 Dec",
+          "impact": "Middle Tennessee, northeast Mississippi, north Alabama and northwest Georgia. Damaging winds are the main threat, with a few possibly strong tornadoes. Flood Watch for most of Middle Tennessee, 2-3 in of rain."
+        },
+        {
+          "name": "Northern Australia heatwave",
+          "status": "Severe warnings, Qld Peninsula and Gulf",
+          "impact": "Low-40s °C expected in Queensland's Peninsula and Gulf Country, with heat likely to worsen over the weekend and continue in parts of the NT into next week. Sydney cools to the mid-high 20s from Saturday."
+        },
+        {
+          "name": "Wyoming and Great Basin snow",
+          "status": "Advisories expire Sat 5 Dec morning",
+          "impact": "Winter weather advisories across much of Wyoming end between 5 and 11 a.m. Saturday, with further snow chances Saturday night."
+        },
+        {
+          "name": "Ecuador and northern Peru El Niño floods",
+          "status": "Peru red alert ran to Sat 5 Dec",
+          "impact": "Senamhi's red alert for extreme rain in Tumbes and Piura was extended through Saturday. Ecuador's El Niño rain toll was 35 as of 30 November."
+        },
+        {
+          "name": "St. Johns River flood, Central Florida",
+          "status": "Major flood, slow fall",
+          "impact": "The river near DeLand held near 6.5 ft on 4 Dec, above its former record. Volusia County has counted more than 1,700 damaged properties."
+        },
+        {
+          "name": "Southeast and Central Europe cold snap",
+          "status": "Ending around 6 Dec",
+          "impact": "Frost near −20°C and freezing rain risk in southeast Europe through 6 December."
+        }
+      ],
+      "overview_html": "Cyclone <a href=\"https://imazpress.com/saison-cyclonique/le-cyclone-tropical-bertrand-se-trouve-a-3-860-kilometres-de-la-reunion\" target=\"_blank\" rel=\"noopener\">Bertrand</a> reached tropical cyclone strength far out in the Indian Ocean and should stay away from land. The Storm Prediction Center has a <a href=\"https://www.wsmv.com/2026/12/05/threat-increasing-strong-severe-storms-sunday/\" target=\"_blank\" rel=\"noopener\">Level 3 of 5 severe risk</a> for the Tennessee Valley on Sunday, with a Flood Watch for Middle Tennessee. Australia's heat is <a href=\"https://www.dailymaverick.co.za/article/2026-12-04-sydney-swelters-as-australias-first-major-bushfire-season-heatwave-takes-hold/\" target=\"_blank\" rel=\"noopener\">shifting north</a> to Queensland as Sydney cools.",
+      "items": [
+        {
+          "source": "Imaz Press",
+          "date": "2026-12-04",
+          "headline": "Bertrand becomes a tropical cyclone 3,860 km from La Réunion",
+          "url": "https://imazpress.com/saison-cyclonique/le-cyclone-tropical-bertrand-se-trouve-a-3-860-kilometres-de-la-reunion",
+          "summary": "Météo-France estimated 10-minute winds of 150 km/h and pressure near 970 hPa at 5.6°S, 87.9°E. RSMC La Réunion <a href=\"https://imazpress.com/saison-cyclonique/le-cyclone-tropical-bertrand-se-trouve-a-3-860-kilometres-de-la-reunion\" target=\"_blank\" rel=\"noopener\">expects intense tropical cyclone status</a> this weekend, but no ensemble scenario brings it near Mauritius or Réunion."
+        },
+        {
+          "source": "WSMV",
+          "date": "2026-12-05",
+          "headline": "SPC puts Middle Tennessee and north Alabama at Level 3 severe risk for Sunday",
+          "url": "https://www.wsmv.com/2026/12/05/threat-increasing-strong-severe-storms-sunday/",
+          "summary": "Damaging winds are the main threat, and a few tornadoes are possible from northeast Mississippi to northwest Georgia. A <a href=\"https://www.wsmv.com/2026/12/05/threat-increasing-strong-severe-storms-sunday/\" target=\"_blank\" rel=\"noopener\">Flood Watch</a> covers most of Middle Tennessee, where 2-3 inches of rain could fall."
+        },
+        {
+          "source": "Reuters via Daily Maverick",
+          "date": "2026-12-04",
+          "headline": "Heatwave warnings move to Queensland as Sydney cools from Saturday",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-04-sydney-swelters-as-australias-first-major-bushfire-season-heatwave-takes-hold/",
+          "summary": "Severe heatwave warnings cover Queensland's Peninsula and Gulf Country, with low-40s °C and heat <a href=\"https://www.dailymaverick.co.za/article/2026-12-04-sydney-swelters-as-australias-first-major-bushfire-season-heatwave-takes-hold/\" target=\"_blank\" rel=\"noopener\">likely to worsen over the weekend</a>. Coastal New South Wales drops to the mid-to-high 20s from Saturday."
+        },
+        {
+          "source": "IMD",
+          "date": "2026-12-04",
+          "headline": "IMD expects a Western Disturbance over northwest India from 10 December",
+          "url": "https://internal.imd.gov.in/press_release/20261204_pr_5549.pdf",
+          "summary": "The <a href=\"https://internal.imd.gov.in/press_release/20261204_pr_5549.pdf\" target=\"_blank\" rel=\"noopener\">daily bulletin</a> also reports 7-11 cm of rain over Tamil Nadu and dense fog in parts of Punjab and Haryana."
+        },
+        {
+          "source": "Cowboy State Daily",
+          "date": "2026-12-04",
+          "headline": "Winter weather advisories cover much of Wyoming into Saturday morning",
+          "url": "https://cowboystatedaily.com/2026/12/04/don-days-wyoming-weather-forecast-saturday-december-5-2026/",
+          "summary": "Advisories <a href=\"https://cowboystatedaily.com/2026/12/04/don-days-wyoming-weather-forecast-saturday-december-5-2026/\" target=\"_blank\" rel=\"noopener\">expire between 5 and 11 a.m.</a> on 5 December, with another chance of snow Saturday night."
+        },
+        {
+          "source": "Tempo",
+          "date": "2026-12-01",
+          "headline": "BNPB flags landslide risk in 142 Indonesian regencies and cities for December",
+          "url": "https://en.tempo.co/read/2124800/bnpb-warns-of-landslide-risks-across-142-regions-in-dec-2026",
+          "summary": "High-potential areas include southern Sumatra, southern Java, West Sulawesi, northern Bali, East Nusa Tenggara and Papua, according to <a href=\"https://en.tempo.co/read/2124800/bnpb-warns-of-landslide-risks-across-142-regions-in-dec-2026\" target=\"_blank\" rel=\"noopener\">the disaster agency</a>."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Germany's intraday power price reached about <a href=\"https://particle.news/story/wholesale-power-prices-spike-near-1000-as-renewables-fall-short\" target=\"_blank\" rel=\"noopener\">€994/MWh</a> on 3 December during a Dunkelflaute, the highest since the shared German-Luxembourg zone began in 2018. Ofgem <a href=\"https://www.itv.com/news/2026-12-04/uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead\" target=\"_blank\" rel=\"noopener\">approved the first projects</a> under its long-duration storage cap-and-floor scheme. In Australia, <a href=\"https://reneweconomy.com.au/record-renewables-output-and-batteries-protect-grid-as-heatwave-sparks-highest-ever-demand-levels/\" target=\"_blank\" rel=\"noopener\">wind and solar output hit 30.28 GW</a> as heat pushed demand to records.",
+      "items": [
+        {
+          "source": "Particle",
+          "date": "2026-12-03",
+          "headline": "German intraday power reaches about €994/MWh as wind and solar fall away",
+          "url": "https://particle.news/story/wholesale-power-prices-spike-near-1000-as-renewables-fall-short",
+          "summary": "The 15-minute price on Thursday afternoon was the highest since Germany and Luxembourg formed a shared zone in 2018, with gas plants setting the price. Traders expected <a href=\"https://particle.news/story/wholesale-power-prices-spike-near-1000-as-renewables-fall-short\" target=\"_blank\" rel=\"noopener\">high residual demand</a> to return on Friday and Monday, which puts wind and cloud forecasts at the centre of short-term trading."
+        },
+        {
+          "source": "ITV / reNEWS",
+          "date": "2026-12-04",
+          "headline": "Ofgem approves the first projects under its long-duration storage scheme",
+          "url": "https://www.itv.com/news/2026-12-04/uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead",
+          "summary": "The <a href=\"https://www.itv.com/news/2026-12-04/uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead\" target=\"_blank\" rel=\"noopener\">cap-and-floor approvals</a> cover battery and pumped-hydro projects. Field's five sites alone total <a href=\"https://renews.biz/other-news/energy-storage/ofgem-greenlights-five-super-batteries\" target=\"_blank\" rel=\"noopener\">1.6 GW and 27.1 GWh</a>."
+        },
+        {
+          "source": "RenewEconomy",
+          "date": "2026-12-04",
+          "headline": "Wind and solar output hits 30.28 GW in Australia's main grid during heatwave",
+          "url": "https://reneweconomy.com.au/record-renewables-output-and-batteries-protect-grid-as-heatwave-sparks-highest-ever-demand-levels/",
+          "summary": "Wind, utility solar and rooftop PV peaked at <a href=\"https://reneweconomy.com.au/record-renewables-output-and-batteries-protect-grid-as-heatwave-sparks-highest-ever-demand-levels/\" target=\"_blank\" rel=\"noopener\">30.28 GW at 1:30pm AEDT</a> as demand hit record levels, and batteries helped keep the grid stable."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A preprint shows <a href=\"https://arxiv.org/abs/2612.06156\" target=\"_blank\" rel=\"noopener\">NeuralGCM seasonal forecasts</a> gain circulation and precipitation skill when driven by forecast ocean boundaries instead of persisted anomalies. <a href=\"https://arxiv.org/abs/2612.02711\" target=\"_blank\" rel=\"noopener\">A tabular foundation model</a> beats four baselines for 0-6 h wind-gust nowcasts using station data and NWP guidance. <a href=\"https://arxiv.org/abs/2611.34296\" target=\"_blank\" rel=\"noopener\">LatENSO</a> learns a compact tropical Pacific state that matches leading ENSO forecast systems.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "Forecast ocean boundaries lift NeuralGCM seasonal skill over persisted anomalies",
+          "url": "https://arxiv.org/abs/2612.06156",
+          "meta": "Nie, Sengupta, Watson-Parris, DeFlorio, Delle Monache · arXiv",
+          "summary": "Driving NeuralGCM with forecast sea surface temperature and sea-ice anomalies improves circulation and precipitation skill compared with holding initial anomalies fixed."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-02",
+          "headline": "Tabular foundation model blends stations and NWP for wind-gust nowcasts",
+          "url": "https://arxiv.org/abs/2612.02711",
+          "meta": "arXiv physics.ao-ph",
+          "summary": "The hybrid framework combines surface observations with numerical weather prediction guidance and outperforms all four baselines across a six-hour horizon."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-11-30",
+          "headline": "LatENSO learns a compact tropical Pacific state for ENSO forecasting",
+          "url": "https://arxiv.org/abs/2611.34296",
+          "meta": "arXiv",
+          "summary": "A latent state of a few tens of numbers, trained without a forecast objective, gives forecasts level with or ahead of the recharge oscillator and same-domain XRO and echo-state models. Added to XRO, it contributes about as much skill as eight remote-basin indices."
+        },
+        {
+          "source": "Phys.org",
+          "date": "2026-12-04",
+          "headline": "MOSAiC data suggest sea ice feeds Arctic phytoplankton through the polar night",
+          "url": "https://phys.org/news/2026-12-arctic-algae-polar-night-food.html",
+          "meta": "Alfred Wegener Institute · Nature Ecology & Evolution",
+          "summary": "Researchers used observations from the 2019-2020 drift to show that <a href=\"https://phys.org/news/2026-12-arctic-algae-polar-night-food.html\" target=\"_blank\" rel=\"noopener\">material released by sea ice</a> may sustain phytoplankton when light is absent."
+        },
+        {
+          "source": "Phys.org",
+          "date": "2026-12-04",
+          "headline": "Nitrogen-fixing UCYN-A keeps working in low light, letting it live deeper",
+          "url": "https://phys.org/news/2026-12-carbon-nitrogen-ocean-algae-sunlight.html",
+          "meta": "Science Advances",
+          "summary": "Lab experiments and modelling show how the symbiont <a href=\"https://phys.org/news/2026-12-carbon-nitrogen-ocean-algae-sunlight.html\" target=\"_blank\" rel=\"noopener\">trades carbon for nitrogen</a> with its host cell, which keeps it active in deeper, darker water than expected."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-03",
+          "title": "NOAA launches experimental seasonal ocean forecasts for the Northeast Pacific",
+          "body_html": "NOAA <a href=\"https://research.noaa.gov/as-el-nino-looms-noaa-debuts-experimental-northeast-pacific-regional-ocean-forecast\" target=\"_blank\" rel=\"noopener\">debuted its first experimental seasonal high-resolution ocean forecasts</a> for the Northeast Pacific, covering the full west coast of North America. The underlying <a href=\"https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5844/\" target=\"_blank\" rel=\"noopener\">MOM6-COBALT system</a> runs at about 10 km from Baja California to the Chukchi Sea, with leads up to a year. The forecasts are experimental and not official NOAA products, but they are free.",
+          "source_html": "<a href=\"https://research.noaa.gov/as-el-nino-looms-noaa-debuts-experimental-northeast-pacific-regional-ocean-forecast\" target=\"_blank\" rel=\"noopener\">NOAA Research</a>"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "The Weather Company survey finds 42% of Americans have weighed moving over severe weather",
+          "body_html": "The <a href=\"https://www.prnewswire.com/news-releases/severe-weather-is-increasingly-reshaping-americans-lives-finances-and-sense-of-security-according-to-the-weather-company-survey-302956491.html\" target=\"_blank\" rel=\"noopener\">survey</a> found 86% took steps to prepare for this year's severe weather season, but only 29% feel more prepared than in past years.",
+          "source_html": "<a href=\"https://www.prnewswire.com/news-releases/severe-weather-is-increasingly-reshaping-americans-lives-finances-and-sense-of-security-according-to-the-weather-company-survey-302956491.html\" target=\"_blank\" rel=\"noopener\">PR Newswire</a>"
+        }
+      ]
+    }
+  }
+}
