@@ -1,0 +1,181 @@
+{
+  "digest_date": "2026-12-06",
+  "metar": "DIGEST 060713Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "A quiet weekend for climate policy. Climate Central's <a href=\"https://www.climatecentral.org/press-release-rainfall-attribution\" target=\"_blank\" rel=\"noopener\">attribution study of 147 rainfall extremes</a> finds warming made 45% of them more intense and adds a same-day attribution method. Argentina's government has <a href=\"https://particle.news/story/government-adds-carbon-market-and-new-investment-regime-to-december-extraordinary-agenda\" target=\"_blank\" rel=\"noopener\">added a carbon market bill</a> to Congress's extraordinary December sessions.",
+      "items": [
+        {
+          "source": "Climate Central",
+          "date": "2026-12-03",
+          "headline": "Climate Central finds warming intensified 45% of 147 extreme rain events",
+          "url": "https://www.climatecentral.org/press-release-rainfall-attribution",
+          "summary": "The study in Environmental Research: Climate also finds 35% of the events were made more likely. It introduces a <a href=\"https://www.climatecentral.org/press-release-rainfall-attribution\" target=\"_blank\" rel=\"noopener\">near-real-time method</a> for attributing heavy rainfall, removing the usual weeks of delay."
+        },
+        {
+          "source": "Perfil",
+          "date": "2026-12-03",
+          "headline": "Argentina adds a carbon market bill to Congress's extraordinary sessions",
+          "url": "https://www.perfil.com/economia/que-dice-la-ley-de-mercado-de-carbono-que-milei-sumo-a-extraordinarias-aGUJP9X5eNbn",
+          "summary": "A decree put the carbon market framework and an investment incentive regime on the December agenda. The government <a href=\"https://particle.news/story/government-adds-carbon-market-and-new-investment-regime-to-december-extraordinary-agenda\" target=\"_blank\" rel=\"noopener\">estimates about $2 billion</a> in potential carbon-credit exports."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "Intense TC forecast Sun 6 to Wed 9 Dec",
+          "impact": "Re-intensified to tropical cyclone about 3,710 km from La Réunion. Météo-France expects intense status from Sunday with winds near 195 km/h by midweek and warns of rapid intensity swings. No influence on Réunion or Mayotte in the five-day outlook."
+        },
+        {
+          "name": "Tennessee Valley and Southeast severe storms",
+          "status": "SPC Enhanced (3 of 5), Sun 6 Dec",
+          "impact": "Middle Tennessee, central and north Alabama and northeast Mississippi. Damaging winds and tornadoes, a strong tornado possible in Alabama. 2-4 in of rain with flood risk. A tornado already hit Baldwin County, Alabama, before dawn on 4 Dec."
+        },
+        {
+          "name": "Australia heatwave and fire weather",
+          "status": "Severe heat, extreme fire danger in SA",
+          "impact": "Severe heatwave warnings from Cape York to the Darling Downs; Birdsville near 45-47°C into Monday. Extreme fire danger in parts of South Australia and Victoria's Mallee and Wimmera. Port Augusta reached 44.7°C; a cool change crosses SA from Monday afternoon."
+        },
+        {
+          "name": "Central Europe cold, calm high",
+          "status": "Wind lull persisting into next week",
+          "impact": "A high-pressure system over Central Europe is suppressing wind speeds, per DWD and model guidance. German power is forecast near €500/MWh on Monday. Fog, low cloud and drizzle expected in southern England."
+        },
+        {
+          "name": "Ecuador El Niño rains",
+          "status": "National red alert since 29 Aug",
+          "impact": "Floods killed three in San Vicente, Manabí, on 5 December, with people missing and communities cut off. River defences failed in Chone on 3 December. Rain is expected to continue through February."
+        }
+      ],
+      "overview_html": "The Storm Prediction Center has an <a href=\"https://ryanhallyall.com/news/level-3-severe-storm-risk-for-tennessee-valley-and-southeast-sunday-and-monday\" target=\"_blank\" rel=\"noopener\">Enhanced risk</a> over Middle Tennessee and north Alabama today, two days after a <a href=\"https://www.wlox.com/2026/12/04/friday-morning-tornado-causes-damage-baldwin-county/\" target=\"_blank\" rel=\"noopener\">tornado hit Baldwin County</a>. Australia's heat has shifted to <a href=\"https://www.abc.net.au/news/2026-12-06/hot-weather-to-continue-across-parts-of-australia/107465444\" target=\"_blank\" rel=\"noopener\">extreme fire danger in South Australia</a>. In the Indian Ocean, <a href=\"https://imazpress.com/saison-cyclonique/cylone-bertrand-la-reunion-mayotte\" target=\"_blank\" rel=\"noopener\">Bertrand</a> is expected to become an intense cyclone far from land.",
+      "items": [
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-06",
+          "headline": "Tornadoes, damaging winds and hail threaten the South through Sunday",
+          "url": "https://weather.com/2026/12/06/storms/severe/severe-weather-forecast-south-texas-tornadoes",
+          "summary": "The best setup for long-lived rotating storms is northeast Mississippi, north Alabama and Middle Tennessee. Forecasters <a href=\"https://ryanhallyall.com/news/level-3-severe-storm-risk-for-tennessee-valley-and-southeast-sunday-and-monday\" target=\"_blank\" rel=\"noopener\">expect 2-4 in of rain</a> and multiple rounds before the threat eases after 6 p.m."
+        },
+        {
+          "source": "WLOX",
+          "date": "2026-12-04",
+          "headline": "Possible tornado damages homes near Silverhill in Baldwin County, Alabama",
+          "url": "https://www.wlox.com/2026/12/04/friday-morning-tornado-causes-damage-baldwin-county/",
+          "summary": "The tornado touched down before dawn on Friday after a night of flooding rain in southeast Mississippi. No injuries were reported, and the NWS damage survey is pending."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-06",
+          "headline": "Extreme fire danger declared for parts of South Australia and western Victoria",
+          "url": "https://www.abc.net.au/news/2026-12-06/hot-weather-to-continue-across-parts-of-australia/107465444",
+          "summary": "Crews and seven aircraft contained a grass fire at Tungkillo on Sunday morning. Light winds have so far limited fire spread; <a href=\"https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152\" target=\"_blank\" rel=\"noopener\">a second burst of hot winds</a> reaches the southeast before a cool change."
+        },
+        {
+          "source": "Imaz Press",
+          "date": "2026-12-05",
+          "headline": "Bertrand re-intensifies into a tropical cyclone 3,710 km from La Réunion",
+          "url": "https://imazpress.com/saison-cyclonique/cylone-bertrand-la-reunion-mayotte",
+          "summary": "After a brief downgrade to severe tropical storm, Bertrand regained cyclone strength. RSMC La Réunion <a href=\"https://www.zinfos974.com/bertrand-devrait-devenir-un-cyclone-intense-aucune-influence-attendue-a-la-reunion-dans-les-cinq-prochains-jours/\" target=\"_blank\" rel=\"noopener\">expects intense status</a> from Sunday to Wednesday, with no influence on Réunion."
+        },
+        {
+          "source": "Al Jazeera",
+          "date": "2026-12-06",
+          "headline": "Flash floods injure five and displace dozens on São Miguel in the Azores",
+          "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores",
+          "summary": "About 20 more people needed medical help, mostly for hypothermia. No deaths were reported."
+        },
+        {
+          "source": "The Rio Times",
+          "date": "2026-12-05",
+          "headline": "Floods kill three in San Vicente, Ecuador, with more missing",
+          "url": "https://www.riotimesonline.com/ecuador-san-vicente-floods-kill-three",
+          "summary": "The mayor reported the deaths as crews tried to reach cut-off communities in Manabí. Ecuador's national risk agency gave a lower count of two dead and one missing."
+        },
+        {
+          "source": "The Columbian (AP)",
+          "date": "2026-12-05",
+          "headline": "Nepal's official toll from the August floods rises to 5,366",
+          "url": "https://www.columbian.com/news/2026/dec/05/nepals-official-death-toll-from-floods-grows-to-5366/",
+          "summary": "Thousands of people missing since the August landslide and glacial collapse were formally declared dead, pushing the official toll past 5,000."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Europe's low-wind price spike continues. Day-ahead averages <a href=\"https://balkangreenenergynews.com/european-electricity-prices-surpass-eur-500-per-mwh-on-cold-spell-lack-of-wind/\" target=\"_blank\" rel=\"noopener\">topped €500/MWh in eleven countries</a> this week, and German power is <a href=\"https://www.energyconnects.com/news/utilities/2026/december/europe-s-extreme-power-prices-to-last-into-next-week-on-low-wind/\" target=\"_blank\" rel=\"noopener\">forecast near €500/MWh on Monday</a> as a high suppresses wind. In California, <a href=\"https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/\" target=\"_blank\" rel=\"noopener\">Noon Energy</a> is field-testing a 10 MWh, 100-hour storage system.",
+      "items": [
+        {
+          "source": "Energy Connects (Bloomberg)",
+          "date": "2026-12-04",
+          "headline": "European power prices set to stay extreme into next week as wind stays low",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/europe-s-extreme-power-prices-to-last-into-next-week-on-low-wind/",
+          "summary": "German power is forecast near €500/MWh on Monday, close to this week's highest levels since 2022. DWD and model guidance show a strong high over Central Europe holding wind speeds down."
+        },
+        {
+          "source": "Balkan Green Energy News",
+          "date": "2026-12-02",
+          "headline": "Day-ahead power averages top €500/MWh in eleven European countries",
+          "url": "https://balkangreenenergynews.com/european-electricity-prices-surpass-eur-500-per-mwh-on-cold-spell-lack-of-wind/",
+          "summary": "Very low temperatures and weak wind raised reliance on gas plants. EU gas storage is 64% full against a five-year average of 83% for the date."
+        },
+        {
+          "source": "Energy-Storage.news",
+          "date": "2026-12-02",
+          "headline": "Noon Energy starts testing a 10 MWh, 100-hour storage system in California",
+          "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
+          "summary": "The East Palo Alto pilot will later pair with solar to supply 50 kW of firm power around the clock. It is the startup's second demonstration; efficiency figures have not been published."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A thin window for new research in the sources reachable today. A <a href=\"https://arxiv.org/abs/2612.04729\" target=\"_blank\" rel=\"noopener\">new preprint</a> documents recovering ECMWF's petabyte-scale XNR1K 1 km nature run after archived winds were found corrupted, and a <a href=\"https://arxiv.org/abs/2612.04611\" target=\"_blank\" rel=\"noopener\">Limpopo study</a> adds conformal prediction intervals to hour-ahead solar forecasts.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "headline": "Preprint describes forensic recovery of the XNR1K 1 km simulation archive",
+          "url": "https://arxiv.org/abs/2612.04729",
+          "meta": "arXiv:2612.04729",
+          "summary": "XNR1K is ECMWF's 1.4 km nature run, used for observing system simulation experiments and surrogate models. The paper reports that archived atmospheric winds were corrupted and describes a human-agent workflow to diagnose and recover them."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-02",
+          "headline": "CNN-LSTM with conformal intervals forecasts hour-ahead solar at 12 Limpopo sites",
+          "url": "https://arxiv.org/abs/2612.04611",
+          "meta": "arXiv:2612.04611 · stat.AP",
+          "summary": "The tuned model reaches a daytime MAE of 21.39 W/m² and beats naive, random forest and standalone deep learning baselines. Adaptive conformal inference provides calibrated intervals for backup generation and battery decisions in rural microgrids."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-04",
+          "title": "ECMWF starts running AIFS-SUBS, its first ML sub-seasonal model, in real time",
+          "body_html": "The experimental model runs to six weeks and <a href=\"https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts\" target=\"_blank\" rel=\"noopener\">matches IFS extended-range skill</a> from week 2 to 6 with smaller biases, using about <a href=\"https://arxiv.org/abs/2607.05100\" target=\"_blank\" rel=\"noopener\">200 times less energy</a>. Weights are open on Hugging Face; charts are live but <a href=\"https://confluence.ecmwf.int/display/FCST/2026/12\" target=\"_blank\" rel=\"noopener\">data access waits until 2027</a>.",
+          "source_html": "<a href=\"https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts\">ECMWF</a>"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "MDA Space and ICEYE put Chorus radar satellites into orbit on Falcon 9",
+          "body_html": "The launch carried MDA's C-band Chorus satellite, an ICEYE-built X-band unit and <a href=\"https://satnews.com/2026/12/05/iceye-launches-three-sar-satellites-including-mda-chorus-x-band-spacecraft/\" target=\"_blank\" rel=\"noopener\">two ICEYE satellites</a>. MDA expects <a href=\"https://satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission\" target=\"_blank\" rel=\"noopener\">commercial operations in 2027</a>; ICEYE says it plans to build 100 SAR satellites a year from 2027.",
+          "source_html": "<a href=\"https://satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission\">Via Satellite</a>"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "CatIQ lifts September southern Ontario storm loss estimate to C$770m",
+          "body_html": "The 90-day figure is <a href=\"https://www.artemis.bm/news/catiq-raises-southern-ontario-severe-storm-outbreak-insured-loss-estimate-15-to-c770m/\" target=\"_blank\" rel=\"noopener\">up 15% from C$671m</a> at 45 days and 37% above the first estimate, with growth in commercial lines. The next update is due on 3 March 2027.",
+          "source_html": "<a href=\"https://www.artemis.bm/news/catiq-raises-southern-ontario-severe-storm-outbreak-insured-loss-estimate-15-to-c770m/\">Artemis</a>"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "PCRIC pays the Cook Islands $460,000 after Cyclone Xavier triggers its policy",
+          "body_html": "Xavier reached Category 5 in the policy's outer coverage zone, meeting the parametric trigger. It is the Cook Islands' <a href=\"https://www.artemis.bm/news/pcric-makes-460000-parametric-payout-to-cook-islands-after-cyclone-xavier/\" target=\"_blank\" rel=\"noopener\">first payout from PCRIC</a>, earmarked for recovery in the northern islands.",
+          "source_html": "<a href=\"https://www.artemis.bm/news/pcric-makes-460000-parametric-payout-to-cook-islands-after-cyclone-xavier/\">Artemis</a>"
+        }
+      ]
+    }
+  }
+}
