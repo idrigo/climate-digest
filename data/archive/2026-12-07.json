@@ -1,0 +1,216 @@
+{
+  "digest_date": "2026-12-07",
+  "metar": "DIGEST 070718Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "The European Parliament's environment committee votes today on carbon market reform after <a href=\"https://agenceurope.eu/en/bulletin/article/13997/10/60-epp-meps-ready-to-reject-peter-lieses-ets-compromise-text\" target=\"_blank\" rel=\"noopener\">about 60 EPP MEPs</a> said they would reject the compromise. The Irish presidency publishes its fourth Council text today ahead of the 11 December ministers' meeting. Canada conceded it will <a href=\"https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239\" target=\"_blank\" rel=\"noopener\">miss its 2030 target</a> and will track yearly indicators instead.",
+      "items": [
+        {
+          "source": "Agence Europe",
+          "date": "2026-12-05",
+          "headline": "About 60 EPP MEPs say they will reject the Parliament's ETS reform compromise",
+          "url": "https://agenceurope.eu/en/bulletin/article/13997/10/60-epp-meps-ready-to-reject-peter-lieses-ets-compromise-text",
+          "summary": "Polish, Spanish, Italian and French EPP delegations wrote to group leader Manfred Weber saying rapporteur Peter Liese's deal with four other groups cannot be supported. The environment committee vote is still expected on 7 December, and Liese expects heavy amendments at the plenary the following week."
+        },
+        {
+          "source": "Agence Europe",
+          "date": "2026-12-03",
+          "headline": "Irish presidency proposes a 2031 pilot for international credits in the EU ETS",
+          "url": "https://agenceurope.eu/en/bulletin/article/13995/5/eu-council-presidency-proposes-pilot-phase-to-include-international-carbon-credits-in-ets-from-2031",
+          "summary": "The third Council compromise would run a pilot from 2031, tie the post-2036 cap reduction factor to available credit volumes, and loosen investment conditions for free allowances. The presidency plans a fourth text on 7 December and seeks a general approach at the 11 December Environment Council."
+        },
+        {
+          "source": "CBC News",
+          "date": "2026-12-03",
+          "headline": "Carney says Canada will miss its 2030 emissions target",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239",
+          "summary": "Canada expects to cut emissions about a quarter below 2005 levels by 2030, short of its 40-45% Paris pledge, and will track progress with yearly indicators instead. The plan sets no revised 2030 number, and Ottawa has kept the old target on paper."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Southern US severe outbreak (Dec 4-6)",
+          "status": "EF3 in Arkansas, no deaths reported",
+          "impact": "An EF3 tornado damaged more than 200 buildings in Siloam Springs, Arkansas, early Sunday and injured more than two dozen people. Tornado warnings and flash flooding followed across Alabama, Mississippi, Georgia and the Tennessee Valley, and no outbreak deaths had been reported as of Sunday night."
+        },
+        {
+          "name": "Tropical Cyclone Bertrand (05S), SW Indian Ocean",
+          "status": "Tropical cyclone, intense stage forecast",
+          "impact": "JTWC gave 90 kt with 110 kt gusts on Dec 6 near 5S 84E. Météo-France La Réunion expects intense cyclone status within 24 hours, with the storm about 3,500 km away and no influence on Réunion or Mayotte for five days."
+        },
+        {
+          "name": "South Australia / Victoria heat and fire weather",
+          "status": "46°C peaks, cool change overnight",
+          "impact": "Roxby Downs and Marree hit 46°C on Sunday with extreme fire danger in nine of SA's 15 districts. Crews contained a 31 ha fire at Tungkillo, and a CFS Watch and Act was issued near Riverton on Monday."
+        },
+        {
+          "name": "Ecuador El Niño rains",
+          "status": "Red alert, death toll 45",
+          "impact": "A landslide in Nuevo Israel killed five children from one family. The national toll since late August rose to 45, up from 36 a week earlier."
+        },
+        {
+          "name": "Central Europe Dunkelflaute",
+          "status": "Wind lull easing from late Monday",
+          "impact": "A high over Central Europe cut German wind to 4% of supply this week, and day-ahead prices were forecast near EUR 500/MWh for Monday. Wind output was forecast to recover from late Monday."
+        },
+        {
+          "name": "Peru north coast El Niño rains",
+          "status": "Red rain alerts in Piura and Tumbes",
+          "impact": "Senamhi kept red-level warnings for extreme rain in Tumbes and Piura through Dec 5, with daily totals above 100 mm possible and INDECI warning of huaicos."
+        }
+      ],
+      "overview_html": "An EF3 tornado <a href=\"https://www.live5news.com/2026/12/06/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-across-south/?outputType=amp\" target=\"_blank\" rel=\"noopener\">damaged more than 200 buildings in Siloam Springs, Arkansas</a>, before storms spread tornado warnings across Alabama with no deaths reported. Cyclone Bertrand is <a href=\"https://imazpress.com/saison-cyclonique/cyclone-tropical-bertrand\" target=\"_blank\" rel=\"noopener\">forecast to turn intense</a> far from land. Ecuador's El Niño rain toll <a href=\"https://local10.com/news/world/2026/12/06/5-children-killed-as-heavy-rains-in-ecuador-unleash-landslide-and-floods\" target=\"_blank\" rel=\"noopener\">rose to 45</a> after a landslide killed five children.",
+      "items": [
+        {
+          "source": "AP via Live 5 News",
+          "date": "2026-12-06",
+          "headline": "EF3 tornado damages more than 200 buildings in Siloam Springs, Arkansas",
+          "url": "https://www.live5news.com/2026/12/06/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-across-south/?outputType=amp",
+          "summary": "More than two dozen people were hurt and no deaths were reported. NWS rated the damage EF3, and Governor Sanders declared a state of emergency."
+        },
+        {
+          "source": "Alabama Public Radio",
+          "date": "2026-12-06",
+          "headline": "Tornado warnings hit much of Alabama as Sunday storms cross the state",
+          "url": "https://www.apr.org/news/2026-12-06/tornado-warnings-pepper-alabama-as-storms-blow-through",
+          "summary": "Radar debris signatures confirmed tornadoes near Wilsonville in Shelby County and in the western Birmingham metro, where trees fell on homes. North Alabama was under a flood watch, with flash flooding in Limestone, Madison and Morgan counties per <a href=\"https://weatherboy.com/flash-flooding-swamps-missouri-roads-as-tennessee-valley-braces/\" target=\"_blank\" rel=\"noopener\">NWS Huntsville</a>."
+        },
+        {
+          "source": "AP via Local 10",
+          "date": "2026-12-06",
+          "headline": "Landslide kills five children as Ecuador's El Niño rain toll reaches 45",
+          "url": "https://local10.com/news/world/2026/12/06/5-children-killed-as-heavy-rains-in-ecuador-unleash-landslide-and-floods",
+          "summary": "The landslide buried a family home in Nuevo Israel in northwest Ecuador. The Risk Management Secretariat counts 45 weather deaths since late August, up from 36 on Dec 1. CN-ERFEN says rain impacts may peak between December and April."
+        },
+        {
+          "source": "ABC News (Australia)",
+          "date": "2026-12-06",
+          "headline": "Roxby Downs and Marree hit 46°C as a grass fire burns at Tungkillo",
+          "url": "https://abc.net.au/news/2026-12-06/extreme-heat-hits-sa-as-cfs-responds-to-tungkillo-fire/107467426",
+          "summary": "Nine of South Australia's 15 fire districts were at extreme danger, and Coober Pedy reached 45.4°C. About 125 volunteers contained the 31 ha Tungkillo fire, and a fire near Barmera caused damage estimated at $350,000."
+        },
+        {
+          "source": "Imaz Press",
+          "date": "2026-12-06",
+          "headline": "Météo-France expects Bertrand to become an intense tropical cyclone within 24 hours",
+          "url": "https://imazpress.com/saison-cyclonique/cyclone-tropical-bertrand",
+          "summary": "Bertrand sits about 3,500 km from Réunion and is moving slowly before an expected turn southwest, far from inhabited land. JTWC <a href=\"https://www.pdc.org/weather-wall-updates/tropical-cyclone-06p-xavier-tropical-cyclone-05s-bertrand-pacific/\" target=\"_blank\" rel=\"noopener\">put it at 90 kt</a> on Dec 6. Météo-France sees <a href=\"https://www.zinfos974.com/bertrand-devrait-devenir-un-cyclone-intense-aucune-influence-attendue-a-la-reunion-dans-les-cinq-prochains-jours/\" target=\"_blank\" rel=\"noopener\">no effect on Réunion</a> for five days."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Fraunhofer ISE says 2 GW of four-hour batteries could have cut Germany's €994/MWh Dunkelflaute peak to about €660, <a href=\"http://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/\" target=\"_blank\" rel=\"noopener\">pv magazine reports</a>. China's offshore wind fleet passed <a href=\"http://en.people.cn/n3/2026/1206/c90000-20526437.html\" target=\"_blank\" rel=\"noopener\">51 GW</a>, over half the global total. Brazil drew $3.6 billion in its first <a href=\"https://www.bloomberg.com/news/articles/2026-12-04/brazil-s-battery-storage-push-draws-3-6-billion-in-auctions\" target=\"_blank\" rel=\"noopener\">battery auctions</a>, partly to absorb curtailed wind and solar.",
+      "items": [
+        {
+          "source": "pv magazine",
+          "date": "2026-12-05",
+          "headline": "Fraunhofer ISE says 2 GW of batteries could have cut Germany's €994 price peak to €660",
+          "url": "http://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+          "summary": "Energy-Charts head Leonard Gandhi said 2 GW of four-hour storage bidding into the day-ahead auction would have lowered the 3 December quarter-hour peak to about €660/MWh, when German wind output fell by about 84%. The value of storage in a Dunkelflaute depends on multi-day wind forecasts that show when to charge before a lull."
+        },
+        {
+          "source": "People's Daily",
+          "date": "2026-12-06",
+          "headline": "China's offshore wind capacity reaches 51.27 GW, over half the global total",
+          "url": "http://en.people.cn/n3/2026/1206/c90000-20526437.html",
+          "summary": "The National Energy Administration said cumulative offshore capacity stood at 51.27 GW at the end of October, and that crowded near-shore sites are pushing developers into deeper water. The country aims for more than 100 GW by 2030, and <a href=\"https://www.bloomberg.com/news/articles/2026-12-07/china-expands-offshore-wind-power-capacity-beyond-50-gigawatts\" target=\"_blank\" rel=\"noopener\">Bloomberg</a> puts the investment above 700 billion yuan. Moving farther offshore adds demand for metocean data and wind-resource assessment."
+        },
+        {
+          "source": "Bloomberg",
+          "date": "2026-12-04",
+          "headline": "Brazil draws $3.6 billion in its first battery storage auctions",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/brazil-s-battery-storage-push-draws-3-6-billion-in-auctions",
+          "summary": "Two auctions on 2 and 4 December drew about R$20.4 billion of planned investment, with 15-year contracts and systems due online by August 2028. The batteries are meant partly to soak up wind and solar output that grid limits now force owners to curtail."
+        },
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-03",
+          "headline": "Scotland consents the 3.6 GW Ossian floating wind array off Aberdeenshire",
+          "url": "https://www.offshorewind.biz/2026/12/03/scotland-grants-consent-for-36-gw-floating-wind-farm",
+          "summary": "The Scottish Government approved the offshore array of the SSE, Marubeni and CIP project, the largest consented floating wind farm, sited about 84 km offshore. Export cables and onshore works still need separate consents, and the partners have yet to secure a route to market or take a final investment decision."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "An IBM, NASA and MIT team reports that <a href=\"https://arxiv.org/abs/2612.06594\" target=\"_blank\" rel=\"noopener\">pretraining a km-scale emulator on other regions cut local data needs by up to 97%</a>. A separate preprint shows that <a href=\"https://arxiv.org/abs/2612.07002\" target=\"_blank\" rel=\"noopener\">the choice of verifying analysis decides whether GenCast, AIFS-ENS or IFS-ENS looks calibrated for heat extremes</a>. ECMWF researchers find <a href=\"https://arxiv.org/abs/2612.07794\" target=\"_blank\" rel=\"noopener\">SEAS6 hindcasts underplay observed summer circulation trends</a>. AGU26 opens today in San Francisco.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "headline": "Pretraining on other regions cuts km-scale emulator data needs by up to 97%",
+          "url": "https://arxiv.org/abs/2612.06594",
+          "meta": "Björn Lütjens et al. · arXiv preprint",
+          "summary": "With little local data, an emulator pretrained elsewhere needed up to 97% less regional training data than one trained from scratch. It also gave skilful forecasts for regions it never saw, including across hemispheres. That points to km-scale ML forecasts for regions with no convection-permitting archive."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "Reference analysis decides which AI ensemble looks calibrated for US heat extremes",
+          "url": "https://arxiv.org/abs/2612.07002",
+          "meta": "Mohammad G. Torghabeh, M. Reza Alizadeh · arXiv preprint",
+          "summary": "GenCast and AIFS-ENS forecast more warm 2 m temperature exceedances than IFS-ENS against every reference tested. Each system looked best calibrated against its own analysis. The authors say vendors choosing an ensemble should check calibration against station observations, not a related analysis."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "OCELOT tests show observation-impact gradients need per-instrument checks",
+          "url": "https://arxiv.org/abs/2612.07864",
+          "meta": "Azadeh Gholoubi et al. · arXiv preprint",
+          "summary": "The team checked forecast sensitivity to observation impact (FSOI) in the OCELOT observation-driven neural model across nine observing systems. Finite-difference tests confirmed local gradient accuracy at three perturbation sizes. They call FSOI a conditional diagnostic, since single-instrument impacts still need direct validation even when the combined total closes well."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "ERA5-trained correction rivals GraphCast MOS for Viet Nam heavy rain out to day five",
+          "url": "https://arxiv.org/abs/2612.07289",
+          "meta": "Dat Huu Nguyen et al. · arXiv preprint",
+          "summary": "Post-processing trained on 21 seasons of ERA5 matched two-season GraphCast_small MOS to about 5.5 days at 44 stations in central Viet Nam. Eight seasons of forecasts did not beat it significantly at days 1-5. This lets operators add warnings for a newly adopted AI model before a forecast archive builds up."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "GiBBS sampler stitches short generative models into long-window data assimilation",
+          "url": "https://arxiv.org/abs/2612.07667",
+          "meta": "Fanny Bodart et al. · arXiv preprint (cs.LG)",
+          "summary": "GiBBS treats composition of short-horizon generative models as Gibbs sampling over blocks, updating same-parity blocks in parallel. It improved on its initial guess within 1-16 cycles on an Ornstein-Uhlenbeck test case. Tests on atmosphere or ocean states have not yet been shown."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "ECMWF researchers find SEAS6 hindcasts underplay summer midlatitude circulation trends",
+          "url": "https://arxiv.org/abs/2612.07794",
+          "meta": "Jacob W. Maddison et al. · arXiv preprint",
+          "summary": "Reanalysis Rossby wave trends link to subtropical changes, including the Indian monsoon and circumglobal teleconnection. SEAS6 ensemble means keep a positive but non-significant trend, as do CMIP models. The authors suggest the modelled response to rising CO₂ may be too weak, a caution for summer seasonal outlooks."
+        },
+        {
+          "source": "Eos / JGR Oceans",
+          "date": "2026-12-03",
+          "headline": "Model tracks Greenland meltwater from six coasts to the Barents Sea over 30 years",
+          "url": "https://eos.org/research-spotlights/where-does-meltwater-from-greenlands-ice-sheet-end-up",
+          "meta": "Kusahara et al. · Journal of Geophysical Research: Oceans",
+          "summary": "Passive tracers in the COCO sea ice-ocean model stayed in coastal currents at first, then reached the Arctic Ocean and Barents Sea via the North Atlantic Current. Added meltwater sped coastal currents by about 10% and reduced sea-ice melt. Where the meltwater starts decided which basins it reached."
+        },
+        {
+          "source": "AGU Newsroom",
+          "date": "2026-12-04",
+          "headline": "AGU26 opens in San Francisco with Arctic Report Card briefing set for Tuesday",
+          "url": "https://news.agu.org/press-release/agu26-press-event-schedule/",
+          "meta": "AGU Annual Meeting · Dec 7-11",
+          "summary": "The press schedule lists the 2026 Arctic Report Card and a Scripps briefing on El Niño rainfall for 8 December. A <a href=\"https://news.climate.columbia.edu/2026/12/02/american-geophysical-union-2026-key-scientific-presentations/\" target=\"_blank\" rel=\"noopener\">Columbia guide</a> highlights a claimed first direct observational estimate of low-cloud feedback, using cloud cover reconstructed back to 1979."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-11-30",
+          "title": "Sweden expands its ICEYE deal for sovereign radar satellites",
+          "body_html": "Sweden <a href=\"https://satnews.com/2026/11/30/sweden-expands-iceye-partnership-to-strengthen-sovereign-radar-intelligence/\" target=\"_blank\" rel=\"noopener\">widened its partnership with ICEYE</a>, building on contracts signed in January and August 2026. Its armed forces will own the SAR satellites and their data, and the target date for the capability has moved up from 2030 to 2026. No deal value was disclosed.",
+          "source_html": "<a href=\"https://satnews.com/2026/11/30/sweden-expands-iceye-partnership-to-strengthen-sovereign-radar-intelligence/\">SatNews</a>"
+        }
+      ]
+    }
+  }
+}
