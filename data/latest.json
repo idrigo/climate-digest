@@ -1,185 +1,179 @@
 {
-  "digest_date": "2026-12-09",
-  "metar": "DIGEST 090719Z DEC26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-12-10",
+  "metar": "DIGEST 100800Z DEC26 · ROLLING 72H WINDOW",
   "sections": {
-    "climate": {
-      "overview_html": "The <a href=\"https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones\" target=\"_blank\" rel=\"noopener\">2026 Arctic Report Card</a> finds widespread corrosive water in the Bering, Chukchi and Beaufort seas and a second straight record-low winter sea-ice maximum. New Zealand's High Court <a href=\"https://kfgo.com/2026/12/08/new-zealand-court-rules-government-carbon-target-plan-unlawful/\" target=\"_blank\" rel=\"noopener\">ruled the government's emissions reduction plan unlawful</a> and ordered it reissued.",
+    "industry": {
       "items": [
         {
-          "source": "Eos (AGU)",
           "date": "2026-12-08",
-          "headline": "Arctic Report Card finds corrosive water spreading across the Pacific Arctic",
-          "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
-          "summary": "About 100 scientists report widespread corrosive conditions in the Bering, Chukchi and Beaufort seas, with waters around Alaska acidifying 2-4 times faster than the global average. 2026 was the Arctic's sixth-warmest year since 1900, and tundra greenness set a record."
+          "title": "DTN agrees to sell its agriculture and weather businesses to Cultura Technologies",
+          "body_html": "DTN will <a href=\"https://www.dtn.com/dtn-announces-agreement-to-divest-ag-and-weather-businesses-to-cultura-technologies/\" target=\"_blank\" rel=\"noopener\">divest its ag and weather units</a> to Cultura Technologies, the agriculture and food portfolio of Constellation Software, and focus only on energy. The deal is expected to close in Q1 2027, though <a href=\"https://www.rrfn.com/2026/12/09/new-ownership-for-dtn-ag-weather-platforms/\" target=\"_blank\" rel=\"noopener\">one trade report</a> says it could finalize within weeks. A long-time US commercial weather provider moves under a vertical-software owner.",
+          "source_html": "<a href=\"https://www.dtn.com/dtn-announces-agreement-to-divest-ag-and-weather-businesses-to-cultura-technologies/\">DTN</a>"
         },
         {
-          "source": "Eos (AGU)",
-          "date": "2026-12-08",
-          "headline": "Arctic winter sea-ice maximum sets a record low for the second year running",
-          "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
-          "summary": "The March 2026 maximum was the lowest in the satellite record, 21,000 km² below the 2025 record. The Greenland ice sheet lost mass for a 30th straight year, about 200 Gt between October 2025 and September 2026."
+          "date": "2026-12-09",
+          "title": "Sofar Ocean adds current-driven swell refraction to its wave model",
+          "body_html": "Sofar says five years of Spotter buoy data show <a href=\"https://cyprusshippingnews.com/2026/12/09/ocean-buoys-reveal-a-blind-spot-in-how-wave-forecasts-track-storm-swell/\" target=\"_blank\" rel=\"noopener\">ocean currents bend distant swell</a>, so it reaches ships later and from a wider spread of directions than standard forecasts predict. The fix is a modified WAVEWATCH III, now live in its <a href=\"https://www.marinetechnologynews.com/news/sofar-ocean-launches-upgraded-667881\" target=\"_blank\" rel=\"noopener\">Wayfinder routing platform</a>. No peer-reviewed paper accompanies the claim yet.",
+          "source_html": "<a href=\"https://cyprusshippingnews.com/2026/12/09/ocean-buoys-reveal-a-blind-spot-in-how-wave-forecasts-track-storm-swell/\">Cyprus Shipping News</a>"
         },
         {
-          "source": "Reuters via KFGO",
-          "date": "2026-12-08",
-          "headline": "New Zealand High Court rules the government's emissions reduction plan unlawful",
-          "url": "https://kfgo.com/2026/12/08/new-zealand-court-rules-government-carbon-target-plan-unlawful/",
-          "summary": "Justice Boldt found the plan covering the 2026-2030 carbon budget breaches the Climate Change Response Act because it gives too little confidence emissions will stay within the limit. The plan was not quashed, but the government must reconsider and reissue it. It is the first court challenge to a plan under the Act."
+          "date": "2026-12-10",
+          "title": "Vaisala appoints Johannes Rastas as chief technology officer",
+          "body_html": "Vaisala named <a href=\"https://globenewswire.com/news-release/2026/12/10/3418839/0/en/vaisala-welcomes-johannes-rastas-as-chief-technology-officer.html\" target=\"_blank\" rel=\"noopener\">Johannes Rastas</a> CTO, starting 1 January 2027. The hire follows Vaisala's October close of the Atmo acquisition, which folded an AI forecasting team into Xweather.",
+          "source_html": "<a href=\"https://globenewswire.com/news-release/2026/12/10/3418839/0/en/vaisala-welcomes-johannes-rastas-as-chief-technology-officer.html\">GlobeNewswire</a>"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Envision uses its Tianji AI model to steer wind power to Chinese data centres",
+          "body_html": "Envision says Tianji forecasts up to 45 days at 5 km and 10-minute resolution and raised revenue <a href=\"https://www.thestar.com.my/tech/tech-news/2026/12/03/how-ai-weather-forecasting-is-helping-chinas-data-centres-cut-electricity-costs\" target=\"_blank\" rel=\"noopener\">about 20%</a> at some partner wind sites, a figure not independently verified. It feeds its Ulanqab campus, planned at 2 GW. Tianji ranked <a href=\"https://technode.global/prnasia/envisions-tianji-weather-foundation-model-tops-ecmwfs-ai-weather-quest-setting-a-new-global-benchmark-for-physics-ai-forecasting/\" target=\"_blank\" rel=\"noopener\">first overall in ECMWF’s AI Weather Quest</a> in October.",
+          "source_html": "<a href=\"https://www.thestar.com.my/tech/tech-news/2026/12/03/how-ai-weather-forecasting-is-helping-chinas-data-centres-cut-electricity-costs\">The Star / SCMP</a>"
         }
       ]
     },
     "weather": {
       "major_events": [
         {
-          "name": "Cyclonic Storm Kaani, Indian Ocean",
-          "status": "Cyclonic storm, Maldives landfall ~11 Dec",
-          "impact": "The Maldives Meteorological Service placed Kaani about 630 km east of Malé on 9 December with 70-80 km/h winds and issued a nationwide white alert. IMD expects a severe cyclonic storm by the evening of 9 December and fishing warnings for south Tamil Nadu, south Kerala, Lakshadweep and Sri Lanka run to 11 December."
+          "name": "Cyclonic Storm Kaani, Maldives",
+          "status": "Strengthening, crossing Maldives 10-11 Dec",
+          "impact": "IMD expects a severe cyclonic storm crossing between Vaavu and Laamu atolls with 68-75 mph winds and gusts to 81 mph. The Maldives has halted water sports, fishing and maritime travel. It would be the first cyclonic storm to hit the country in about 148 years."
         },
         {
           "name": "Tropical Cyclone Bertrand (05S), SW Indian Ocean",
-          "status": "Intense TC, ~205 km/h, peak forecast Sat",
-          "impact": "Météo-France placed Bertrand about 3,050 km from Réunion on 9 December after an eyewall replacement cycle. It expects a peak around Saturday, then a southward turn and weakening, with no effect on Réunion or Mayotte within five days."
-        },
-        {
-          "name": "Western Australia heatwave",
-          "status": "Extreme heatwave warning, easing midweek",
-          "impact": "Perth reached 41.2°C on 7 December and Pearce 43°C; thousands of properties lost power and a bushfire burned near Chidlow. BoM's extreme heatwave warning covers the Kimberley, South West and South Coastal districts, with Perth forecast at 38°C and 37°C on Tuesday and Wednesday."
-        },
-        {
-          "name": "Pacific Northwest atmospheric river",
-          "status": "Flood watch through Saturday",
-          "impact": "NWS Seattle has a flood watch for the Olympics, southern Hood Canal and the south Sound, where 3-6 inches of rain could push the Skokomish River to high flows. Winter storm watches cover 10-20 inches of Cascades snow from Thursday into Friday."
+          "status": "Intense TC, ~205 km/h, peak ~12 Dec",
+          "impact": "Around 936 hPa and about 3,000 km from La Réunion. Weakening expected from 13 December. Météo-France expects no effect on Réunion, Mayotte or other territories over five days."
         },
         {
           "name": "Ecuador El Niño rains",
-          "status": "Red alert, 47 dead",
-          "impact": "Ecuador's risk agency counted 47 deaths, 180,026 people affected and 74,983 displaced since late August as of 8 December. Peru's Senamhi red rain alerts for Tumbes, Piura and Lambayeque expired on 8 December."
+          "status": "National emergency, 55 dead",
+          "impact": "Ecuador's risk agency reports 55 deaths, 197,030 people affected and 88,073 displaced since late August. A dozen people were missing in San Vicente after weekend floods."
+        },
+        {
+          "name": "New South Wales heat and fire",
+          "status": "Heatwave forecast Sun-Mon, 40s °C",
+          "impact": "The St Helens Park fire in south-west Sydney burned more than 400 ha. RFS expects temperatures in the 40s on Sunday and Monday with elevated fire danger statewide."
+        },
+        {
+          "name": "British Columbia atmospheric river",
+          "status": "Flood watch, south coast",
+          "impact": "The River Forecast Centre upgraded to a flood watch for Vancouver Island, the Sunshine Coast, North Shore, Sea to Sky and the northern Fraser Valley. Up to 160 mm of rain is forecast on saturated soils."
         }
       ],
-      "overview_html": "Cyclone <a href=\"https://english.sun.mv/111121\" target=\"_blank\" rel=\"noopener\">Kaani</a> formed from the deep depression south of Sri Lanka and is forecast to cross the Maldives on Friday. Intense Tropical Cyclone <a href=\"https://www.linfo.re/la-reunion/societe/le-cyclone-intense-bertrand-a-3050-km-de-la-reunion-un-pic-d-intensite-prevu-autour-de-samedi\" target=\"_blank\" rel=\"noopener\">Bertrand</a> holds near 205 km/h far from land. Perth hit <a href=\"https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968\" target=\"_blank\" rel=\"noopener\">41.2°C</a> with power cuts, and an <a href=\"https://mynorthwest.com/pacific-northwest-weather/atmospheric-river-13/4309531\" target=\"_blank\" rel=\"noopener\">atmospheric river</a> brings a flood watch to western Washington.",
+      "overview_html": "Cyclone <a href=\"https://english.sun.mv/111145\" target=\"_blank\" rel=\"noopener\">Kaani</a> is forecast to strengthen and cross the Maldives, the first cyclonic storm there in about <a href=\"https://gulfnews.com/world/asia/maldives-braces-for-first-cyclonic-storm-in-148-years-suspends-water-sports-1.500777953\" target=\"_blank\" rel=\"noopener\">148 years</a>. <a href=\"https://sea.weathernews.com/resources/202612/309\" target=\"_blank\" rel=\"noopener\">Bertrand</a> holds near 205 km/h far from land. Ecuador's El Niño rain toll has reached <a href=\"https://larepublica.pe/mundo/2026/12/09/el-paso-del-fenomeno-de-el-nino-deja-55-muertos-y-casi-200000-afectados-por-las-lluvias-en-ecuador-268821\" target=\"_blank\" rel=\"noopener\">55 dead</a>, and Sydney faces a <a href=\"https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458\" target=\"_blank\" rel=\"noopener\">heatwave</a> after a 400 ha bushfire.",
       "items": [
         {
-          "source": "The Sun (Maldives)",
+          "source": "Sun Online",
+          "date": "2026-12-10",
+          "headline": "IMD expects Kaani to cross the Maldives as a severe cyclonic storm",
+          "url": "https://english.sun.mv/111145",
+          "summary": "IMD forecasts sustained winds of 68-75 mph with gusts to 81 mph as Kaani crosses between Vaavu and Laamu atolls. The storm sat about 450 km south-east of Malé at the last fix."
+        },
+        {
+          "source": "Arab News",
           "date": "2026-12-09",
-          "headline": "Maldives issues nationwide white alert as Cyclone Kaani nears",
-          "url": "https://english.sun.mv/111121",
-          "summary": "The Maldives Meteorological Service placed Kaani about 630 km east of Malé with 70-80 km/h winds and expects it to strengthen. It forecasts passage between Kaafu and Vaavu atolls on Friday with gusts up to 115 km/h for about 12 hours."
+          "headline": "Maldives halts diving, excursions and fishing ahead of Kaani",
+          "url": "https://www.arabnews.com/world/maldives-suspends-water-sports-ahead-of-rare-cyclonic-storm-3015862",
+          "summary": "The tourism ministry ordered hotels and tour operators to stop all water-based activities, and fishermen were told to stay ashore. Forecasters say it could be the first cyclonic storm to hit the country in about <a href=\"https://gulfnews.com/world/asia/maldives-braces-for-first-cyclonic-storm-in-148-years-suspends-water-sports-1.500777953\" target=\"_blank\" rel=\"noopener\">148 years</a>."
         },
         {
-          "source": "The Week",
+          "source": "Weathernews",
           "date": "2026-12-09",
-          "headline": "IMD expects Kaani to become a severe cyclonic storm and cross the Maldives",
-          "url": "https://www.theweek.in/news/india/2026/12/09/imd-weather-alert-cyclonic-storm-kaani-gathers-strength-expected-to-cross-maldives.html",
-          "summary": "IMD says the storm will move west-southwest and reach severe cyclonic storm strength by the evening of 9 December. It issued no heavy-rain warning for India but told fishers to stay out of the Gulf of Mannar, Comorin, south Kerala and Lakshadweep waters through 11 December."
+          "headline": "Bertrand holds 111 kt and 936 hPa, peak expected around 12 December",
+          "url": "https://sea.weathernews.com/resources/202612/309",
+          "summary": "Bertrand remains about 3,000 km from La Réunion with no land threat. Météo-France La Réunion calls it the <a href=\"https://www.zinfos974.com/bertrand-un-cyclone-intense-a-une-latitude-record-dans-le-bassin/\" target=\"_blank\" rel=\"noopener\">most northerly intense tropical cyclone</a> on record in the basin."
         },
         {
-          "source": "Linfo.re",
+          "source": "La República",
           "date": "2026-12-09",
-          "headline": "Bertrand holds near 205 km/h with a peak forecast for Saturday",
-          "url": "https://www.linfo.re/la-reunion/societe/le-cyclone-intense-bertrand-a-3050-km-de-la-reunion-un-pic-d-intensite-prevu-autour-de-samedi",
-          "summary": "Météo-France's 9 December bulletin put the intense tropical cyclone about 3,050 km from Réunion after an eyewall replacement cycle. It then turns south and weakens, with no effect on Réunion or Mayotte expected within five days."
+          "headline": "Ecuador's El Niño rain toll rises to 55 dead and 197,030 affected",
+          "url": "https://larepublica.pe/mundo/2026/12/09/el-paso-del-fenomeno-de-el-nino-deja-55-muertos-y-casi-200000-afectados-por-las-lluvias-en-ecuador-268821",
+          "summary": "The national risk agency counts 88,073 displaced since late August, up from 36 deaths in its 3 December report. A dozen people were <a href=\"https://phys.org/news/2026-12-dozen-ecuadorians-deadly-el-nio.html\" target=\"_blank\" rel=\"noopener\">missing in San Vicente</a> after weekend floods and landslides."
         },
         {
-          "source": "ABC News (Australia)",
-          "date": "2026-12-07",
-          "headline": "Perth reaches 41.2°C as about 2,000 properties lose power",
-          "url": "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968",
-          "summary": "It was Perth's hottest day since February, with Pearce at 43°C. A bushfire near Chidlow cut power to 1,226 properties in the Perth Hills and spot fires broke out across the northern suburbs."
+          "source": "ABC News",
+          "date": "2026-12-10",
+          "headline": "St Helens Park fire burns 400 ha as NSW braces for 40°C heat",
+          "url": "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
+          "summary": "An emergency warning for Wedderburn was downgraded to advice on Wednesday evening. RFS expects temperatures in the 40s on Sunday and Monday and elevated fire danger across the state."
         },
         {
-          "source": "MyNorthwest",
-          "date": "2026-12-08",
-          "headline": "Atmospheric river brings a flood watch and 50 mph gusts to western Washington",
-          "url": "https://mynorthwest.com/pacific-northwest-weather/atmospheric-river-13/4309531",
-          "summary": "NWS Seattle's flood watch runs through Saturday afternoon, with 3-6 inches of rain possible in the Olympics. A second front on Thursday brings renewed mountain snow."
-        }
-      ]
-    },
-    "renewables": {
-      "overview_html": "Solcast data show <a href=\"http://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/\" target=\"_blank\" rel=\"noopener\">November irradiance ran 20-30% above normal</a> in northern Europe while the south stayed cloudy. Terna's 2040 scenarios put Italian curtailment at up to <a href=\"https://pv-magazine.com/2026/12/08/what-ternas-2040-scenarios-mean-for-the-revenues-of-italian-solar-wind-and-storage\" target=\"_blank\" rel=\"noopener\">22.5 TWh</a>. R.Power and Statkraft signed a <a href=\"https://www.energyglobal.com/solar/07122026/rpower-and-statkraft-sign-multi-layered-offtake-deal-for-solar-and-bess-in-poland/\" target=\"_blank\" rel=\"noopener\">solar-plus-storage offtake</a> in Poland.",
-      "items": [
-        {
-          "source": "pv magazine",
-          "date": "2026-12-08",
-          "headline": "Terna scenarios put Italian renewable curtailment at up to 22.5 TWh by 2040",
-          "url": "https://pv-magazine.com/2026/12/08/what-ternas-2040-scenarios-mean-for-the-revenues-of-italian-solar-wind-and-storage",
-          "summary": "Italy's grid operator projects curtailment rising from 8-9 TWh in 2030 to 14.8-22.5 TWh by 2040, depending on scenario. Storage revenue is expected to depend more on tight winter days and capacity payments."
-        },
-        {
-          "source": "Energy Global",
-          "date": "2026-12-07",
-          "headline": "R.Power and Statkraft sign offtake for 500 MWp solar and 1,000 MWh storage in Poland",
-          "url": "https://www.energyglobal.com/solar/07122026/rpower-and-statkraft-sign-multi-layered-offtake-deal-for-solar-and-bess-in-poland/",
-          "summary": "The deal covers 500 MWp of solar and a 250 MW / 1,000 MWh battery. Pairing four-hour storage with solar shifts output away from midday price lows that depend on irradiance forecasts."
-        },
-        {
-          "source": "pv magazine",
-          "date": "2026-12-04",
-          "headline": "November solar irradiance ran 20-30% above normal in northern Europe",
-          "url": "http://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
-          "summary": "Solcast data show clear skies lifted irradiance across northern Europe, while persistent cloud and rain cut it by 20% or more across Italy, the Alps and the western Balkans."
+          "source": "CBC News",
+          "date": "2026-12-09",
+          "headline": "B.C. upgrades to a flood watch as an atmospheric river hits saturated ground",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/atmospheric-river-bc-environment-canada-9.7454517",
+          "summary": "Up to 160 mm of rain is forecast for parts of Vancouver Island and 90 mm for Metro Vancouver north of the Fraser. The <a href=\"https://emergencyinfobc.gov.bc.ca/event/flood-watch-9dec26\" target=\"_blank\" rel=\"noopener\">River Forecast Centre</a> cites soils saturated by November storms."
         }
       ]
     },
     "science": {
-      "overview_html": "Nature reports the <a href=\"https://www.nature.com/articles/d41586-026-03976-2\" target=\"_blank\" rel=\"noopener\">El Niño has levelled off near peak strength</a>, the strongest since 1950. Adam Sobel attributes the <a href=\"https://arxiv.org/abs/2612.04695\" target=\"_blank\" rel=\"noopener\">post-1980 Atlantic hurricane rise</a> to relative MDR warming and a La Niña-like trend. A new <a href=\"https://arxiv.org/abs/2612.10303\" target=\"_blank\" rel=\"noopener\">NIMBUS benchmark</a> tests 0-6 hour precipitation nowcasts.",
+      "overview_html": "A new <a href=\"https://arxiv.org/abs/2612.06594\" target=\"_blank\" rel=\"noopener\">arXiv preprint</a> trains a km-scale emulator that forecasts zero-shot over regions it never saw. An <a href=\"https://nature.com/articles/s41612-026-01610-6\" target=\"_blank\" rel=\"noopener\">npj Climate and Atmospheric Science</a> paper builds a high-resolution ensemble from several AI weather models for extreme rainfall. NASA published Dec-Feb outlooks from its <a href=\"https://gmao.gsfc.nasa.gov/gmao-products/geos-s2s-3/\" target=\"_blank\" rel=\"noopener\">GEOS-S2S-3</a> system.",
       "items": [
         {
-          "source": "Nature",
-          "date": "2026-12-04",
-          "headline": "El Niño levels off near peak as forecasters expect a very warm 2027",
-          "url": "https://www.nature.com/articles/d41586-026-03976-2",
-          "meta": "James Dinneen · Nature News",
-          "summary": "The El Niño building since June has held near peak strength since October and is the strongest since modern datasets began in 1950. Global temperatures usually respond about three months after the Pacific peak, which points to a very warm 2027."
-        },
-        {
           "source": "arXiv",
-          "date": "2026-12-02",
-          "headline": "Sobel ties post-1980 Atlantic hurricane rise to relative warming and La Niña trend",
-          "url": "https://arxiv.org/abs/2612.04695",
-          "meta": "Adam H. Sobel · arXiv",
-          "summary": "The paper splits the rise into relative warming of the Main Development Region and a La Niña-like Niño3.4 trend. Sensitivities fitted on 1950-1979 explain 85-104% of the post-1980 trend in MDR-based activity indices."
+          "date": "2026-12-08",
+          "headline": "Km-scale ML emulator forecasts zero-shot in regions with no training data",
+          "url": "https://arxiv.org/abs/2612.06594",
+          "meta": "arXiv:2612.06594",
+          "summary": "The authors train an emulator of km-scale physics models and run it on unseen regions. It matches the reference model's mean surface skill zero-shot and resolves mountain winds better than most global ML emulators, which matters for vendors selling high-resolution forecasts in data-sparse markets."
         },
         {
-          "source": "arXiv",
-          "date": "2026-12-07",
-          "headline": "NIMBUS benchmark tests precipitation nowcasting out to six hours",
-          "url": "https://arxiv.org/abs/2612.10303",
-          "meta": "Doyi Kim, Yeeun Seong, Minseok Seo, Changick Kim · arXiv",
-          "summary": "The public 83 GB dataset combines radar, satellite and Unified Model regional analysis fields for 0-6 hour nowcasts. A standard 3D U-Net gave competitive long-horizon results, with trade-offs between detection, intensity and spatial detail."
+          "source": "npj Climate and Atmospheric Science",
+          "date": "2026-12-09",
+          "headline": "Multi-model AI large ensemble targets extreme precipitation at high resolution",
+          "url": "https://nature.com/articles/s41612-026-01610-6",
+          "meta": "npj Clim. Atmos. Sci.",
+          "summary": "The study pools members from several AI weather models into one large ensemble, tested with and without quantile mapping against West-WRF at 6 km. The authors report advantages over state-of-the-art NWP on selected metrics."
         },
         {
-          "source": "arXiv",
-          "date": "2026-12-06",
-          "headline": "SamudrACE emulator's ENSO skill falls behind CM4 beyond seven months",
-          "url": "https://arxiv.org/abs/2612.09865",
-          "meta": "Jia-Rui Shi, Laure Zanna, Alistair Adcroft · arXiv",
-          "summary": "Trained on GFDL CM4 output and verified against CERA-20C, the coupled emulator matches CM4 ENSO skill to about seven months but trails at 8-12 months. High self-predictability inside the emulator did not translate into real-world skill."
-        },
-        {
-          "source": "arXiv",
-          "date": "2026-12-05",
-          "headline": "Reanalysis-trained weather model imprints continents on an aquaplanet",
-          "url": "https://arxiv.org/abs/2612.08463",
-          "meta": "arXiv preprint (physics.ao-ph)",
-          "summary": "A deep-learning model trained on Earth reanalysis transfers usable dynamics to an idealised aquaplanet with no land. The positional embedding that improves Earth skill also imprints continents, evidence the model memorises geography."
-        },
-        {
-          "source": "Nature Geoscience",
-          "date": "2026-12-04",
-          "headline": "Nature Geoscience collects four papers on past ocean deoxygenation",
-          "url": "https://www.nature.com/articles/s41561-026-02165-0",
-          "summary": "The editorial notes marine oxygen has fallen about 2% over the past 50-100 years and introduces four papers on deoxygenation events in the geological record."
+          "source": "NASA",
+          "date": "2026-12-09",
+          "headline": "NASA issues December-February outlooks from GEOS-S2S version 3",
+          "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+          "summary": "The maps come from S2S-3, which adds sea surface salinity assimilation, more altimeters and a ~1/4° tropical ocean grid, per <a href=\"https://gmao.gsfc.nasa.gov/gmao-products/geos-s2s-3/\" target=\"_blank\" rel=\"noopener\">GMAO</a>. It replaced S2S-2 in spring 2026."
         }
       ]
     },
-    "industry": {
+    "renewables": {
+      "overview_html": "Coal India won a <a href=\"https://solarquarter.com/2026/12/10/coal-india-secures-975-mw-solar-project-with-2540-mwh-battery-storage-in-rajasthan\" target=\"_blank\" rel=\"noopener\">975 MW solar and 2,540 MWh battery</a> project in Rajasthan. PLN signed <a href=\"https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel\" target=\"_blank\" rel=\"noopener\">130 MW of wind PPAs</a> with Vena Energy in South Sulawesi, and OX2 financed <a href=\"https://www.energyglobal.com/energy-storage/04122026/wfw-advises-lenders-on-finlands-largest-industrial-scale-bess-project-financing/\" target=\"_blank\" rel=\"noopener\">1.1 GWh of batteries</a> beside two Finnish wind farms.",
       "items": [
         {
-          "date": "2026-12-07",
-          "title": "Ai2 releases Vernier open weights for 100 m downscaling of HRRR forecasts",
-          "body_html": "Ai2 published code, model weights and training data for <a href=\"https://groundtruth.day/news/ai2-vernier-downscales-hrrr-weather-maps-to-100-meters.html\" target=\"_blank\" rel=\"noopener\">Vernier</a>, which sharpens NOAA HRRR output from 3 km to 100 m. On held-out stations it cut 10 m wind error 59%, 2 m temperature error 26% and dew point error 38%, per the <a href=\"https://arxiv.org/pdf/2611.39922\" target=\"_blank\" rel=\"noopener\">paper</a>. Ai2 calls it an early research release.",
-          "source_html": "<a href=\"https://groundtruth.day/news/ai2-vernier-downscales-hrrr-weather-maps-to-100-meters.html\">Ground Truth</a>"
+          "source": "SolarQuarter",
+          "date": "2026-12-10",
+          "headline": "Coal India wins a 975 MW solar project with 2,540 MWh of storage",
+          "url": "https://solarquarter.com/2026/12/10/coal-india-secures-975-mw-solar-project-with-2540-mwh-battery-storage-in-rajasthan",
+          "summary": "The award is at Rajasthan's Pugal Solar Park. The battery equals about 2.6 hours of the plant's rated output."
+        },
+        {
+          "source": "RMOL",
+          "date": "2026-12-06",
+          "headline": "PLN signs PPAs for two Vena Energy wind farms totalling 130 MW in Sulawesi",
+          "url": "https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel",
+          "summary": "The 70 MW and 60 MW Jeneponto projects are PLN-Vena joint ventures on 25-year build-own-operate-transfer terms. They would <a href=\"https://rmol.id/read/2026/12/06/730878/pln-gandakan-kapasitas-pltb-sulsel-jadi-260-mw-lewat-dua-proyek-baru\" target=\"_blank\" rel=\"noopener\">double South Sulawesi wind capacity to 260 MW</a>, with the 70 MW plant targeting operation at end-2028."
+        },
+        {
+          "source": "Energy Global",
+          "date": "2026-12-04",
+          "headline": "OX2 closes financing for 1.1 GWh of batteries at two Finnish wind farms",
+          "url": "https://www.energyglobal.com/energy-storage/04122026/wfw-advises-lenders-on-finlands-largest-industrial-scale-bess-project-financing/",
+          "summary": "Lenders including Santander and KfW IPEX-Bank back storage at the Rajamäenkylä and Honkakangas wind projects, due to operate in early 2029. Statkraft will <a href=\"https://energynews.pro/en/ox2-finances-1100-mwh-of-battery-storage-projects-in-finland\" target=\"_blank\" rel=\"noopener\">optimise both sites</a> under a long-term agreement."
+        }
+      ]
+    },
+    "climate": {
+      "overview_html": "EU institutions are negotiating a <a href=\"https://www.elestrechodigital.com/en/2026/12/09/the-eu-negotiates-maritime-ets-reform-with-new-measures-to-prevent-traffic-diversion-to-non-eu-ports\" target=\"_blank\" rel=\"noopener\">maritime ETS reform</a> to stop ships diverting to non-EU ports, aiming for a deal by end-Q1 2027. NOAA data through November put 2026 on course to be the <a href=\"https://weather.com/2026/12/08/news/climate/2026-americas-warmest-year-record\" target=\"_blank\" rel=\"noopener\">warmest US year on record</a> by a wide margin.",
+      "items": [
+        {
+          "source": "El Estrecho Digital",
+          "date": "2026-12-09",
+          "headline": "EU negotiates maritime ETS reform to curb diversion to non-EU ports",
+          "url": "https://www.elestrechodigital.com/en/2026/12/09/the-eu-negotiates-maritime-ets-reform-with-new-measures-to-prevent-traffic-diversion-to-non-eu-ports",
+          "summary": "The institutions target a final agreement before the end of Q1 2027. The wider ETS compromise also extends aviation coverage to some international flights within 5,000 km of Frankfurt."
+        },
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-08",
+          "headline": "NOAA data through November put 2026 on track for the warmest US year",
+          "url": "https://weather.com/2026/12/08/news/climate/2026-americas-warmest-year-record",
+          "summary": "Weather.com says 2026 will beat the previous record by far. NOAA releases its final 2026 US figures on 11 January."
         }
       ]
     }
