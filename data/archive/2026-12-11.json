@@ -1,0 +1,207 @@
+{
+  "digest_date": "2026-12-11",
+  "metar": "DIGEST 111200Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "NOAA ranks <a href=\"https://www.ncei.noaa.gov/news/global-climate-202611\" target=\"_blank\" rel=\"noopener\">November 2026 as the warmest November in its 177-year record</a>, at 1.63°C above the 20th-century average. The <a href=\"https://theprint.in/world/un-water-conference-draws-billions-in-financing-plans-but-focus-turns-to-delivery/3123431/\" target=\"_blank\" rel=\"noopener\">UN Water Conference in Abu Dhabi</a> closed with a $43.2 billion UAE pledge but no binding agreement. The <a href=\"https://carbonmarketwatch.org/2026/12/09/three-risks-to-watch-out-for-as-the-eu-delays-its-national-climate-targets-proposal/\" target=\"_blank\" rel=\"noopener\">European Commission has delayed</a> its proposal for 2031-2040 national climate targets to at least early 2027.",
+      "items": [
+        {
+          "source": "NOAA NCEI",
+          "date": "2026-12-09",
+          "headline": "NOAA ranks November 2026 the warmest November in its 177-year global record",
+          "url": "https://www.ncei.noaa.gov/news/global-climate-202611",
+          "summary": "The global land and ocean anomaly was +1.63°C, the largest monthly departure in the NOAA record; ocean surface temperature tied October's all-time high. January-November ranks second, 0.03°C behind 2024, and NOAA <a href=\"https://www.ncei.noaa.gov/news/global-climate-202611\" target=\"_blank\" rel=\"noopener\">cites El Niño</a> as a driver."
+        },
+        {
+          "source": "ThePrint / Reuters",
+          "date": "2026-12-10",
+          "headline": "UN Water Conference closes with a $43.2 billion UAE pledge and no binding deal",
+          "url": "https://theprint.in/world/un-water-conference-draws-billions-in-financing-plans-but-focus-turns-to-delivery/3123431/",
+          "summary": "The Abu Dhabi meeting produced financing pledges and new initiatives, including a Global Water Action Alliance, rather than a negotiated agreement. The next conference is in Dushanbe in 2028, and <a href=\"https://news.un.org/en/story/2026/12/1168977\" target=\"_blank\" rel=\"noopener\">UN officials</a> stressed delivery of the pledges."
+        },
+        {
+          "source": "Carbon Market Watch",
+          "date": "2026-12-09",
+          "headline": "European Commission delays its 2031-2040 national climate targets proposal",
+          "url": "https://carbonmarketwatch.org/2026/12/09/three-risks-to-watch-out-for-as-the-eu-delays-its-national-climate-targets-proposal/",
+          "summary": "The proposal, expected on 9 December, has slipped to at least early 2027. Transport, agriculture, buildings and land use still lack rules for emissions cuts after 2030."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Cyclone Kaani, Maldives",
+          "status": "Landfall in Laamu Atoll, 11 Dec",
+          "impact": "Crossed near Kadhdhoo with 110-120 km/h winds per IMD. National emergency declared; more than 4,240 people in shelters; damage in Laamu and Thaa atolls, no deaths reported as of 08:00 local."
+        },
+        {
+          "name": "Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "Re-intensifying, ~2,620 km from Réunion",
+          "impact": "Météo-France expects peak around 12 Dec, then a turn south and weakening from 13 Dec. No threat to Réunion or Mayotte; cyclonic swell may reach Rodrigues this weekend."
+        },
+        {
+          "name": "Ecuador El Niño rains",
+          "status": "National emergency, 56 dead",
+          "impact": "About 197,000 people affected, mainly on the coast (Manabí, Esmeraldas, Guayas). Toll still rising."
+        },
+        {
+          "name": "South-east Australia heatwave",
+          "status": "Severe heatwave from Sat, peak Mon",
+          "impact": "Sydney forecast 37-43°C on Monday; fire danger rising across NSW after the 400 ha St Helens Park fire."
+        },
+        {
+          "name": "British Columbia atmospheric river",
+          "status": "Flood warning, Vancouver Island",
+          "impact": "Up to 160 mm on parts of Vancouver Island; flood warning Nanaimo to Campbell River; high avalanche danger near Squamish, Whistler and Hope."
+        },
+        {
+          "name": "US Gulf Coast storm system",
+          "status": "Heavy rain, severe risk this weekend",
+          "impact": "Low tracking along the Gulf Coast brings flooding rain and possible severe storms from Houston to Pensacola, spreading to the Southeast Atlantic coast by Monday."
+        }
+      ],
+      "overview_html": "<a href=\"https://maldivesindependent.com/news-in-brief/kaani-landfall-national-emergency-and-no-evacuation-fd5c\" target=\"_blank\" rel=\"noopener\">Cyclone Kaani made landfall in Laamu Atoll</a> early on 11 December, a rare direct cyclone hit on the Maldives, with more than 4,240 people sheltered. <a href=\"https://imazpress.com/saison-cyclonique/cyclone-bertrand-tres-intense\" target=\"_blank\" rel=\"noopener\">Bertrand</a> has re-intensified far from land. Ecuador's <a href=\"https://primicias.ec/sociedad/ecuador-fenomeno-elnino-fuertes-lluvias-manabi-esmeraldas-guayas-loja-10diciembre-139098\" target=\"_blank\" rel=\"noopener\">El Niño rain toll reached 56</a>, and Sydney faces <a href=\"https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608\" target=\"_blank\" rel=\"noopener\">up to 43°C on Monday</a>.",
+      "items": [
+        {
+          "source": "Maldives Independent",
+          "date": "2026-12-11",
+          "headline": "Cyclone Kaani makes landfall in the Maldives' Laamu Atoll",
+          "url": "https://maldivesindependent.com/news-in-brief/kaani-landfall-national-emergency-and-no-evacuation-fd5c",
+          "summary": "IMD put landfall near Kadhdhoo between 01:30 and 02:30 with sustained winds of 110-120 km/h. More than 4,240 people were in shelters and no injuries were reported as of 08:00; President Muizzu declared a national emergency on Thursday."
+        },
+        {
+          "source": "The Star / Reuters",
+          "date": "2026-12-09",
+          "headline": "Kaani and monsoon rain affect more than 23,000 people in Sri Lanka",
+          "url": "https://www.thestar.com.my/news/world/2026/12/09/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated",
+          "summary": "More than 2,400 people were evacuated as the storm passed south of the island. India and the US issued travel advisories for Sri Lanka."
+        },
+        {
+          "source": "Imaz Press",
+          "date": "2026-12-11",
+          "headline": "Bertrand re-intensifies overnight about 2,620 km from Réunion",
+          "url": "https://imazpress.com/saison-cyclonique/cyclone-bertrand-tres-intense",
+          "summary": "Forecasts suggest it could become very intense again before a peak around 12 December. Météo-France expects no influence on Réunion or Mayotte."
+        },
+        {
+          "source": "Primicias",
+          "date": "2026-12-10",
+          "headline": "Ecuador's El Niño rain toll rises to 56",
+          "url": "https://primicias.ec/sociedad/ecuador-fenomeno-elnino-fuertes-lluvias-manabi-esmeraldas-guayas-loja-10diciembre-139098",
+          "summary": "The national risk secretariat added one death overnight. NOAA indicates El Niño may not yet have peaked."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-11",
+          "headline": "Severe heatwave to reach Sydney with highs up to 43°C on Monday",
+          "url": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
+          "summary": "A severe heatwave warning covers much of NSW including the Sydney metropolitan area. Fire danger rises Monday but is not forecast to reach the extreme category because winds stay light."
+        },
+        {
+          "source": "Canada's National Observer",
+          "date": "2026-12-10",
+          "headline": "B.C. issues flood warning from Nanaimo to Campbell River after 100 mm in 24 hours",
+          "url": "https://www.nationalobserver.com/2026/12/10/news/atmospheric-river-soaks-coastal-bc-forecaster-issues-upgraded-flood-watch",
+          "summary": "The atmospheric river could bring up to 160 mm to parts of Vancouver Island. The River Forecast Centre also raised its rating to high for mountains around Squamish, Whistler, Pemberton and Hope."
+        },
+        {
+          "source": "WLOX",
+          "date": "2026-12-09",
+          "headline": "Gulf Coast storm system threatens heavy rain and severe storms this weekend",
+          "url": "https://www.wlox.com/2026/12/09/heavy-rain-possible-along-gulf-coast-this-weekend/",
+          "summary": "A low tracking north of the coast would raise the severe threat; a track to the south would bring mainly cold, heavy rain."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "<a href=\"https://modoenergy.com/research/europe-fog-forecast-errors-power-price-spikes-december-2026\" target=\"_blank\" rel=\"noopener\">Fog-driven solar and demand forecast errors</a> pushed north-west European power to records on 7 December, with emergency power briefly at <a href=\"https://www.euronews.com/2026/12/10/dunkelflaute-or-a-fog-casting-fail-why-electricity-prices-hit-record-highs-in-europe-this-\" target=\"_blank\" rel=\"noopener\">€15,000/MWh</a>. Egypt announced <a href=\"https://egyptoil-gas.com/news/egypt-reaches-financial-close-on-900-mw-gulf-of-suez-wind-farm/\" target=\"_blank\" rel=\"noopener\">financial close for the 900 MW Gulf of Suez 3 wind farm</a>, and Inox Solar Americas signed <a href=\"https://www.pv-tech.org/inox-solar-americas-987mw-module-supply-us-utility-solar-projects/\" target=\"_blank\" rel=\"noopener\">987 MW of US module supply</a>.",
+      "items": [
+        {
+          "source": "Euronews",
+          "date": "2026-12-10",
+          "headline": "Fog-driven forecast misses send European emergency power to €15,000/MWh",
+          "url": "https://www.euronews.com/2026/12/10/dunkelflaute-or-a-fog-casting-fail-why-electricity-prices-hit-record-highs-in-europe-this-",
+          "summary": "For 25 minutes on 7 December, emergency power in Germany, France, Belgium and the Netherlands hit €15,000/MWh. <a href=\"https://modoenergy.com/research/europe-fog-forecast-errors-power-price-spikes-december-2026\" target=\"_blank\" rel=\"noopener\">Modo Energy</a> says fog cut French solar below forecast and cold lifted heating demand, adding 10.7 GW to supply needs at 14:00; France's morning solar forecast was almost 40% above actual."
+        },
+        {
+          "source": "Egypt Oil & Gas",
+          "date": "2026-12-08",
+          "headline": "Egypt announces financial close for the 900 MW Gulf of Suez 3 wind farm",
+          "url": "https://egyptoil-gas.com/news/egypt-reaches-financial-close-on-900-mw-gulf-of-suez-wind-farm/",
+          "summary": "Orascom Construction, Aeolus and ENGIE can start construction on the project, expected to produce about 3.8 TWh a year. The first 300 MW phase is due to begin commissioning in January 2028."
+        },
+        {
+          "source": "PV Tech",
+          "date": "2026-12-09",
+          "headline": "Inox Solar Americas signs 987 MW of module supply for three US projects",
+          "url": "https://www.pv-tech.org/inox-solar-americas-987mw-module-supply-us-utility-solar-projects/",
+          "summary": "The projects in Indiana and Texas are 91.7 MW, 262 MW and 633.5 MW, with deliveries from 2027 from its Greenville, North Carolina plant. The developers were not named."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A <a href=\"https://www.nature.com/articles/s41586-026-11361-2\" target=\"_blank\" rel=\"noopener\">Nature study</a> finds AMOC weakening by 2100 is unlikely to cool most of Europe below preindustrial temperatures, though Ireland and Britain could cool at 35-50% weakening. A <a href=\"https://arxiv.org/abs/2612.16160\" target=\"_blank\" rel=\"noopener\">new preprint</a> shows forecasts from Microsoft's Aurora can be steered by editing internal representations. arXiv listings were not directly reachable this run, so preprint coverage is thin.",
+      "items": [
+        {
+          "source": "Nature",
+          "date": "2026-12-09",
+          "headline": "AMOC weakening unlikely to cool most of Europe below preindustrial by 2100",
+          "url": "https://www.nature.com/articles/s41586-026-11361-2",
+          "meta": "University of Hamburg et al. · Nature",
+          "summary": "72 simulations from one model, checked against 25 others, show Ireland could see net cooling at about 35% AMOC weakening and Britain at 40-70%. The study covers mean temperature only; <a href=\"https://www.uni-hamburg.de/en/newsroom/presse/2026/pm52.html\" target=\"_blank\" rel=\"noopener\">the authors</a> still expect more cold extremes and stronger storms under a weaker AMOC."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-10",
+          "headline": "Linear probes let researchers steer ENSO inside Microsoft's Aurora model",
+          "url": "https://arxiv.org/abs/2612.16160",
+          "meta": "arXiv:2612.16160 · under review at JGR: Machine Learning and Computation",
+          "summary": "The authors locate weather features in Aurora's latent space and adjust them mid-forecast, strengthening or reversing predicted ENSO events. The method offers a way to test what an AI weather model has learned."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-04",
+          "headline": "Attention-based emulator targets infrared radiative transfer for hyperspectral sounders",
+          "url": "https://arxiv.org/abs/2612.05495",
+          "meta": "arXiv:2612.05495 · physics.ao-ph",
+          "summary": "The neural emulator is built as a fast observation operator for assimilating hyperspectral infrared radiances. Faster operators cut the cost of using sounder data in assimilation."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-09",
+          "title": "NOAA contract opens 32 Climavision radars to NWS forecasters",
+          "body_html": "Climavision announced a <a href=\"https://www.einpresswire.com/article/961290111/noaa-fills-gaps-in-national-radar-network-by-expanding-access-to-climavision-radars\" target=\"_blank\" rel=\"noopener\">multimillion-dollar contract</a> that gives National Weather Service forecasters data from <a href=\"https://wisevoter.com/world/us/2026/12/09/climavision-radar-data-national-weather-service\" target=\"_blank\" rel=\"noopener\">32 of its gap-filling radars</a> through the National Mesonet Program, up from 13 sites under the 2024 renewal. Synoptic Data is lead subcontractor on the integration, and Climavision says more installations are planned in the coming months.",
+          "source_html": "<a href=\"https://www.einpresswire.com/article/961290111/noaa-fills-gaps-in-national-radar-network-by-expanding-access-to-climavision-radars\">EIN Presswire</a>"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Google and WMO pilot global ML flood forecasts with four national agencies",
+          "body_html": "Google Research tested its <a href=\"https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/\" target=\"_blank\" rel=\"noopener\">LSTM flood model</a>, trained on about 15,000 watersheds, alongside national systems in Czechia, Nigeria, Uruguay and Viet Nam. Local gauge data improved results, and the team says national agencies stay central to operational warnings.",
+          "source_html": "<a href=\"https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/\">Google Research</a>"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Ibaizabal Tankers rolls out Sofar's Wayfinder across all seven Suezmaxes",
+          "body_html": "The Spanish operator now runs <a href=\"https://cyprusshippingnews.com/2026/12/11/ibaizabal-tankers-puts-wayfinder-in-masters-hands-across-entire-suezmax-fleet\" target=\"_blank\" rel=\"noopener\">Sofar Ocean Wayfinder</a> on its whole Suezmax fleet, up from four ships in 2023. The rollout follows Sofar's December upgrades to the wave model inside the routing platform.",
+          "source_html": "<a href=\"https://cyprusshippingnews.com/2026/12/11/ibaizabal-tankers-puts-wayfinder-in-masters-hands-across-entire-suezmax-fleet\">Cyprus Shipping News</a>"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "H.C. Wainwright starts Spire Global at Buy with a $17 target",
+          "body_html": "The new <a href=\"https://www.marketbeat.com/instant-alerts/analyst-hc-wainwright-begins-coverage-on-spire-global-nyse-spir-2026-12-07/\" target=\"_blank\" rel=\"noopener\">analyst coverage</a> lands with shares near $8, about 69% below the 52-week high. Spire reports quarterly results on 16 December, with analysts expecting <a href=\"https://www.defenseworld.net/2026/12/09/spire-global-spir-set-to-release-quarterly-earnings-on-wednesday.html\" target=\"_blank\" rel=\"noopener\">about $24.7 million in revenue</a>.",
+          "source_html": "<a href=\"https://www.marketbeat.com/instant-alerts/analyst-hc-wainwright-begins-coverage-on-spire-global-nyse-spir-2026-12-07/\">MarketBeat</a>"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Italian Space Agency contracts Thales Alenia for two very-high-resolution EO satellites",
+          "body_html": "ASI signed with <a href=\"https://spacewatch.global/2026/12/italy-awards-thales-alenia-space-contract-to-develop-two-very-high-resolution-satellites/\" target=\"_blank\" rel=\"noopener\">Thales Alenia Space</a> to develop two sub-metre optical Earth observation satellites under its Very High Resolution mission. The award is for imaging, not meteorology.",
+          "source_html": "<a href=\"https://spacewatch.global/2026/12/italy-awards-thales-alenia-space-contract-to-develop-two-very-high-resolution-satellites/\">SpaceWatch.GLOBAL</a>"
+        }
+      ]
+    }
+  }
+}
