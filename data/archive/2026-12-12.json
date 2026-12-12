@@ -1,0 +1,251 @@
+{
+  "digest_date": "2026-12-12",
+  "metar": "DIGEST 120713Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "Copernicus puts November 2026 at <a href=\"https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels\" target=\"_blank\" rel=\"noopener\">2.05°C above pre-industrial</a>, the first month on record past 2°C. EU carbon market reform stalled twice this week: Parliament <a href=\"https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120926-eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson\" target=\"_blank\" rel=\"noopener\">postponed its plenary vote</a> to early 2027, and environment ministers <a href=\"https://tafs.uz/en/2026/12/12/eu-fails-to-agree-on-emissions-quota-market-reform-italy-blocks-the-compromise\" target=\"_blank\" rel=\"noopener\">failed to agree a position</a> after more than 10 hours of talks.",
+      "items": [
+        {
+          "source": "Copernicus C3S",
+          "date": "2026-12-10",
+          "headline": "Copernicus: November 2026 is the first month on record above 2°C",
+          "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+          "summary": "November averaged 14.53°C, 2.05°C above 1850-1900 and 0.30°C above the previous November record from 2023. Daily values reached a record 12 straight days at or above 2°C from 19 to 30 November, and sea surface temperature set a November record of 20.92°C."
+        },
+        {
+          "source": "TAFS",
+          "date": "2026-12-12",
+          "headline": "EU environment ministers fail to agree a position on ETS reform",
+          "url": "https://tafs.uz/en/2026/12/12/eu-fails-to-agree-on-emissions-quota-market-reform-italy-blocks-the-compromise",
+          "summary": "The Irish presidency's compromise lacked a qualified majority after more than 10 hours of talks on 11 December, with Italy leading the opposition. The file passes to the next presidency in 2027."
+        },
+        {
+          "source": "S&P Global",
+          "date": "2026-12-09",
+          "headline": "European Parliament delays its ETS reform vote to January or February",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120926-eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson",
+          "summary": "A large majority of political groups voted to drop the 16 December plenary vote on the compromise the environment committee approved on 7 December. No new date has been set."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Cyclone Kaani, Maldives",
+          "status": "Weakened to depression west of Maldives",
+          "impact": "Crossed Laamu Atoll on 11 December with no deaths reported. More than 4,240 people sheltered, roofs damaged in Thaa Atoll, swell flooding in Malé; national emergency declared. Fishermen warned off until 14 December."
+        },
+        {
+          "name": "Intense Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "205 km/h, 2,145 km ENE of Réunion",
+          "impact": "Gusts to 285 km/h at sea as of early 12 December. Forecast to turn south then south-east and weaken from Sunday. No alert for Réunion or Mayotte; cyclonic swell possible at Rodrigues."
+        },
+        {
+          "name": "South-east Australia heatwave",
+          "status": "Severe to extreme heatwave, peak Monday",
+          "impact": "Sydney forecast 37-43°C on Monday 14 December, Penrith 44°C Sunday. Extreme heatwave in parts of north-east NSW; severe in Canberra and parts of Brisbane. Cool change late Monday."
+        },
+        {
+          "name": "US Gulf Coast and Florida storm",
+          "status": "Heavy rain Sat-Mon, severe risk",
+          "impact": "WPC Marginal excessive rainfall risk from east Texas to Alabama on Saturday, several inches possible near the coast. Strong storms possible in Texas and Louisiana Sunday and Florida Monday."
+        },
+        {
+          "name": "US Midwest snow",
+          "status": "Heavy snow risk Sun night-Mon",
+          "impact": "WPC flags heavy snow from the Ozarks through Illinois and Indiana to Lower Michigan. Totals uncertain; no winter storm warnings yet."
+        },
+        {
+          "name": "Ecuador El Niño rains",
+          "status": "National red alert, 56 dead",
+          "impact": "SNGR counts 56 dead, 76 injured and 199,077 people affected since 29 August, with more than 57,000 homes affected."
+        }
+      ],
+      "overview_html": "<a href=\"https://qncnews.com/2026/12/11/cyclone-kaani-crosses-maldives-with-no-deaths-as-islands-count-the-damage/\" target=\"_blank\" rel=\"noopener\">Cyclone Kaani</a> crossed the Maldives with no deaths reported and has weakened to a depression. <a href=\"https://sevenradio.fr/2026/12/12/le-cyclone-bertrand-fonce-dans-locean-indien-avec-des-rafales-a-280-km-h/\" target=\"_blank\" rel=\"noopener\">Bertrand</a> holds 205 km/h in the south-west Indian Ocean but stays far from land. Sydney faces <a href=\"https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608\" target=\"_blank\" rel=\"noopener\">up to 43°C on Monday</a>, while the US gets a <a href=\"https://weather.com/2026/12/11/forecast/regional/south-east-weekend-soaker-severe-weather-forecast\" target=\"_blank\" rel=\"noopener\">Gulf Coast soaker</a> and a <a href=\"https://rollingout.com/2026/12/11/michigan-snow-rain-wind-forecast-monday/\" target=\"_blank\" rel=\"noopener\">Midwest snow risk</a> early next week.",
+      "items": [
+        {
+          "source": "QNC News",
+          "date": "2026-12-11",
+          "headline": "Cyclone Kaani crosses the Maldives with no deaths reported",
+          "url": "https://qncnews.com/2026/12/11/cyclone-kaani-crosses-maldives-with-no-deaths-as-islands-count-the-damage/",
+          "summary": "More than 4,240 people moved to temporary shelters as Kaani crossed Laamu Atoll. Roofs were damaged at the Vilufushi health centre and school in Thaa Atoll, and several islands in Laamu and Thaa flooded."
+        },
+        {
+          "source": "Seven Radio",
+          "date": "2026-12-12",
+          "headline": "Bertrand holds 205 km/h winds 2,145 km east-north-east of Réunion",
+          "url": "https://sevenradio.fr/2026/12/12/le-cyclone-bertrand-fonce-dans-locean-indien-avec-des-rafales-a-280-km-h/",
+          "summary": "Gusts reached 285 km/h at sea early on 12 December, and the storm could cross the 212 km/h very intense threshold. It is forecast to turn south-east and weaken from Sunday, with no alert for Réunion or Mayotte."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-11",
+          "headline": "BoM issues extreme heatwave forecast for parts of north-east NSW",
+          "url": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
+          "summary": "Sydney is forecast 37-43°C on Monday, with about 40°C in the Hunter, Central Coast and Illawarra. Fire danger rises Monday but is not forecast to reach extreme before a cool change arrives late in the day."
+        },
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-11",
+          "headline": "WPC flags flood risk from east Texas to Alabama for Saturday",
+          "url": "https://weather.com/2026/12/11/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
+          "summary": "Several inches of rain are possible near the Gulf Coast, with isolated severe storms around Houston and New Orleans. Storms may turn severe in Florida on Monday."
+        },
+        {
+          "source": "Rolling Out",
+          "date": "2026-12-11",
+          "headline": "Michigan warns of possible major snow impacts from 14 to 16 December",
+          "url": "https://rollingout.com/2026/12/11/michigan-snow-rain-wind-forecast-monday/",
+          "summary": "WPC says heavy snow could develop from the Mid-South to the Midwest from Sunday night into Monday. NWS Detroit gives a 40-50% chance of minor impacts; totals remain uncertain."
+        },
+        {
+          "source": "Nanaimo News Now",
+          "date": "2026-12-11",
+          "headline": "B.C. lifts flood warnings after up to 333 mm of rain on the coast",
+          "url": "https://nanaimonewsnow.com/2026/12/11/atmospheric-river-dumps-more-than-300-millimetres-of-rain-on-b-c-coast/",
+          "summary": "Effingham Island recorded 333 mm from Wednesday to Thursday morning. All advisories, including the Nanaimo to Campbell River flood warning, were rescinded."
+        },
+        {
+          "source": "New Straits Times",
+          "date": "2026-12-12",
+          "headline": "Floods in Perak and Penang displace 128 people",
+          "url": "https://www.nst.com.my/news/regional/2026/12/1597465/flood-situation-worsens-perak-penang-128-evacuated",
+          "summary": "Evacuees in Bukit Mertajam rose from 17 to 61 overnight, and federal road FT3150 closed under 0.6 m of water."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "BNEF says turnkey storage prices <a href=\"https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/\" target=\"_blank\" rel=\"noopener\">fell only 9% to $109/kWh</a> in 2026 as lithium-ion costs rose. US solar <a href=\"https://pv-magazine-usa.com/2026/12/08/u-s-solar-capacity-tops-300-gw-as-developers-plan-more-than-250-gw-of-safe-harbored-projects-before-2031/\" target=\"_blank\" rel=\"noopener\">passed 310 GW</a> cumulative despite a 13% drop in Q3 installs. Chinese solar leaders <a href=\"https://www.energyconnects.com/news/renewables/2026/december/china-solar-chiefs-propose-energy-storage-as-engine-for-growth/\" target=\"_blank\" rel=\"noopener\">pitched storage retrofits</a> to revive demand, and India awarded another <a href=\"https://psuwatch.com/newsupdates/nlc-india-subsidiary-wins-1000-mw-solar-project-with-660-mw-battery-storage-in-rajasthan\" target=\"_blank\" rel=\"noopener\">1 GW of solar with 2,640 MWh of storage</a> at Pugal.",
+      "items": [
+        {
+          "source": "Energy-Storage.news",
+          "date": "2026-12-09",
+          "headline": "BNEF: turnkey storage prices fall 9% to $109/kWh in 2026",
+          "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+          "summary": "The decline compares with 31% in 2025, slowed by rising lithium-ion prices and local-content rules. China was cheapest at $75/kWh; US systems with US-made batteries cost 17% more than those using Chinese imports."
+        },
+        {
+          "source": "pv magazine USA",
+          "date": "2026-12-08",
+          "headline": "US installs 10.4 GWdc of solar in Q3 as cumulative capacity reaches 310 GW",
+          "url": "https://pv-magazine-usa.com/2026/12/08/u-s-solar-capacity-tops-300-gw-as-developers-plan-more-than-250-gw-of-safe-harbored-projects-before-2031/",
+          "summary": "Q3 installs fell 13% year on year. About 250 GWdc of projects are safe-harboured, and Wood Mackenzie forecasts about 47 GW a year through 2031, with interconnection setting the pace."
+        },
+        {
+          "source": "Energy Connects",
+          "date": "2026-12-09",
+          "headline": "Chinese solar leaders propose adding storage to existing solar farms",
+          "url": "https://www.energyconnects.com/news/renewables/2026/december/china-solar-chiefs-propose-energy-storage-as-engine-for-growth/",
+          "summary": "At a conference in Yibin, executives including Longi founder Li Zhenguo argued solar plus storage can tap spare grid capacity as global installations slow."
+        },
+        {
+          "source": "PSU Watch",
+          "date": "2026-12-10",
+          "headline": "NLC India Renewables wins 1 GW of solar with 2,640 MWh of storage in Rajasthan",
+          "url": "https://psuwatch.com/newsupdates/nlc-india-subsidiary-wins-1000-mw-solar-project-with-660-mw-battery-storage-in-rajasthan",
+          "summary": "RSDCL awarded 1,000 MW of solar and a 660 MW/2,640 MWh battery at Pugal Solar Park in Bikaner, the same park as Coal India's recent 975 MW award."
+        },
+        {
+          "source": "pv magazine",
+          "date": "2026-12-09",
+          "headline": "Construction starts on 262 MW solar park with 440 MWh battery in Romania",
+          "url": "https://pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania",
+          "summary": "Eurowind Energy and Enevo are investing €174.8 million in the Dâmbovița county project, which pairs the solar park with a 110 MW/440 MWh battery."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "ORNL's <a href=\"https://phys.org/news/2026-12-supercomputer-ai-combines-weather.html\" target=\"_blank\" rel=\"noopener\">STORM</a> merges forecasting and data assimilation into one generative step and scales to <a href=\"https://arxiv.org/abs/2604.16590\" target=\"_blank\" rel=\"noopener\">74,400 Frontier GPUs</a>. A Penn State study <a href=\"https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html\" target=\"_blank\" rel=\"noopener\">traces the tropical Pacific warming-pattern bias</a> in 45 climate models to surface winds and humidity. MIT used NASA TEMPO to measure <a href=\"https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208\" target=\"_blank\" rel=\"noopener\">about 870 kg of NOx per hour</a> from turbines powering an AI data centre.",
+      "items": [
+        {
+          "source": "Phys.org",
+          "date": "2026-12-10",
+          "headline": "ORNL's STORM combines weather forecasting and data assimilation in one step",
+          "url": "https://phys.org/news/2026-12-supercomputer-ai-combines-weather.html",
+          "meta": "Wang, Zhang et al. · Gordon Bell Prize for Climate Modelling",
+          "summary": "The diffusion-based model samples the Bayesian posterior directly from ERA5-scale inputs. The <a href=\"https://arxiv.org/abs/2604.16590\" target=\"_blank\" rel=\"noopener\">paper</a> reports 96-99% strong-scaling efficiency on 74,400 GPUs and 32,768-member ensembles in 34 seconds on 4,096 GPUs."
+        },
+        {
+          "source": "Phys.org",
+          "date": "2026-12-11",
+          "headline": "Surface winds and humidity explain models' wrong tropical Pacific warming pattern",
+          "url": "https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html",
+          "meta": "Mewhinney & Lee · JGR: Atmospheres",
+          "summary": "An energy-budget analysis of 3 observational datasets and 45 models finds models overestimate near-surface warming and moistening and misplace surface winds. Together these bias models toward eastern Pacific warming that observations do not show."
+        },
+        {
+          "source": "MIT News",
+          "date": "2026-12-08",
+          "headline": "TEMPO satellite detects NOx from turbines powering xAI's Colossus 2 data centre",
+          "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+          "meta": "MIT and Carbon Mapper · PNAS",
+          "summary": "Emissions averaged about 870 kg of NOx per hour from August 2025 to August 2026, about 19 times the level expected with standard controls. Only 14 of 69 turbines had selective catalytic reduction as of July 2026."
+        },
+        {
+          "source": "npj Climate and Atmospheric Science",
+          "date": "2026-12-10",
+          "headline": "CO2 growth rate peaked seven months after the 2023-24 El Niño",
+          "url": "https://www.nature.com/articles/s41612-026-01613-3",
+          "meta": "Sun, Ji, Notholt et al.",
+          "summary": "The growth rate stayed above half its maximum for 10 months. All inversion systems point to a sustained, widespread land carbon imbalance rather than an ocean signal."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "headline": "IMALCast fuses radar and satellite data for heavy-rain nowcasting",
+          "url": "https://arxiv.org/abs/2612.10714",
+          "meta": "Jiang et al. · arXiv preprint",
+          "summary": "Training losses weighted toward heavy-rain regions align the model with threshold-based verification. It reports up to 65.7% relative improvement in regional heavy-rain CSI over the strongest baseline."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-09",
+          "headline": "WeatherNext 2 attention maps used to define grid reserve regions",
+          "url": "https://arxiv.org/abs/2612.14689",
+          "meta": "Lim · arXiv preprint",
+          "summary": "The study feeds WeatherNext 2 ensemble samples into a multi-regional energy model and clusters attention-rollout graphs to set one operating reserve per region. No skill figures are reported in the abstract."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-11",
+          "title": "Vaisala confirms €16 million observation network contract in Ukraine",
+          "body_html": "Vaisala's <a href=\"https://www.globenewswire.com/news-release/2026/12/11/3419893/0/en/vaisala-confirms-eur-16-million-weather-observation-and-forecasting-project-in-ukraine.html\" target=\"_blank\" rel=\"noopener\">contract with Ukraine’s Hydrometeorological Center</a> took effect once Finland-Ukraine Investment Facility financing was confirmed; it is delivered with the Finnish Meteorological Institute. The order books in Vaisala's Q4 2026 figures and targets earlier flood and storm warnings.",
+          "source_html": "<a href=\"https://www.globenewswire.com/news-release/2026/12/11/3419893/0/en/vaisala-confirms-eur-16-million-weather-observation-and-forecasting-project-in-ukraine.html\">GlobeNewswire</a>"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "NASA picks Rocket Lab and Impulse Space for its space weather constellation",
+          "body_html": "Rocket Lab's <a href=\"https://www.satellitetoday.com/government-military/2026/12/09/nasa-selects-rocket-lab-and-impulse-space-for-sword-and-shield-space-weather-mission/\" target=\"_blank\" rel=\"noopener\">contract worth up to $36.8 million</a> covers a Photon spacecraft carrying 4 NASA instruments and an Electron launch no earlier than late 2027. Impulse Space gets about $14 million to host payloads on its Mira vehicle for the Geospace Dynamics Constellation.",
+          "source_html": "<a href=\"https://www.satellitetoday.com/government-military/2026/12/09/nasa-selects-rocket-lab-and-impulse-space-for-sword-and-shield-space-weather-mission/\">Via Satellite</a>"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Exzeo takes equity stake in Cambridge wildfire-risk spinout Pinepeak",
+          "body_html": "Exzeo Ventures <a href=\"https://dealroom.co/news/180542-exzeo-takes-equity-stake-in-cambridge-wildfire-modeling-spinout-pinepeak/\" target=\"_blank\" rel=\"noopener\">becomes Pinepeak’s largest outside investor</a>; terms were not disclosed. Pinepeak's FLAMESIGHT platform combines machine learning, physics-based fire modelling and high-resolution weather data for underwriting and reinsurance.",
+          "source_html": "<a href=\"https://dealroom.co/news/180542-exzeo-takes-equity-stake-in-cambridge-wildfire-modeling-spinout-pinepeak/\">Dealroom</a>"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "EUMETSAT approves roadmap for next-generation European Weather Cloud",
+          "body_html": "The Council <a href=\"https://www.meteorologicaltechnologyinternational.com/news/data/eumetsat-approves-roadmap-for-development-of-next-generation-european-weather-cloud-development-and-ai-services.html\" target=\"_blank\" rel=\"noopener\">approved the roadmap</a> for the cloud and new AI/ML data services, including a proposed shared data space for weather and climate. Separately, Arianespace has <a href=\"https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/\" target=\"_blank\" rel=\"noopener\">set 17 December</a> for the Ariane 6 launch of Metop-SGB1.",
+          "source_html": "<a href=\"https://www.meteorologicaltechnologyinternational.com/news/data/eumetsat-approves-roadmap-for-development-of-next-generation-european-weather-cloud-development-and-ai-services.html\">Meteorological Technology International</a>"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Agrails raises $3.2 million seed for weather-based insurance in Africa",
+          "body_html": "The Nairobi insurtech's <a href=\"https://dealroom.co/news/179955-agrails-lands-3-2m-seed-to-scale-embedded-insurance-in-africa/\" target=\"_blank\" rel=\"noopener\">risk engine</a> combines satellite, weather and transaction data and runs Nami, a flood and heat early-warning app. Investors include AXIAN Investment, Catalyst Fund and Novastar Ventures.",
+          "source_html": "<a href=\"https://dealroom.co/news/179955-agrails-lands-3-2m-seed-to-scale-embedded-insurance-in-africa/\">Dealroom</a>"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Sharjah launches AI rain forecasts up to 16 days built on DeepMind and NOAA data",
+          "body_html": "The government platform <a href=\"https://gulfnews.com/uae/sharjahs-new-ai-tool-could-forecast-rain-up-to-16-days-ahead-and-identify-flood-prone-areas-1.500778540\" target=\"_blank\" rel=\"noopener\">covers rainfall for 9 cities</a> and runs flood simulations for Sharjah, Khor Fakkan and Kalba. Access is limited to Sharjah government employees.",
+          "source_html": "<a href=\"https://gulfnews.com/uae/sharjahs-new-ai-tool-could-forecast-rain-up-to-16-days-ahead-and-identify-flood-prone-areas-1.500778540\">Gulf News</a>"
+        }
+      ]
+    }
+  }
+}
