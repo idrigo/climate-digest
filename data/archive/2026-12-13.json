@@ -1,0 +1,167 @@
+{
+  "digest_date": "2026-12-13",
+  "metar": "DIGEST 130713Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "NASA and Caltech researchers say <a href=\"https://keyt.com/news/national-world/cnn-other/2026/12/08/earth-protects-us-from-planet-warming-pollution-el-nino-is-getting-in-the-way/\" target=\"_blank\" rel=\"noopener\">CO2 rose at almost twice the past decade’s rate</a> from May to October as the super El Niño weakened the land sink. Copernicus's <a href=\"https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026\" target=\"_blank\" rel=\"noopener\">autumn hydrology bulletin</a> reports low river flows persisting across central and eastern Europe, with Danube navigation disrupted.",
+      "items": [
+        {
+          "source": "CNN",
+          "date": "2026-12-08",
+          "headline": "Atmospheric CO2 grew at nearly twice the usual rate during the super El Niño",
+          "url": "https://keyt.com/news/national-world/cnn-other/2026/12/08/earth-protects-us-from-planet-warming-pollution-el-nino-is-getting-in-the-way/",
+          "summary": "Satellite data analysed by NASA and Caltech show record monthly CO2 growth in September and October as heat and drought cut tropical plant uptake and fires spread. The El Niño is expected to last at least through spring 2027."
+        },
+        {
+          "source": "Copernicus C3S",
+          "date": "2026-12-10",
+          "headline": "Copernicus finds low river flows persisted across central and eastern Europe in autumn",
+          "url": "https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026",
+          "summary": "Flows stayed below average on the Danube, Vistula, Oder, Elbe and Dnieper, while western rivers partly recovered from October. Danube navigation remained disrupted and Czechia declared a water shortage at the Vír reservoir."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Intense Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "Near peak, far from land, weakening forecast",
+          "impact": "Held about 205 km/h sustained winds through 12 December with no threat to Réunion, Mauritius or Mayotte. Forecast to turn south then south-east and weaken from 13 December."
+        },
+        {
+          "name": "South-east Australia heatwave",
+          "status": "Severe heatwave, peak Monday 14 Dec",
+          "impact": "BoM forecasts about 40°C in Sydney on Monday and up to 43°C in western Sydney. Severe conditions also for Canberra and parts of Brisbane; low-intensity heatwave for Adelaide and Melbourne. Extreme fire danger in NSW."
+        },
+        {
+          "name": "Florida severe storms and heavy rain",
+          "status": "SPC Level 2 risk, Sun-Tue",
+          "impact": "Much of the Peninsula under a Slight Risk as a coastal storm develops. Heavy rain and flooding are the main concern; severe timing looks like Monday night into Tuesday in South Florida."
+        },
+        {
+          "name": "Pacific Northwest atmospheric river",
+          "status": "Weakening AR, 13-15 Dec",
+          "impact": "CW3E expects a weakening atmospheric river to bring rain to the Pacific Northwest from Sunday 13 to Tuesday 15 December, after November and early-December ARs saturated soils."
+        },
+        {
+          "name": "Ecuador and northern Peru El Niño rains",
+          "status": "Red alerts; 56 dead in Ecuador",
+          "impact": "Ecuador's SNGR counts 56 dead, 76 injured and 199,077 people affected since 29 August. In Peru, Piura flooded again under up to 1.5 m of water and Senamhi keeps red alerts for Tumbes, Piura and Lambayeque."
+        },
+        {
+          "name": "Paraguay storm aftermath",
+          "status": "State of emergency, at least 12 dead",
+          "impact": "The 8 December storm brought gusts above 100 km/h to central Paraguay. About 290,000 customers were still without power on 10 December."
+        }
+      ],
+      "overview_html": "A storm with gusts above 100 km/h <a href=\"https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country.md\" target=\"_blank\" rel=\"noopener\">killed at least 12 in Paraguay</a> and left about 290,000 customers without power. <a href=\"https://elbuho.pe/2026/12/el-nino-piura-esta-otra-vez-bajo-1-5-metros-de-altura-de-agua-tras-lluvia-intensa/\" target=\"_blank\" rel=\"noopener\">Piura is under up to 1.5 m of water</a> again as Peru's coastal El Niño rains continue. Sydney expects <a href=\"https://www.indailysa.com.au/news/just-in/2026/12/11/hot-weather-weekend\" target=\"_blank\" rel=\"noopener\">about 40°C on Monday</a>, Florida faces a <a href=\"https://wsvn.com/weather-blog/stormy-switch-coming\" target=\"_blank\" rel=\"noopener\">Level 2 severe risk</a> from Sunday, and <a href=\"https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026\" target=\"_blank\" rel=\"noopener\">another atmospheric river</a> reaches the Pacific Northwest.",
+      "items": [
+        {
+          "source": "MercoPress",
+          "date": "2026-12-10",
+          "headline": "Paraguay storm kills at least 12 and prompts a state of emergency",
+          "url": "https://en.mercopress.com/2026/12/10/storm-kills-at-least-11-in-paraguay-as-alliana-declares-emergency",
+          "summary": "Gusts above 100 km/h downed trees and power lines across central Paraguay on the night of 8 December. <a href=\"https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay\" target=\"_blank\" rel=\"noopener\">Al Jazeera reported</a> 800,000 people without drinking water the next day; about 290,000 customers were still without power on 10 December."
+        },
+        {
+          "source": "El Búho",
+          "date": "2026-12-11",
+          "headline": "Piura floods again under up to 1.5 m of water after intense rain",
+          "url": "https://elbuho.pe/2026/12/el-nino-piura-esta-otra-vez-bajo-1-5-metros-de-altura-de-agua-tras-lluvia-intensa/",
+          "summary": "Sullana and Olmos were the worst-hit areas. In Lambayeque, the La Leche River reached 3.5 m on the night of 10 December. ENFEN expects the coastal El Niño to stay extraordinary until February 2027."
+        },
+        {
+          "source": "WSVN",
+          "date": "2026-12-12",
+          "headline": "SPC puts much of the Florida Peninsula under a Level 2 severe risk",
+          "url": "https://wsvn.com/weather-blog/stormy-switch-coming",
+          "summary": "A coastal storm brings a multi-day threat from Sunday into Tuesday. South Florida forecasters expect heavy rain and flooding to be the main hazard, with the severe window Monday night into Tuesday."
+        },
+        {
+          "source": "CW3E",
+          "date": "2026-12-11",
+          "headline": "Weakening atmospheric river to reach the Pacific Northwest on 13-15 December",
+          "url": "https://cw3e.ucsd.edu/cw3e-ar-outlook-11-december-2026",
+          "summary": "The CW3E outlook expects precipitation over the Pacific Northwest from Sunday to Tuesday. It follows the atmospheric river that pushed B.C. flood warnings earlier this week."
+        },
+        {
+          "source": "Nature World News",
+          "date": "2026-12-11",
+          "headline": "BoM forecasts about 40°C for Sydney on Monday as the heatwave peaks",
+          "url": "https://www.natureworldnews.com/articles/74393/20261211/severe-heatwave-spreads-australias-south-east-sydney-facing-43c.htm",
+          "summary": "Severe heatwave conditions cover Sydney, Canberra and parts of Brisbane, with up to 43°C in western Sydney. <a href=\"https://www.indailysa.com.au/news/just-in/2026/12/11/hot-weather-weekend\" target=\"_blank\" rel=\"noopener\">InDaily</a> reports a low-intensity heatwave for Adelaide and Melbourne."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Germany <a href=\"https://www.offshorewind.biz/2026/12/11/germany-moves-offshore-wind-auction-bidding-deadline-to-august-2027\" target=\"_blank\" rel=\"noopener\">moved its next offshore wind bid deadline to August 2027</a>, extending a gap of more than two years without a successful tender. North Sea states <a href=\"https://www.offshorewind.biz/2026/12/11/north-sea-countries-shake-hands-on-offshore-wind-cost-sharing\" target=\"_blank\" rel=\"noopener\">agreed voluntary cost-sharing principles</a> for cross-border offshore wind. EU ministers <a href=\"https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/\" target=\"_blank\" rel=\"noopener\">backed capping storage grid charges</a> at the costs batteries cause, and Australia's rooftop solar hit a <a href=\"https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november/\" target=\"_blank\" rel=\"noopener\">record 3.47 GW</a> through November.",
+      "items": [
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-11",
+          "headline": "Germany moves its next offshore wind bid deadline to 1 August 2027",
+          "url": "https://www.offshorewind.biz/2026/12/11/germany-moves-offshore-wind-auction-bidding-deadline-to-august-2027",
+          "summary": "Delays to the WindSeeG revision pushed the deadline back from June. Four North Sea sites of about 4 GW go to tender on 1 March 2027, after the August 2025 round drew no bids."
+        },
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-11",
+          "headline": "North Sea countries agree voluntary cost-sharing rules for cross-border wind",
+          "url": "https://www.offshorewind.biz/2026/12/11/north-sea-countries-shake-hands-on-offshore-wind-cost-sharing",
+          "summary": "The NSEC ministerial, co-chaired by Germany and the European Commission, also agreed to align tender schedules and keep an ambition of up to 100 GW of joint projects. The principles are non-binding."
+        },
+        {
+          "source": "ESS News",
+          "date": "2026-12-11",
+          "headline": "EU ministers back a cost cap on grid charges for battery storage",
+          "url": "https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/",
+          "summary": "The Council's position on network-charge reform protects storage from double charging and drops the Commission's plan to cap electricity taxes at gas levels. National regulators keep discretion on how storage tariffs are structured."
+        },
+        {
+          "source": "pv magazine",
+          "date": "2026-12-08",
+          "headline": "Australia installs a record 3.47 GW of rooftop solar through November",
+          "url": "https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november/",
+          "summary": "SunWiz data show January-November installs 39% above the same period of 2025 and above any previous full year. November alone topped 361 MW, up 17.5% on October."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A <a href=\"https://www.nature.com/articles/s41467-026-80276-3\" target=\"_blank\" rel=\"noopener\">Nature Communications study</a> links subtropical North Atlantic marine heatwaves to stronger blocking and hotter Northern European heatwaves over 30 years. A <a href=\"https://www.nature.com/articles/s41598-026-82228-9\" target=\"_blank\" rel=\"noopener\">Scientific Reports paper</a> ties sea surface temperature patterns to global dengue dynamics. New ML weather papers were sparse in this window; NVIDIA's HealDA v2 data-assimilation preprint is under Industry.",
+      "items": [
+        {
+          "source": "Nature Communications",
+          "date": "2026-12-07",
+          "headline": "Marine heatwaves feed Northern European heatwaves through atmospheric blocking",
+          "url": "https://www.nature.com/articles/s41467-026-80276-3",
+          "meta": "Nature Communications",
+          "summary": "The study finds subtropical North Atlantic marine heatwaves strengthened blocking anticyclones that intensified Northern European heatwaves over the past 30 years. The subpolar cold blob acts as the dynamical bridge, which gives seasonal forecasters an ocean precursor to watch."
+        },
+        {
+          "source": "Scientific Reports",
+          "date": "2026-12-10",
+          "headline": "Ocean climate variability and travel data used to explain global dengue swings",
+          "url": "https://www.nature.com/articles/s41598-026-82228-9",
+          "meta": "Scientific Reports",
+          "summary": "Using travel surveillance as a proxy for global incidence, the authors find sea surface temperature patterns correlate with dengue at multiple lags. Several patterns resemble known climate modes."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-11",
+          "title": "NVIDIA's HealDA v2 beats ERA5 starts in AI forecasts under matched observation windows",
+          "body_html": "The <a href=\"https://arxiv.org/abs/2612.15734\" target=\"_blank\" rel=\"noopener\">preprint</a>, with ECMWF and NOAA co-authors, reports over 3 hours of lead-time gain versus ERA5-initialized runs of FourCastNet3, Aurora 1.5 and WeatherNext 2 at 06/18 UTC. Operational IFS analyses still score better. The model is already wrapped in <a href=\"https://nvidia.github.io/earth2studio/1.0.0/examples/05_data_assimilation/04_healda_v2/\" target=\"_blank\" rel=\"noopener\">Earth2Studio</a>, about 20 seconds per global analysis on one H100.",
+          "source_html": "<a href=\"https://arxiv.org/abs/2612.15734\">arXiv</a>"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Solcast data show 20-year November irradiance lows in four US states",
+          "body_html": "Solcast's <a href=\"https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states/\" target=\"_blank\" rel=\"noopener\">November analysis</a> puts Washington, Oregon, Nevada and Florida at their lowest November irradiance in 20 years. It blames atmospheric rivers in the Pacific Northwest and the super El Niño. Nationally, November ranked only sixth-lowest, and Arkansas and Iowa ran up to 15% above average.",
+          "source_html": "<a href=\"https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states/\">pv magazine</a>"
+        }
+      ]
+    }
+  }
+}
