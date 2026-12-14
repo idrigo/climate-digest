@@ -1,0 +1,159 @@
+{
+  "digest_date": "2026-12-14",
+  "metar": "DIGEST 140713Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "NOAA's December ENSO discussion <a href=\"https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/\" target=\"_blank\" rel=\"noopener\">cut the odds of a historic-strength El Niño to 25%</a> from about 60%, while keeping a 96% chance of a very strong event and a peak within one to two months. WMO's <a href=\"https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027\" target=\"_blank\" rel=\"noopener\">December-February seasonal update</a> still has El Niño peaking now. After EU ministers <a href=\"https://bloomberg.com/news/articles/2026-12-12/eu-member-states-have-failed-to-reach-agreement-on-carbon-reform\" target=\"_blank\" rel=\"noopener\">failed to agree a carbon market position</a> on Saturday, the European Parliament's plenary this week is the next ETS step.",
+      "items": [
+        {
+          "source": "The Watchers",
+          "date": "2026-12-10",
+          "headline": "NOAA cuts the chance of a record-strength El Niño to 25%",
+          "url": "https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/",
+          "summary": "The Climate Prediction Center's 10 December discussion lowered the odds from about 60% but keeps a 96% chance of a very strong event for November-January. It expects a peak in the next month or two, weakening in spring, and ENSO-neutral as the most likely state by April-June at 58%."
+        },
+        {
+          "source": "WMO",
+          "date": "2026-12-10",
+          "headline": "WMO seasonal update keeps El Niño peaking in December-January",
+          "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+          "summary": "The Global Seasonal Climate Update for December 2026 to February 2027, last updated 10 December, favours above-normal temperatures over almost all land areas."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Florida and Southeast US coastal storm",
+          "status": "Flood watches, Level 2 severe risk to Tue",
+          "impact": "Rounds of storms from Sunday 13 to Tuesday 15 December bring tornado, damaging-wind and flash-flood risk. Parts of Florida could see 3-5 inches of rain, locally up to 10 inches, on ground saturated by November's record rain. Damaging winds reach the Northeast coast Monday night into Tuesday."
+        },
+        {
+          "name": "South-east Australia heatwave",
+          "status": "40°C in western Sydney, cool change due",
+          "impact": "Some Greater Sydney suburbs are forecast to reach 40°C on Monday 14 December, with Penrith near 40°C again on Tuesday. A cool change moves up the coast in the afternoon with a severe thunderstorm risk from Wollongong to the Hunter."
+        },
+        {
+          "name": "Tropical Cyclone Yani, South Pacific",
+          "status": "Category 2-3, nearing northern Cook Islands",
+          "impact": "Formed near Tokelau, where a strong wind warning is in force. The Cook Islands issued a cyclone alert for Pukapuka and Nassau; MetService expected Yani to reach the northern Cooks overnight Sunday or early Monday as a category 3."
+        },
+        {
+          "name": "Intense Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "Weakening, far from land",
+          "impact": "Near 14.1°S 69.7°E on 13 December with sustained winds of about 140 mph, forecast to weaken over the following day. No threat to Réunion, Mauritius or Mayotte."
+        },
+        {
+          "name": "Ecuador and Peru El Niño rains",
+          "status": "Ecuador 90-day national emergency",
+          "impact": "Ecuador declared a national emergency on Sunday 13 December after three deaths in weekend rain on the south-western coast. The decree lets the government mobilise about US$980 million."
+        },
+        {
+          "name": "Michigan first snow of the season",
+          "status": "Advisories for 28 counties, Mon-Tue",
+          "impact": "NWS expects 2-5 inches in south-central and south-west Michigan, including Lansing and Kalamazoo, mostly overnight into Tuesday, then lake-effect bands Tuesday and Wednesday. Icy morning commutes likely."
+        },
+        {
+          "name": "Pacific Northwest atmospheric river",
+          "status": "Weakening AR, rain through Tue",
+          "impact": "WPC expects 3-6 inches of precipitation over the Olympic Peninsula and North Cascades through Tuesday 15 December on already saturated ground."
+        }
+      ],
+      "overview_html": "A Gulf low brings <a href=\"https://www.wgcu.org/2026-12-13/severe-weather-to-threaten-florida-in-waves-tornadoes-damaging-winds-and-flooding-possible\" target=\"_blank\" rel=\"noopener\">waves of tornadoes, damaging winds and flooding</a> to Florida through Tuesday, with <a href=\"https://weatherboy.com/tornadoes-up-to-10-inches-of-rain-threaten-florida/\" target=\"_blank\" rel=\"noopener\">up to 10 inches of rain</a> possible locally. Western Sydney <a href=\"https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238\" target=\"_blank\" rel=\"noopener\">reaches 40°C again</a> before a stormy cool change. Ecuador <a href=\"https://nst.com.my/world/world/2026/12/1599092/ecuador-declares-90-day-national-emergency-over-el-nino\" target=\"_blank\" rel=\"noopener\">declared a 90-day national emergency</a> over El Niño rains, and Cyclone <a href=\"https://www.rnz.co.nz/news/pacific/3187813/northern-cook-islands-group-urged-to-remain-vigilant-as-yani-strengthens\" target=\"_blank\" rel=\"noopener\">Yani prompted alerts</a> for Tokelau and the northern Cook Islands.",
+      "items": [
+        {
+          "source": "WGCU",
+          "date": "2026-12-13",
+          "headline": "Florida faces waves of severe storms and flooding through Tuesday",
+          "url": "https://www.wgcu.org/2026-12-13/severe-weather-to-threaten-florida-in-waves-tornadoes-damaging-winds-and-flooding-possible",
+          "summary": "Multiple rounds of thunderstorms could bring tornadoes, damaging winds and torrential rain from Sunday to Tuesday as a Gulf low crosses the state. <a href=\"https://weatherboy.com/tornadoes-up-to-10-inches-of-rain-threaten-florida/\" target=\"_blank\" rel=\"noopener\">Weatherboy</a> cites 3-5 inches of rain with local totals near 10 inches on ground saturated by November's record rainfall."
+        },
+        {
+          "source": "ABC News (Australia)",
+          "date": "2026-12-14",
+          "headline": "Western Sydney suburbs forecast to hit 40°C again as heatwave continues",
+          "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
+          "summary": "Central Sydney expects about 32°C on Monday while Penrith is forecast near 40°C, and 39°C on Tuesday. A cool change brings a risk of severe thunderstorms with damaging winds and large hail from Wollongong to the Hunter, with stronger relief due Friday."
+        },
+        {
+          "source": "New Straits Times",
+          "date": "2026-12-13",
+          "headline": "Ecuador declares a 90-day national emergency over El Niño rains",
+          "url": "https://nst.com.my/world/world/2026/12/1599092/ecuador-declares-90-day-national-emergency-over-el-nino",
+          "summary": "Three people died in weekend rain emergencies on the south-western coast. The decree lets President Daniel Noboa mobilise about US$980 million."
+        },
+        {
+          "source": "The Watchers",
+          "date": "2026-12-12",
+          "headline": "Heavy rain and tornado threat spread along the Gulf Coast",
+          "url": "https://watchers.news/2026/12/12/us-weather-forecast-severe-storms-flooding-winter-weather/",
+          "summary": "More than 5 inches of rain was possible along parts of the Louisiana coast over the weekend while winter weather alerts covered much of the western US. The same system then moves into Florida and up the East Coast."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Early-December heat set <a href=\"https://reneweconomy.com.au/solar-and-battery-discharge-eclipse-records-as-heat-and-sunshine-bake-much-of-eastern-australia/\" target=\"_blank\" rel=\"noopener\">NSW and NEM records</a> for demand, solar output and battery discharge, with NSW underlying demand at <a href=\"https://wisevoter.com/world/au/nsw/2026/12/07/nsw-power-demand-record-solar-batteries\" target=\"_blank\" rel=\"noopener\">16,003 MW</a>. WindEurope warned that <a href=\"https://www.energiaestrategica.com/en/notes/windeurope-alerta-que-32-gw-offshore-adjudicados-podrian-no-llegar-a-construirse\" target=\"_blank\" rel=\"noopener\">32 GW of 59 GW</a> of awarded European offshore wind may not be built. CATL <a href=\"https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/\" target=\"_blank\" rel=\"noopener\">opened a 6.9 GWh cell plant</a> in Indonesia, and NYPA's draft plan <a href=\"https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/\" target=\"_blank\" rel=\"noopener\">targets 2.8 GW of storage</a>.",
+      "items": [
+        {
+          "source": "RenewEconomy",
+          "date": "2026-12-07",
+          "headline": "Heatwave drives NSW demand, solar and battery discharge records",
+          "url": "https://reneweconomy.com.au/solar-and-battery-discharge-eclipse-records-as-heat-and-sunshine-bake-much-of-eastern-australia/",
+          "summary": "AEMO reported NSW underlying demand of 16,003 MW on 4 December, 538 MW above the previous record, and NSW solar at a record 3,945 MW the next day. On 6 December at 8pm, <a href=\"https://wisevoter.com/world/au/nsw/2026/12/07/nsw-power-demand-record-solar-batteries\" target=\"_blank\" rel=\"noopener\">battery discharge hit 2,024 MW in NSW and 4,909 MW across the NEM</a>."
+        },
+        {
+          "source": "Energía Estratégica",
+          "date": "2026-12-09",
+          "headline": "WindEurope warns 32 GW of awarded offshore wind may not be built",
+          "url": "https://www.energiaestrategica.com/en/notes/windeurope-alerta-que-32-gw-offshore-adjudicados-podrian-no-llegar-a-construirse",
+          "summary": "The trade body says 32 GW of the 59 GW awarded at auction in Europe is at risk under current economic conditions, even as about 6 GW is set to be installed in 2026, a record. It also flagged CBAM as a new source of uncertainty."
+        },
+        {
+          "source": "Energy-Storage.News",
+          "date": "2026-12-09",
+          "headline": "CATL opens a 6.9 GWh battery cell plant in Indonesia",
+          "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
+          "summary": "President Prabowo opened the $670 million Karawang plant, run by a CATL-led joint venture with Antam and Indonesia Battery Corporation, <a href=\"https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/indonesias-president-prabowo-opens-catls-first-southeast-asian-battery-cell-plant\" target=\"_blank\" rel=\"noopener\">on 9 December</a>. It will make EV and storage cells, with expansion to at least 15 GWh planned from 2027."
+        },
+        {
+          "source": "Energy-Storage.News",
+          "date": "2026-12-11",
+          "headline": "NYPA's draft 2027-28 plan targets 2.8 GW of new battery storage",
+          "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
+          "summary": "The draft Renewables Strategic Plan would take the authority's portfolio to 7.8 GW of operational capacity. Public comments are open until 3 March 2027."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A thin week for new papers in the window. <a href=\"https://arxiv.org/abs/2612.16346\" target=\"_blank\" rel=\"noopener\">DeepAM</a> forecasts tropical cyclone intensity by learning a storm-centred angular-momentum field rather than a lat-lon grid. A <a href=\"https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7246/\" target=\"_blank\" rel=\"noopener\">Weather and Climate Dynamics preprint</a> uses idealized runs to show why polar lows in some shear environments grow more slowly and stay weaker.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-10",
+          "headline": "DeepAM forecasts cyclone intensity from a storm-centred angular-momentum field",
+          "url": "https://arxiv.org/abs/2612.16346",
+          "meta": "Xiaoning Yu et al. · arXiv cs.LG",
+          "summary": "The authors argue grid-based ML weather models ignore a cyclone's cylindrical structure, and that models regressing storm attributes directly can give mutually inconsistent forecasts. DeepAM learns on an angular-momentum field centred on the storm instead; code is released."
+        },
+        {
+          "source": "EGUsphere",
+          "date": "2026-12-10",
+          "headline": "Polar lows in reverse-shear environments grow more slowly in idealized runs",
+          "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7246/",
+          "meta": "Lloveras, Doyle · preprint under review for Weather and Climate Dynamics",
+          "summary": "Comparing forward- and reverse-shear setups, the study finds background low-level winds make some polar lows less efficient at extracting energy. Reverse-shear disturbances are more exposed to deformation by horizontal shear, which cuts the potential energy they draw from the temperature gradient."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-11",
+          "title": "Portugal opens ICEYE's radar satellite factory at the Alverca Space Hub",
+          "body_html": "Defence Minister Nuno Melo <a href=\"https://www.rtp.pt/noticias/economia/fabrica-de-satelites-em-alverca-inaugurada-a-11-de-dezembro_n1780220\" target=\"_blank\" rel=\"noopener\">set 11 December</a> to inaugurate the clean rooms, where ICEYE aims to build <a href=\"https://www.portugalresident.com/portugal-opens-satellite-factory-in-alverca-with-eye-on-exports/\" target=\"_blank\" rel=\"noopener\">up to 12 radar satellites a year</a>, mostly for export. The government put the investment at <a href=\"https://portugal.gov.pt/gc25/comunicacao/noticias/portugal-investe-88-milhoes-de-euros-na-producao-de-satelites\" target=\"_blank\" rel=\"noopener\">€88 million</a>.",
+          "source_html": "<a href=\"https://www.portugalresident.com/portugal-opens-satellite-factory-in-alverca-with-eye-on-exports/\">Portugal Resident</a>"
+        }
+      ]
+    }
+  }
+}
