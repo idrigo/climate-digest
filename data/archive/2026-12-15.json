@@ -1,0 +1,183 @@
+{
+  "digest_date": "2026-12-15",
+  "metar": "DIGEST 150713Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "A quiet day for policy and datasets. Peru <a href=\"https://www.upi.com/Top_News/World-News/2026/12/14/latam-ecuador-peru-el-nino-emergencies/2061797263308\" target=\"_blank\" rel=\"noopener\">declared a 90-day national health emergency</a> over El Niño-driven dengue, with 193 deaths so far. The European Parliament's ETS vote, once set for this week's plenary, has been pushed to early 2027.",
+      "items": [
+        {
+          "source": "UPI",
+          "date": "2026-12-14",
+          "headline": "Peru declares a 90-day health emergency as El Niño drives dengue",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/14/latam-ecuador-peru-el-nino-emergencies/2061797263308",
+          "summary": "Officials reported 154,415 dengue cases and 193 deaths through 10 December. The declaration allocates about $86.7 million for prevention and health-care capacity."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Florida and Southeast US storm",
+          "status": "Tornado watches, flash flooding through Tue",
+          "impact": "A tornado watch covered 22 Florida counties on Monday 14 December and flood watches reached more than 15 million people. Central Florida had a Level 3 of 4 flash-flood risk with 4-8 inches of rain and isolated totals near 12 inches. The threat eases late Tuesday into Wednesday as the system moves up the East Coast."
+        },
+        {
+          "name": "Tropical Cyclone Yani, northern Cook Islands",
+          "status": "Category 3, moving south and weakening",
+          "impact": "Yani passed close to Pukapuka, damaging some homes with no injuries reported. Nassau was expected to take the brunt late Tuesday. It is the third tropical cyclone to affect the Cook Islands in three months."
+        },
+        {
+          "name": "Intense Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "Weakening, Class 1 warning at Rodrigues",
+          "impact": "Météo-France expects Bertrand to pass about 400 km east of Rodrigues with no significant wind or rain impacts but dangerous seas. Trackers forecast subtropical transition within about two days."
+        },
+        {
+          "name": "New South Wales heatwave",
+          "status": "Cool change on coast, inland heat to Friday",
+          "impact": "NSW reached 44.8°C on 13 December. Penrith was forecast near 40°C on Monday and 39°C on Tuesday, with severe storms possible on the change from the Illawarra to the Hunter. Western NSW stays hot until the end of the week."
+        },
+        {
+          "name": "Pacific Northwest atmospheric river",
+          "status": "Landfall from Thu 17 Dec",
+          "impact": "CW3E reports increasing confidence in an impactful atmospheric river over the Pacific Northwest later this week, following the AR that saturated the region earlier in December. Models still disagree on details after initial landfall."
+        },
+        {
+          "name": "Ecuador and Peru El Niño rains",
+          "status": "90-day emergencies in both countries",
+          "impact": "Ecuador's risk agency ties at least 63 deaths and more than 234,000 people affected to El Niño since August. Peru declared a 90-day national health emergency over dengue."
+        },
+        {
+          "name": "Midwest and Great Lakes snow",
+          "status": "Snow Mon-Tue, lake-effect to Wed",
+          "impact": "The same storm brings 1-3 inches or more across the Midwest, a winter storm warning around Springfield, Missouri, and lake-effect bands over the Great Lakes Tuesday into Wednesday."
+        }
+      ],
+      "overview_html": "Florida is under <a href=\"https://www.washingtonpost.com/weather/2026/12/14/severe-weather-hits-florida-with-flooding-rains-tornado-risk/\" target=\"_blank\" rel=\"noopener\">tornado watches and flash flood warnings</a> through Tuesday, with isolated rain totals near 12 inches possible. Cyclone Yani <a href=\"https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands\" target=\"_blank\" rel=\"noopener\">damaged homes on Pukapuka</a> as it moved through the northern Cook Islands. NSW <a href=\"https://watchers.news/2026/12/13/new-south-wales-44-8c-severe-thunderstorms-sydney/\" target=\"_blank\" rel=\"noopener\">hit 44.8°C</a> before a stormy coastal change, and <a href=\"https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/\" target=\"_blank\" rel=\"noopener\">CW3E expects another atmospheric river</a> in the Pacific Northwest from 17 December.",
+      "items": [
+        {
+          "source": "The Washington Post",
+          "date": "2026-12-14",
+          "headline": "Severe storms and flooding rain hit Florida as tornado watches go up",
+          "url": "https://www.washingtonpost.com/weather/2026/12/14/severe-weather-hits-florida-with-flooding-rains-tornado-risk/",
+          "summary": "A tornado watch covered 22 counties and flash flood warnings were issued in west-central Florida, with forecasts of 4-8 inches of rain and isolated totals near 12 inches. <a href=\"https://weather.com/2026/12/14/storms/severe/video/severe-storms-hail-wind-florida-orlando-tampa\" target=\"_blank\" rel=\"noopener\">Flood watches</a> covered more than 15 million people across Florida and the Southeast."
+        },
+        {
+          "source": "RNZ",
+          "date": "2026-12-14",
+          "headline": "Cyclone Yani damages homes on Pukapuka in the northern Cook Islands",
+          "url": "https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands",
+          "summary": "Emergency Management Cook Islands reported no injuries after the Category 3 system passed close to the atoll. Nassau was expected to bear the brunt late on Tuesday."
+        },
+        {
+          "source": "The Watchers",
+          "date": "2026-12-13",
+          "headline": "New South Wales reaches 44.8°C as storms threaten Sydney",
+          "url": "https://watchers.news/2026/12/13/new-south-wales-44-8c-severe-thunderstorms-sydney/",
+          "summary": "The reading came during the state's second severe heatwave in two weeks. Forecasters expected severe thunderstorms with the cool change along the coast while inland heat persists to Friday."
+        },
+        {
+          "source": "El Tiempo",
+          "date": "2026-12-14",
+          "headline": "Ecuador's El Niño death toll reaches 63 with 234,000 people affected",
+          "url": "https://eltiempo.com/mundo/latinoamerica/ecuador-declara-emergencia-nacional-por-90-dias-ante-los-efectos-del-fenomeno-de-el-nino-hay-63-muertos-y-mas-de-234-000-personas-impactadas-3609115",
+          "summary": "The count since August rose after weekend deaths in Manabí, Santo Domingo, Guayas and Santa Elena, with up to 12 people missing in San Vicente. The government's 90-day emergency mobilises about $980 million."
+        },
+        {
+          "source": "CW3E",
+          "date": "2026-12-14",
+          "headline": "CW3E sees growing odds of an impactful atmospheric river in the Northwest",
+          "url": "https://cw3e.ucsd.edu/cw3e-ar-outlook-14-december-2026/",
+          "summary": "The outlook flags a landfall around 17 December, with significant model uncertainty after initial landfall. It would follow early-December ARs that left soils saturated."
+        },
+        {
+          "source": "Insurance Journal",
+          "date": "2026-12-14",
+          "headline": "CSU's early look calls for a far more active 2027 Atlantic season",
+          "url": "https://insurancejournal.com/news/national/2026/12/14/895727.htm",
+          "summary": "The qualitative outlook cites record-warm Atlantic temperatures and the expected end of El Niño. CSU's first numerical forecast is due on 8 April 2027."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Eight East Coast states and California filed suits on 14 December to unwind the federal buyouts of RWE leases, worth <a href=\"https://gcaptain.com/eight-states-challenge-trumps-1-1-billion-deal-to-cancel-new-york-offshore-wind-project/\" target=\"_blank\" rel=\"noopener\">$1.1 billion</a> and <a href=\"https://www.rechargenews.com/offshore-wind/pattern-of-lawlessness-states-sue-trump-and-rwe-over-offshore-wind-buyouts/2-1-2088830\" target=\"_blank\" rel=\"noopener\">$1.22 billion</a>. Ørsted's Sunrise Wind <a href=\"https://www.offshorewind.biz/2026/12/11/new-yorks-second-offshore-wind-farm-feeds-first-power-into-grid\" target=\"_blank\" rel=\"noopener\">delivered first power</a> with 38 of 84 turbines installed. Rystad <a href=\"https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/\" target=\"_blank\" rel=\"noopener\">expects 159 GW of new batteries</a> worldwide in 2027.",
+      "items": [
+        {
+          "source": "gCaptain",
+          "date": "2026-12-14",
+          "headline": "Eight states sue to void the $1.1 billion buyout of RWE's New York Bight lease",
+          "url": "https://gcaptain.com/eight-states-challenge-trumps-1-1-billion-deal-to-cancel-new-york-offshore-wind-project/",
+          "summary": "New York and New Jersey lead the suit in the Eastern District of New York against the August deal that paid Community Offshore Wind to give up its 2.8 GW lease. The states call it an unlawful backroom deal."
+        },
+        {
+          "source": "Recharge",
+          "date": "2026-12-14",
+          "headline": "California sues to restore RWE's Humboldt offshore wind lease",
+          "url": "https://www.rechargenews.com/offshore-wind/pattern-of-lawlessness-states-sue-trump-and-rwe-over-offshore-wind-buyouts/2-1-2088830",
+          "summary": "Attorney General Rob Bonta and the California Energy Commission challenge the $1.22 billion agreement that cancels RWE leases off California, Louisiana and New York. The state says the buyout threatens its 25 GW offshore wind goal for 2045."
+        },
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-11",
+          "headline": "Ørsted's 924 MW Sunrise Wind sends first power to Long Island",
+          "url": "https://www.offshorewind.biz/2026/12/11/new-yorks-second-offshore-wind-farm-feeds-first-power-into-grid",
+          "summary": "First power came during HVDC commissioning, with 38 of 84 turbines installed. Ørsted expects full operation in the second half of 2027."
+        },
+        {
+          "source": "pv magazine",
+          "date": "2026-12-10",
+          "headline": "Rystad forecasts 159 GW of new batteries and 462 GW of solar in 2027",
+          "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+          "summary": "Solar additions would rise 4% from 2026, with batteries growing faster than onshore wind by capacity. The forecast is in gigawatts only, so it says nothing about storage duration."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "Another thin window for new papers. A Geoscientific Model Development paper <a href=\"https://doi.org/10.5194/gmd-19-11801-2026\" target=\"_blank\" rel=\"noopener\">uses guided diffusion</a> to put probabilities on rare cyclone events from an AI climate emulator. Scripps plans <a href=\"https://scripps.ucsd.edu/news/uc-san-diego-expands-efforts-improve-atmospheric-river-forecasting-amidst-record-breaking-el\" target=\"_blank\" rel=\"noopener\">about 1,500 dropsondes</a> for this winter's atmospheric river reconnaissance, starting 20 December.",
+      "items": [
+        {
+          "source": "Geoscientific Model Development",
+          "date": "2026-12-14",
+          "headline": "Guided diffusion emulator estimates tropical cyclone likelihoods",
+          "url": "https://doi.org/10.5194/gmd-19-11801-2026",
+          "meta": "Pritchard, Brenowitz et al. · Geoscientific Model Development",
+          "summary": "The paper, <a href=\"https://arxiv.org/abs/2605.03802\" target=\"_blank\" rel=\"noopener\">first posted as a preprint</a> in May, guides NVIDIA's cBottle emulator toward cyclones and reweights the samples to recover event probabilities under the unguided climate. The authors note that very strong guidance gives unstable weights."
+        },
+        {
+          "source": "Scripps Institution of Oceanography",
+          "date": "2026-12-10",
+          "headline": "AR Recon plans about 1,500 dropsondes this winter, with flights from 20 December",
+          "url": "https://scripps.ucsd.edu/news/uc-san-diego-expands-efforts-improve-atmospheric-river-forecasting-amidst-record-breaking-el",
+          "summary": "The programme targets West Coast atmospheric rivers during the strong El Niño. Scripps says the data improve heavy-precipitation forecasts by 10-20% where storms are strongest."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-14",
+          "title": "ICEYE lets customers task and downlink SAR imagery in a single satellite pass",
+          "body_html": "An <a href=\"https://www.satellitetoday.com/imagery-and-sensing/2026/12/14/iceye-tactical-access-upgrade-brings-faster-satellite-imagery-to-customers/\" target=\"_blank\" rel=\"noopener\">upgrade to Tactical Access</a> lets customers task, collect and downlink radar imagery through their own ground station in one pass, without routing data through ICEYE's global ground network. ICEYE says this cuts delivery to <a href=\"https://satelliteprome.com/news/iceye-upgrades-tactical-access-to-deliver-satellite-imagery-within-minutes/\" target=\"_blank\" rel=\"noopener\">within minutes</a>, which raises the bar for latency in commercial SAR flood and storm-damage monitoring.",
+          "source_html": "<a href=\"https://www.satellitetoday.com/imagery-and-sensing/2026/12/14/iceye-tactical-access-upgrade-brings-faster-satellite-imagery-to-customers/\">Via Satellite</a>"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Planet signs a €450.8 million deal and grows quarterly revenue 32%",
+          "body_html": "Planet reported <a href=\"https://www.heygotrade.com/en/news/planet-labs-q3-fiscal-2027-earnings/\" target=\"_blank\" rel=\"noopener\">fiscal Q3 revenue of $107.1 million</a> and a backlog of $778.1 million, excluding a €450.8 million expansion with a European defence and intelligence customer signed after the quarter. Fourth-quarter guidance of $113-118 million came in below estimates and the <a href=\"https://fourweekmba.com/ai-planet-labs-revenue-up-32-to-107m-signs-a-450m-deal/\" target=\"_blank\" rel=\"noopener\">shares fell 4.1%</a> on 11 December.",
+          "source_html": "<a href=\"https://www.heygotrade.com/en/news/planet-labs-q3-fiscal-2027-earnings/\">Gotrade</a>"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "NVIDIA releases STRATA, a 4.9 km global storm-resolving AI emulator",
+          "body_html": "STRATA emulates the SCREAM storm-resolving model at 4.9 km and 10-minute steps, with NVIDIA claiming <a href=\"https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/\" target=\"_blank\" rel=\"noopener\">about 50 times the energy efficiency</a> of the physics model. Code, <a href=\"https://huggingface.co/nvidia/strata\" target=\"_blank\" rel=\"noopener\">weights and training data</a> are public, giving km-scale AI simulation a free baseline that commercial global models will be compared against.",
+          "source_html": "<a href=\"https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/\">NVIDIA Developer</a>"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Global Parametrics and Tearfund extend drought cover to Mozambique and Zimbabwe",
+          "body_html": "Tearfund's <a href=\"https://www.artemis.bm/news/tearfund-and-global-parametrics-expand-drought-insurance-to-mozambique-and-zimbabwe/\" target=\"_blank\" rel=\"noopener\">parametric drought insurance pilot</a>, designed with Global Parametrics, now adds two countries to Malawi, Ethiopia, Pakistan and Nepal, with new money from the InsuResilience Solutions Fund. The programme is in its third year.",
+          "source_html": "<a href=\"https://www.artemis.bm/news/tearfund-and-global-parametrics-expand-drought-insurance-to-mozambique-and-zimbabwe/\">Artemis.bm</a>"
+        }
+      ]
+    }
+  }
+}
