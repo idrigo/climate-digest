@@ -1,0 +1,236 @@
+{
+  "digest_date": "2026-12-16",
+  "metar": "DIGEST 160713Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "The <a href=\"https://www.bom.gov.au/news-and-media/state-of-the-climate-2026-report\" target=\"_blank\" rel=\"noopener\">State of the Climate 2026</a> report from CSIRO and the Bureau of Meteorology finds Australia 1.59°C warmer than in 1910, with extreme heat days up roughly ninefold. No other major policy outcomes or headline datasets came out this week; the <a href=\"https://www.intellinews.com/italy-and-poland-stall-eu-carbon-market-overhaul-until-2027/\" target=\"_blank\" rel=\"noopener\">EU ETS revision</a> remains stalled until 2027.",
+      "items": [
+        {
+          "source": "Bureau of Meteorology",
+          "date": "2026-12-15",
+          "headline": "Australia's State of the Climate report finds 1.59°C of warming since 1910",
+          "url": "https://www.bom.gov.au/news-and-media/state-of-the-climate-2026-report",
+          "summary": "The ninth CSIRO and BoM report puts surrounding sea surface warming at 1.08°C. <a href=\"https://www.indailysa.com.au/news/just-in/2026/12/15/state-of-climate-report-australians-brace-for-extreme-heat-fires-floods\" target=\"_blank\" rel=\"noopener\">Extreme heat days</a> rose from 1.6 a year before 2000 to 14.4 a year in the past decade. New sections cover Antarctica, humid heat, algal blooms and coastal hazards."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Central and eastern China winter storm",
+          "status": "Second snow and ice wave due Thu-Sun",
+          "impact": "Exceptionally heavy snow warnings for Hubei, Hunan and Anhui, locally over 15 cm. More than 830 flights cancelled and high-speed rail halted along the middle and lower Yangtze; schools and highways closed."
+        },
+        {
+          "name": "Tropical Cyclone Yani, northern Cook Islands",
+          "status": "Downgraded to Category 2 near Nassau",
+          "impact": "State of emergency on Pukapuka and Nassau. Widespread damage to homes and buildings, no injuries reported. Forecast to weaken over open water and turn west on Thursday."
+        },
+        {
+          "name": "Pacific Northwest atmospheric river",
+          "status": "Flood watch for northwest Washington",
+          "impact": "3-5 inches of rain possible on the Olympic Peninsula; minor flooding forecast on the Skokomish River from Wednesday evening. Level 1 of 4 flash flood risk Wednesday."
+        },
+        {
+          "name": "NE Atlantic storm near British Isles",
+          "status": "Forecast for Saturday 19 December",
+          "impact": "Gusts of 120-140 km/h and waves above 10 m forecast off Brittany Saturday night. Inland impact on France still uncertain."
+        },
+        {
+          "name": "Ecuador and Peru El Niño rains",
+          "status": "90-day national emergencies in force",
+          "impact": "Ecuador's toll is at least 63 dead since August. Flooding continues in Peru's Tumbes and Piura regions."
+        },
+        {
+          "name": "Intense Tropical Cyclone Bertrand, SW Indian Ocean",
+          "status": "Weakening fast, Rodrigues warning lifted",
+          "impact": "Remained offshore. Heavy swell warning for Rodrigues ran to 06:10 UTC on 16 December."
+        }
+      ],
+      "overview_html": "A <a href=\"https://www.dailymaverick.co.za/article/2026-12-15-blizzards-freezing-rain-paralyse-travel-across-central-and-eastern-china/\" target=\"_blank\" rel=\"noopener\">winter storm in central China</a> cancelled more than 830 flights and halted Yangtze rail lines, with a second wave due from Thursday. <a href=\"https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/\" target=\"_blank\" rel=\"noopener\">Cyclone Yani</a> weakened to Category 2 after damaging homes on Pukapuka. In the US, a <a href=\"https://bytewire.news/atmospheric-river-brings-rain-and-flood-risks-to-pacific-northwest-through-the-week/\" target=\"_blank\" rel=\"noopener\">second atmospheric river</a> has northwest Washington under a flood watch, and Europe is watching a <a href=\"https://stephanelarue.com/bretagne-une-tempete-pourrait-souffler-le-week-end-jusqua-140-km-h-en-mer/\" target=\"_blank\" rel=\"noopener\">deep Atlantic low</a> for Saturday.",
+      "items": [
+        {
+          "source": "Daily Maverick (Reuters)",
+          "date": "2026-12-15",
+          "headline": "Blizzards and freezing rain halt rail and flights across central China",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-15-blizzards-freezing-rain-paralyse-travel-across-central-and-eastern-china/",
+          "summary": "Wuhan Tianhe airport cancelled 320 flights and Zhengzhou 141 by Tuesday morning, with <a href=\"https://www.chiangraitimes.com/crime/china-blizzard-flights/\" target=\"_blank\" rel=\"noopener\">more than 830 cancellations</a> in total. The National Meteorological Centre warned of exceptionally heavy snow in Hubei, Hunan and Anhui, with a second wave due from Thursday."
+        },
+        {
+          "source": "1News",
+          "date": "2026-12-16",
+          "headline": "Cyclone Yani weakens to Category 2 as it passes Nassau",
+          "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/",
+          "summary": "The Cook Islands Meteorological Service placed Yani 10 km northeast of Nassau. Pukapuka <a href=\"https://pmn.co.nz/read/environment/cyclone-yani-moves-on-as-pukapuka-emerges-from-worst-of-storm\" target=\"_blank\" rel=\"noopener\">emerged from the worst of the storm</a> with widespread building damage and no injuries. It is the third cyclone to affect the Cook Islands in three months."
+        },
+        {
+          "source": "Spectrum News 13",
+          "date": "2026-12-15",
+          "headline": "NWS confirms 70 mph EF-0 tornado in South Daytona",
+          "url": "https://mynews13.com/fl/orlando/news/2026/12/15/nws-confirms-ef-0-tornado-hit-south-daytona-neighborhood",
+          "summary": "The tornado hit the Coventry Forest subdivision on Monday morning, damaging roofs and a garage. Up to 10 inches of rain fell between Spring Hill and Wildwood, and schools closed in at least seven Florida counties."
+        },
+        {
+          "source": "The Watchers",
+          "date": "2026-12-15",
+          "headline": "Bertrand weakens rapidly after record near-equator formation",
+          "url": "https://watchers.news/2026/12/15/twin-cyclones-bertrand-kaani-equator-maldives/",
+          "summary": "Bertrand reached strength closer to the equator than any recorded Southern Hemisphere cyclone. Mauritius lifted the Rodrigues cyclone warning, leaving a heavy swell warning to 16 December."
+        },
+        {
+          "source": "ByteWire News",
+          "date": "2026-12-15",
+          "headline": "Second atmospheric river puts northwest Washington under a flood watch",
+          "url": "https://bytewire.news/atmospheric-river-brings-rain-and-flood-risks-to-pacific-northwest-through-the-week/",
+          "summary": "Forecasters expect only the Skokomish River in Mason County to reach flood stage. The Olympic Peninsula faces 3-5 inches of rain and coastal gusts above 40 mph, with Seattle seeing rain but no significant flooding."
+        },
+        {
+          "source": "La Chaîne Météo / Stéphane Larue",
+          "date": "2026-12-13",
+          "headline": "Models converge on a deep low near the British Isles for Saturday",
+          "url": "https://stephanelarue.com/bretagne-une-tempete-pourrait-souffler-le-week-end-jusqua-140-km-h-en-mer/",
+          "summary": "Gusts of 120-140 km/h are forecast at sea off Brittany. <a href=\"https://www.meteo-paris.com/actualites/tempete-le-week-end-prochain-les-modeles-meteo-presque-tous-a-l-unisson\" target=\"_blank\" rel=\"noopener\">Météo-Paris</a> says ECMWF shows storm-force winds over the near Atlantic and the Channel on 19 December, with waves above 10 m, while inland impacts remain uncertain."
+        },
+        {
+          "source": "SBS News",
+          "date": "2026-12-16",
+          "headline": "South Korea expects over 15 cm of snow in Gangwon mountains",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008895705",
+          "summary": "Rain turns to snow across northeastern Gyeonggi, Gangwon, inland Honam and northern Gyeongbuk. Sub-zero temperatures follow once the system clears."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "<a href=\"https://pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project\" target=\"_blank\" rel=\"noopener\">Masdar won Dubai’s 3.2 GW solar-plus-storage phase</a> at 2.485 US cents/kWh, with 9.6 GWh of batteries. <a href=\"https://pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage\" target=\"_blank\" rel=\"noopener\">Austria</a> moved subsidies toward grid-supportive storage and set a European-inverter rule. In the US, <a href=\"https://www.wlrn.org/npr-breaking-news/2026-12-15/trump-tried-to-block-offshore-wind-but-these-new-wind-farms-are-online-anyway\" target=\"_blank\" rel=\"noopener\">three more offshore wind farms</a> are due online within about a year. ICE's new European wind-output futures are covered under Industry.",
+      "items": [
+        {
+          "source": "pv magazine",
+          "date": "2026-12-10",
+          "headline": "Masdar wins Dubai's 3.2 GW solar-plus-storage phase at $0.02485/kWh",
+          "url": "https://pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project",
+          "summary": "Phase 7 of the Mohammed bin Rashid Al Maktoum Solar Park pairs 3.2 GW of PV with 1.6 GW of six-hour batteries (9.6 GWh) for $2.98 billion. Coverage calls it the lowest tariff announced for solar with storage at this scale; agreements are not yet signed."
+        },
+        {
+          "source": "pv magazine",
+          "date": "2026-12-11",
+          "headline": "Austria shifts renewable subsidies toward grid-supportive batteries",
+          "url": "https://pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage",
+          "summary": "Parliament approved amendments to the Renewable Energy Expansion Act that redirect annual funding to battery storage and multifunctional solar. Storage subsidies for new PV will require European-made inverters and an intelligent control system."
+        },
+        {
+          "source": "NPR / WLRN",
+          "date": "2026-12-15",
+          "headline": "Three more large US offshore wind farms are due online within about a year",
+          "url": "https://www.wlrn.org/npr-breaking-news/2026-12-15/trump-tried-to-block-offshore-wind-but-these-new-wind-farms-are-online-anyway",
+          "summary": "Vineyard Wind and Revolution Wind are now running off Massachusetts and Rhode Island. Two projects near New York and one off Virginia are on track for completion within the next year or so, though NPR says later development is uncertain."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "<a href=\"https://arxiv.org/abs/2612.23267\" target=\"_blank\" rel=\"noopener\">AlphaCast</a> adapts GenCast to a joint 0.25° global and 0.125° East Asia diffusion ensemble initialised from KIM-based analyses. A <a href=\"https://phys.org/news/2026-12-clouds-dark-day-tropical-shift.html\" target=\"_blank\" rel=\"noopener\">Nature Geoscience study</a> finds tropical cloud shifting from day to night in km-scale runs, which adds to warming. <a href=\"https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/\" target=\"_blank\" rel=\"noopener\">NASA reports</a> record California coastal sea temperatures where El Niño stacked onto an existing marine heatwave.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-14",
+          "headline": "AlphaCast extends GenCast to a joint global and East Asia diffusion forecast",
+          "url": "https://arxiv.org/abs/2612.23267",
+          "meta": "arXiv:2612.23267",
+          "summary": "The system adds processor capacity, more variables and joint 6- and 12-hour steps, forecasting at 0.25° globally and 0.125° over East Asia. It is adapted to start from operational KIM-based GDAPS analyses."
+        },
+        {
+          "source": "Eos",
+          "date": "2026-12-14",
+          "headline": "High-speed UV images show an unseen feature at the start of return strokes",
+          "url": "https://eos.org/research-spotlights/rare-uv-images-reveal-a-new-lightning-behavior",
+          "meta": "Geophysical Research Letters",
+          "summary": "A UV camera at the Lightning Observatory in Gainesville captured 15 strokes in two cloud-to-ground flashes from a few hundred metres. The authors describe a luminous 'blob' near the channel base that may help explain how lightning forms molecules in the air."
+        },
+        {
+          "source": "Phys.org",
+          "date": "2026-12-15",
+          "headline": "Tropical clouds shift from day to night and add to warming in km-scale runs",
+          "url": "https://phys.org/news/2026-12-clouds-dark-day-tropical-shift.html",
+          "meta": "Nature Geoscience",
+          "summary": "High-resolution climate simulations show more tropical cloud after dark and less by day as the climate warms. Fewer daytime clouds reflect less sunlight, which amplifies warming."
+        },
+        {
+          "source": "Phys.org",
+          "date": "2026-12-15",
+          "headline": "Machine learning derives simplified warm-rain microphysics for Earth system models",
+          "url": "https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html",
+          "summary": "Researchers used ML models to produce compact representations of droplet coalescence and rain formation in warm clouds. The schemes are built for use in Earth system models."
+        },
+        {
+          "source": "NASA Earth Observatory",
+          "date": "2026-12-15",
+          "headline": "El Niño on top of a marine heatwave pushes California coastal waters to records",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+          "summary": "A heatwave present since December 2025 amplified El Niño's warming, giving record autumn sea surface temperatures. NOAA scientists report record warmth throughout the water column and suppressed upwelling of nutrient-rich water."
+        },
+        {
+          "source": "EurekAlert",
+          "date": "2026-12-15",
+          "headline": "Midwater fish chorus off Southern California tracked the Blob and its aftermath",
+          "url": "https://www.eurekalert.org/news-releases/1155109",
+          "meta": "Acoustical Society of America meeting",
+          "summary": "Nearly two decades of acoustic records show a fish chorus that emerged by 2016, persisted for years after the Blob, then faded as waters cooled."
+        },
+        {
+          "source": "Phys.org",
+          "date": "2026-12-13",
+          "headline": "Climate impact studies underweight internal variability, authors find",
+          "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+          "summary": "The authors argue that natural fluctuations in the climate system get too little attention in impact research. They call for ensemble modelling so that impact estimates carry the spread from chance."
+        },
+        {
+          "source": "Pure and Applied Geophysics",
+          "date": "2026-12-09",
+          "headline": "ENSO and the IOD set the strength of the Indian monsoon low-level jet",
+          "url": "https://link.springer.com/article/10.1007/s00024-026-04167-w",
+          "meta": "Sagalgile, Raju, Kulkarni · Pure and Applied Geophysics",
+          "summary": "Composites show phase-dependent jet responses, with developing El Niño summers linked to the strongest weakening of the jet."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-15",
+          "title": "Meteomatics joins APANSO, the association of private air navigation providers",
+          "body_html": "Swiss forecaster <a href=\"https://meteomatics.com/en/news/apanso-welcomes-meteomatics\" target=\"_blank\" rel=\"noopener\">Meteomatics joined APANSO</a> on 15 December. The company sells API forecasts from its own numerical models and observations from its Meteodrones, and membership gives it a direct line to private air navigation service providers in Europe.",
+          "source_html": "<a href=\"https://meteomatics.com/en/news/apanso-welcomes-meteomatics\">Meteomatics</a>"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "The Weather Company launches Peak Ready, a ski and snowboard forecast app",
+          "body_html": "<a href=\"https://www.prnewswire.com/news-releases/the-weather-company-launches-peak-ready-an-all-in-one-app-to-help-skiers-and-snowboarders-make-the-most-out-of-every-day-on-the-slopes-302967984.html\" target=\"_blank\" rel=\"noopener\">Peak Ready</a> combines 72-hour mountain snow forecasts, live lift and trail status and side-by-side comparisons of hundreds of resorts. The company says its Proximity microscale forecasts will be added to the app.",
+          "source_html": "<a href=\"https://www.prnewswire.com/news-releases/the-weather-company-launches-peak-ready-an-all-in-one-app-to-help-skiers-and-snowboarders-make-the-most-out-of-every-day-on-the-slopes-302967984.html\">PR Newswire</a>"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "ICE sets 14 December launch for 15 European wind generation futures",
+          "body_html": "The <a href=\"https://www.artemis.bm/news/ice-to-launch-european-wind-futures-in-weather-derivatives-expansion/\" target=\"_blank\" rel=\"noopener\">15 cash-settled contracts</a> settle on ENWEX wind output indices for Denmark, France, Germany, Italy, the Netherlands, Spain and the UK, which hold over 70% of Europe's installed wind capacity. ICE calls them its first climatic-variable contracts; launch was subject to regulatory approval. The contracts let wind producers and PPA buyers hedge output volume alongside price.",
+          "source_html": "<a href=\"https://www.artemis.bm/news/ice-to-launch-european-wind-futures-in-weather-derivatives-expansion/\">Artemis</a>"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Hugging Face ports DeepMind's WeatherNext 2 to its Transformers library",
+          "body_html": "A <a href=\"https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers\" target=\"_blank\" rel=\"noopener\">Hugging Face post</a> calls WeatherNext 2 the first weather model in Transformers, though the <a href=\"https://huggingface.co/kashif/weathernext2\" target=\"_blank\" rel=\"noopener\">model card</a> says support still sits on a development branch pending merge. Weights are CC-BY-4.0, with a 1° mini variant and a cyclone variant. Google recommends WeatherNext 3 for operational use.",
+          "source_html": "<a href=\"https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers\">Hugging Face</a>"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Ariane 6 set to launch EUMETSAT's MetOp-SG B1 on 17 December",
+          "body_html": "<a href=\"https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1\" target=\"_blank\" rel=\"noopener\">CNES lists liftoff</a> at 21:36 local time on 17 December from Kourou, into a sun-synchronous orbit at about 800 km. B1 carries the microwave imagers, scatterometer and radio occultation sounder that pair with MetOp-SG A1, launched in August 2025. It <a href=\"https://www.esa.int/ESA_Multimedia/Images/2026/10/Canopee_with_MetOp-SG-B1_docked_at_Pariacabo_harbour\" target=\"_blank\" rel=\"noopener\">arrived in French Guiana</a> in October.",
+          "source_html": "<a href=\"https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1\">CNES</a>"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "ECMWF says Météo-France's AI forecast system has run in real time since February",
+          "body_html": "In a <a href=\"https://www.ecmwf.int/en/about/media-centre/news/2026/adopt-ai-summit-2026\" target=\"_blank\" rel=\"noopener\">summary of its Adopt AI summit work</a> in Paris on 3-4 December, ECMWF said the experimental Météo-France IA system has run in real time since February 2026. ECMWF and Météo-France ran a joint masterclass on AI forecasting across European services.",
+          "source_html": "<a href=\"https://www.ecmwf.int/en/about/media-centre/news/2026/adopt-ai-summit-2026\">ECMWF</a>"
+        }
+      ]
+    }
+  }
+}
