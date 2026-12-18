@@ -1,0 +1,207 @@
+{
+  "digest_date": "2026-12-18",
+  "metar": "DIGEST 180703Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "Two governments conceded they are behind on 2030 targets. Canada <a href=\"https://ctvnews.ca/climate-and-environment/article/canada-tells-un-again-it-isnt-on-track-to-meet-2030-emissions-target\" target=\"_blank\" rel=\"noopener\">told the UN it remains off track</a> for its 40-45% cut. Ireland <a href=\"https://www.irishtimes.com/environment/climate-crisis/2026/12/16/overdue-climate-action-plan-criticised-for-failing-to-include-new-actions/\" target=\"_blank\" rel=\"noopener\">published its overdue climate plan</a> with no new measures toward its 51% target. No new headline datasets were released in the window.",
+      "items": [
+        {
+          "source": "CTV News",
+          "date": "2026-12-17",
+          "headline": "Canada tells the UN it will again miss its 2030 emissions target",
+          "url": "https://ctvnews.ca/climate-and-environment/article/canada-tells-un-again-it-isnt-on-track-to-meet-2030-emissions-target",
+          "summary": "Canada is off track for its Paris pledge of a 40-45% cut below 2005 levels by 2030, after cancelling the federal fuel charge and dropping the oil and gas emissions cap. Industrial carbon pricing is projected to cut about 38 million tonnes a year by 2030."
+        },
+        {
+          "source": "Irish Times",
+          "date": "2026-12-16",
+          "headline": "Ireland publishes its overdue climate action plan with no new measures",
+          "url": "https://www.irishtimes.com/environment/climate-crisis/2026/12/16/overdue-climate-action-plan-criticised-for-failing-to-include-new-actions/",
+          "summary": "The 2026/27 plan, a year late, adds no actions to close the gap to the legal target of a 51% emissions cut by 2030. The government says it speeds up existing work on grid reinforcement and renewables; opposition parties say it relies on offshore wind that will not arrive by 2030."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Central and southern China winter storm",
+          "status": "Second wave 17-19 Dec, NMC blue snow alert",
+          "impact": "A second round of heavy snow and freezing rain is hitting central and southern China, with blizzards in northern Hunan and freezing rain in southern Hubei and Guizhou. Snowfall is expected to peak Friday night into Saturday."
+        },
+        {
+          "name": "US Christmas-week cross-country storm",
+          "status": "Forecast, worst travel 22-25 Dec",
+          "impact": "AccuWeather says rain, snow or thunderstorms could affect more than half of the US, with snow from the Plains to the Great Lakes, severe storms in the South and heavy rain up the East Coast by Christmas Eve. Lake-effect snow and the season's coldest air are expected to follow."
+        },
+        {
+          "name": "Ecuador and Peru El Niño rains",
+          "status": "INAMHI heavy rain alert to 19 Dec",
+          "impact": "Ecuador's 90-day national emergency continues, with at least 63 deaths and more than 234,000 people affected since late August. INAMHI's alert for the coast and Galápagos runs to 18:00 Saturday."
+        },
+        {
+          "name": "São Paulo state rains",
+          "status": "Alert for up to 100 mm in two days",
+          "impact": "Civil Defense warned of up to 100 mm along the coast as a cold front stalled, after 123 mm fell on the capital in 72 hours and flooded its north and east zones."
+        },
+        {
+          "name": "NE Atlantic low, Ireland and Britain",
+          "status": "Unnamed, marine gale warning to 19 Dec",
+          "impact": "Met Éireann forecasts heavy rain and strong southerly winds on Friday night, then showers and lighter winds on Saturday. No land-based wind warnings were found."
+        },
+        {
+          "name": "Northern India cold and fog",
+          "status": "IMD dense fog warnings to 19 Dec",
+          "impact": "IMD warned of dense fog over Delhi, Haryana and Chandigarh through 18 December and very dense fog in Uttar Pradesh through 19 December."
+        },
+        {
+          "name": "Central Washington Cascades snow",
+          "status": "NWS winter storm warning 17-20 Dec",
+          "impact": "A winter storm warning covers the Leavenworth area of central Washington from 17 to 20 December."
+        }
+      ],
+      "overview_html": "China faces a <a href=\"https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/\" target=\"_blank\" rel=\"noopener\">second round of heavy snow and freezing rain</a> through Saturday after the first wave cancelled more than 830 flights. AccuWeather says a <a href=\"https://www.yahoo.com/news/weather-news/articles/cross-country-storm-threatens-widespread-175140922.html\" target=\"_blank\" rel=\"noopener\">Christmas-week storm</a> could affect more than half of the US from 22 to 25 December. São Paulo is under a <a href=\"https://istoe.com.br/sp-alerta-temporais-chuva-100-mm-16-dezembro-2026\" target=\"_blank\" rel=\"noopener\">new alert for up to 100 mm</a> of rain.",
+      "items": [
+        {
+          "source": "The Watchers",
+          "date": "2026-12-17",
+          "headline": "China's weather centre warns of a second winter storm after 830 flight cancellations",
+          "url": "https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/",
+          "summary": "A second round of heavy snow and freezing rain is forecast across central and southern China from 17 to 19 December. The National Meteorological Center issued a blue heavy-snow warning and renewed its low-temperature warning."
+        },
+        {
+          "source": "AccuWeather",
+          "date": "2026-12-17",
+          "headline": "AccuWeather says a Christmas-week storm could affect more than half of the US",
+          "url": "https://www.yahoo.com/news/weather-news/articles/cross-country-storm-threatens-widespread-175140922.html",
+          "summary": "Rain, snow or thunderstorms from one cross-country storm could reach more than half of the US during Christmas week, with the riskiest travel from Tuesday 22 December to Christmas Day. Lake-effect snow is likely to follow around the Great Lakes."
+        },
+        {
+          "source": "Istoé",
+          "date": "2026-12-16",
+          "headline": "São Paulo issues a storm alert for up to 100 mm of rain over two days",
+          "url": "https://istoe.com.br/sp-alerta-temporais-chuva-100-mm-16-dezembro-2026",
+          "summary": "Civil Defense warned of totals up to 100 mm as a cold front stalled near the coast, with flash floods, landslides and hail possible. The capital had already received 123 mm in 72 hours."
+        },
+        {
+          "source": "GMA News",
+          "date": "2026-12-16",
+          "headline": "Nepal revises August glacier flood toll to 4,627 dead or missing",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1012892/nepal-confirms-4-627-dead-or-missing-from-august-flood/story/",
+          "summary": "Nepal's disaster authority revised the toll from the August flood, triggered by the collapse of a high-altitude glacier on the Nepal-China border. Officials said earlier missing counts were inflated by double reporting."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "The EU Court of Justice <a href=\"https://www.irishtimes.com/business/2026/12/15/wind-farms-in-line-for-140m-compensation-after-european-court-ruling/\" target=\"_blank\" rel=\"noopener\">ruled Irish wind farms must be compensated</a> for curtailment, with about €140m at stake. In Germany, weaker-than-forecast wind and later turbine icing <a href=\"https://energyconnects.com/news/utilities/2026/december/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter\" target=\"_blank\" rel=\"noopener\">kept grid frequency low for 27 minutes</a>, the longest dip since 2013. TGS 4C <a href=\"https://offshoresource.com/news/renewables/tgs-4c-forecasts-80-percent-rebound-in-offshore-wind-investment-decisions-for-2027/\" target=\"_blank\" rel=\"noopener\">expects offshore wind investment decisions to rise 80%</a> in 2027.",
+      "items": [
+        {
+          "source": "Irish Times",
+          "date": "2026-12-15",
+          "headline": "EU court rules Irish wind farms must be compensated for curtailment",
+          "url": "https://www.irishtimes.com/business/2026/12/15/wind-farms-in-line-for-140m-compensation-after-european-court-ruling/",
+          "summary": "The EU Court of Justice ruled against Ireland's energy regulator, putting wind farms in line for about €140m in compensation for ordered output cuts. Payments should cover lost market sales and lost support payments, which raises the cost to consumers of curtailment driven by grid limits."
+        },
+        {
+          "source": "EnergyConnects (Bloomberg)",
+          "date": "2026-12-13",
+          "headline": "German grid frequency stays below 49.95 Hz for 27 minutes as wind falls short",
+          "url": "https://energyconnects.com/news/utilities/2026/december/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+          "summary": "The dip was the longest since 2013, according to trader px dynamics, after German wind output came in below forecast and prices spiked across linked markets. Later in the week turbine icing cut output again, a direct cost of wind forecast error."
+        },
+        {
+          "source": "Energy-Storage.news",
+          "date": "2026-12-16",
+          "headline": "FPL brings a 200 MW/800 MWh battery into commercial operation in Florida",
+          "url": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
+          "summary": "Florida Power & Light started commercial operation of the four-hour battery. In the same week, a US$3bn DOE loan to Hawaiian Electric will help fund a 160 MWh battery, and Walmart made a US$500m tax equity commitment to Base Power."
+        },
+        {
+          "source": "Offshore Source",
+          "date": "2026-12-16",
+          "headline": "TGS 4C forecasts offshore wind investment decisions rising 80% to 8.9 GW in 2027",
+          "url": "https://offshoresource.com/news/renewables/tgs-4c-forecasts-80-percent-rebound-in-offshore-wind-investment-decisions-for-2027/",
+          "summary": "The Q4 market report also expects 24.8 GW to be commissioned by the end of 2027, taking global offshore wind capacity to 120.8 GW, followed by a slower 2028 and 2029."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A GRL study finds <a href=\"https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html\" target=\"_blank\" rel=\"noopener\">weather lasting eight days or less raises ocean heat release</a> over most of the globe, a test for coupled models. A Nature Communications analysis says <a href=\"https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html\" target=\"_blank\" rel=\"noopener\">strong hurricanes now decay faster after landfall</a> while weaker storms linger. A Nature Climate Change paper shows <a href=\"https://www.nature.com/articles/s41558-026-02818-3\" target=\"_blank\" rel=\"noopener\">coarse models inflate marine heatwave footprints</a>.",
+      "items": [
+        {
+          "source": "Geophysical Research Letters",
+          "date": "2026-12-17",
+          "headline": "Weather lasting eight days or less raises ocean heat release over most of the globe",
+          "url": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
+          "meta": "Geophysical Research Letters",
+          "summary": "A GRL study finds that weather fluctuations of eight days or less increase annual ocean-to-atmosphere heat release over most of the world's oceans. Mean winds and temperatures alone therefore understate air-sea fluxes, so coupled models need synoptic variability to get surface heat budgets right."
+        },
+        {
+          "source": "Nature Communications",
+          "date": "2026-12-17",
+          "headline": "Strong hurricanes now weaken faster after landfall while weaker storms linger",
+          "url": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+          "meta": "Nature Communications",
+          "summary": "An analysis of landfalling tropical cyclones finds storms above a 65 mph threshold lose strength faster after landfall than in past decades, while weaker systems persist longer inland. Inland wind and rain guidance may need decay rates that depend on storm strength."
+        },
+        {
+          "source": "Earth's Future",
+          "date": "2026-12-17",
+          "headline": "La Niña-like Pacific trend explains part of western US wildfire growth",
+          "url": "https://phys.org/news/2026-12-links-la-nia-pacific-ocean.html",
+          "meta": "Earth's Future",
+          "summary": "Western US burned area rose 306% from 1984 to 2022, and the study attributes roughly a fifth of that rise to a strengthening east-west temperature gradient in the tropical Pacific. Most climate models simulate the opposite trend, which limits confidence in fire-weather projections."
+        },
+        {
+          "source": "Nature Climate Change",
+          "date": "2026-12-16",
+          "headline": "Coarse climate models overestimate the size of extratropical marine heatwaves",
+          "url": "https://www.nature.com/articles/s41558-026-02818-3",
+          "meta": "Yifan Ma, Ruijian Gou, Gerrit Lohmann · Nature Climate Change",
+          "summary": "Low-resolution models produce marine heatwaves with larger footprints than satellites observe. Eddy-resolving configurations shorten the decorrelation scales and move closer to observations, so impact projections from coarse models may overstate affected areas."
+        },
+        {
+          "source": "Nature Climate Change",
+          "date": "2026-12-16",
+          "headline": "AI could raise global CO2 emissions by up to 11% by 2040, scenario study finds",
+          "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+          "meta": "Nature Climate Change",
+          "summary": "The effect of AI on global emissions varies widely with how fast the technology advances, how it is used and how governments respond, reaching about an 11% increase by 2040 at the high end. The study covers AI broadly, not weather-model compute."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-17",
+          "title": "Spire forecasts 30% revenue growth in 2027 on larger NOAA weather data contracts",
+          "body_html": "Spire's <a href=\"https://ir.spire.com/news-events/press-releases/detail/317/spire-global-closes-2026-with-multi-year-contract-wins-and\" target=\"_blank\" rel=\"noopener\">year-end update</a> says its $33.2 million NOAA radio occultation task order pays about $16.6 million a year, nearly 50% more per year than the prior contract, and a separate $28 million NOAA award funds a flight satellite and sounder. Spire expects positive adjusted EBITDA for 2027.",
+          "source_html": "<a href=\"https://ir.spire.com/news-events/press-releases/detail/317/spire-global-closes-2026-with-multi-year-contract-wins-and\" target=\"_blank\" rel=\"noopener\">Spire Global</a>"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "NOAA tells Congress it is confident it can avoid a weather satellite coverage gap",
+          "body_html": "A senior NOAA official sought to allay concerns over a gap in weather satellite coverage at a <a href=\"https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/\" target=\"_blank\" rel=\"noopener\">16 December House hearing</a>. GAO has warned that the current geostationary spare is projected to reach end of life in <a href=\"https://legis1.com/news/weather-satellite-data-gap-panel-will-weigh\" target=\"_blank\" rel=\"noopener\">October 2032</a>, months before the first GeoXO satellite is fully operational.",
+          "source_html": "<a href=\"https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/\" target=\"_blank\" rel=\"noopener\">SpaceNews</a>"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Plutas.ai raises ₹12.5 crore for AI-priced parametric weather insurance in India",
+          "body_html": "The Hyderabad startup's <a href=\"https://www.ciol.com/funding-acquistion-merger/plutasai-raises-125-crore-to-scale-climate-insurance-technology-12918448\" target=\"_blank\" rel=\"noopener\">seed round</a>, led by Next Bharat Ventures, will fund new parametric products that price climate risk from decades of weather data. Each new parametric insurer is another buyer of historical and real-time weather indices.",
+          "source_html": "<a href=\"https://www.ciol.com/funding-acquistion-merger/plutasai-raises-125-crore-to-scale-climate-insurance-technology-12918448\" target=\"_blank\" rel=\"noopener\">CIOL</a>"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Mercury Insurance and NASA fund an NCAR neighbourhood-scale wildfire risk model",
+          "body_html": "NSF NCAR will spend <a href=\"https://www.reinsurancene.ws/mercury-insurance-joins-nasa-backed-project-to-improve-wildfire-risk-modelling/\" target=\"_blank\" rel=\"noopener\">three years</a> modelling how fires behave once they reach neighbourhoods, using data from the NASA-ISRO NISAR radar mission. The finished models are planned to be <a href=\"https://insurancebusinessmag.com/us/news/catastrophe/insurerbacked-wildfire-model-targets-neighborhoodlevel-risk-601429.aspx\" target=\"_blank\" rel=\"noopener\">free for the scientific community</a>, a public alternative to commercial wildfire cat models.",
+          "source_html": "<a href=\"https://www.reinsurancene.ws/mercury-insurance-joins-nasa-backed-project-to-improve-wildfire-risk-modelling/\" target=\"_blank\" rel=\"noopener\">Reinsurance News</a>"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Saildrone, UNH and MBARI win NOPP's 2026 partnering award for the Surveyor USV",
+          "body_html": "The <a href=\"https://oceannews.com/news/subsea-and-survey/saildrone-wins-nopp-excellence-award-for-unmanned-seafloor-mapping/\" target=\"_blank\" rel=\"noopener\">award</a> recognises the 22-metre Surveyor, which grew out of a 2019 NOAA grant and has mapped more than 500,000 km² of seafloor over five years of autonomous deep-ocean operations.",
+          "source_html": "<a href=\"https://oceannews.com/news/subsea-and-survey/saildrone-wins-nopp-excellence-award-for-unmanned-seafloor-mapping/\" target=\"_blank\" rel=\"noopener\">Ocean News &amp; Technology</a>"
+        }
+      ]
+    }
+  }
+}
