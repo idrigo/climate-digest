@@ -1,0 +1,164 @@
+{
+  "digest_date": "2026-12-19",
+  "metar": "DIGEST 190703Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "The Met Office says 2026 is <a href=\"https://natureworldnews.com/articles/74623/20261217/met-office-2026-virtually-certain-uks-warmest-year-record.htm\" target=\"_blank\" rel=\"noopener\">virtually certain to be the UK’s warmest year</a> on record, with a provisional mean of 10.24°C. A <a href=\"https://www.eurekalert.org/news-releases/1156176\" target=\"_blank\" rel=\"noopener\">Nature Communications scenario study</a> finds faster land-based action could cut the time spent above 1.5°C from 68 to 32 years. No new global datasets were released in the window; WMO's consolidated 2026 figure is due in January.",
+      "items": [
+        {
+          "source": "Nature World News",
+          "date": "2026-12-17",
+          "headline": "Met Office says 2026 is virtually certain to be the UK's warmest year on record",
+          "url": "https://natureworldnews.com/articles/74623/20261217/met-office-2026-virtually-certain-uks-warmest-year-record.htm",
+          "summary": "The Met Office's provisional UK mean temperature for 2026 is 10.24°C, above the record set in 2025. The final figure will be confirmed in January."
+        },
+        {
+          "source": "EurekAlert",
+          "date": "2026-12-16",
+          "headline": "Faster land action could halve the time the world spends above 1.5°C",
+          "url": "https://www.eurekalert.org/news-releases/1156176",
+          "summary": "A Nature Communications study from Conservation International and PIK finds land-based measures could cut the 1.5°C overshoot from 68 to 32 years and lower peak warming by 0.06-0.13°C. Farms, grazing land and working forests make up <a href=\"https://www.karmactive.com/faster-land-action-could-halve-1-5c-climate-overshoot/\" target=\"_blank\" rel=\"noopener\">37% of the solutions</a> identified."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "US Christmas-week storm",
+          "status": "Forecast, main impacts 22-25 Dec",
+          "impact": "Snow for the central and southern Rockies, Plains and Upper Midwest from Tuesday, severe storms possible in the South, and rain and wind along the East Coast on Christmas Eve. Up to 35 states could see travel disruption; models have trended toward lighter snow totals."
+        },
+        {
+          "name": "Cascades and Pacific Northwest winter storm",
+          "status": "NWS winter storm warning to 20 Dec",
+          "impact": "1-3 feet of snow above about 3,500 ft with gusts of 40-50 mph and blizzard-like conditions on passes. Snow spreads to southern Oregon, northern California and the Sierra Nevada on 20-21 Dec; lowland snow possible near Eugene."
+        },
+        {
+          "name": "Central and eastern China winter storm",
+          "status": "NMC orange blizzard warning, ends ~20 Dec",
+          "impact": "5-15 cm of new snow, locally over 20 cm, and 2-5 mm of freezing rain in Guizhou, Hunan and Anhui. Temperatures drop 4-8°C, locally more than 10°C."
+        },
+        {
+          "name": "Paraguay El Niño floods",
+          "status": "30-day emergency, river still rising",
+          "impact": "32,830 families displaced. The Paraguay River at Asunción reached 7.50 m on 17 Dec and may pass 8 m by late December. Nanawa's 6,000 residents were almost all evacuated."
+        },
+        {
+          "name": "Ecuador and Peru El Niño rains",
+          "status": "Ecuador 90-day national emergency",
+          "impact": "About 257,000 people affected and more than 60 dead in Ecuador since late August. Peru's ENFEN expects extraordinary El Niño strength to persist until March 2027."
+        },
+        {
+          "name": "Australian heatwaves",
+          "status": "BoM extreme warning in southern WA to 20 Dec",
+          "impact": "Extreme heatwave in WA's South Coastal district; severe heatwaves in Queensland's Peninsula, northwest South Australia and southeast NSW, where conditions peak on Wednesday."
+        },
+        {
+          "name": "Atlantic low over Ireland",
+          "status": "Unnamed, yellow wind warning Sat night",
+          "impact": "Met Éireann warning for six western counties from 17:00 Saturday to 05:00 Sunday and a small craft warning on all coasts until Sunday evening. No plans to name Storm Chloe."
+        }
+      ],
+      "overview_html": "The <a href=\"https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states\" target=\"_blank\" rel=\"noopener\">Christmas-week storm</a> now threatens travel in up to 35 states from 22 to 25 December, though snow totals are trending lower. The <a href=\"https://www.ijpr.org/weather/2026-12-18/pacific-storm-brings-high-surf-high-winds-and-snow-throughout-northwest\" target=\"_blank\" rel=\"noopener\">Cascades</a> face 1-3 feet of snow this weekend. China's weather centre issued an <a href=\"https://www.chinadaily.com.cn/a/202612/18/WS6b250b27e4b03ebf851a334e.html\" target=\"_blank\" rel=\"noopener\">orange blizzard warning</a> for a second wave of snow and freezing rain, and El Niño floods have <a href=\"https://gulfnews.com/world/americas/el-nino-floods-submerge-paraguay-village-displace-thousands-1.500788900\" target=\"_blank\" rel=\"noopener\">displaced 32,830 families</a> in Paraguay.",
+      "items": [
+        {
+          "source": "FOX Weather",
+          "date": "2026-12-18",
+          "headline": "Christmas-week storm could disrupt travel in 35 states",
+          "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
+          "summary": "Snow develops over the central and southern Rockies and Plains on Tuesday, with severe storms possible in the South and rain along the East Coast on Christmas Eve. The <a href=\"https://weather.com/2026/12/18/travel/christmas-travel-forecast-storm\" target=\"_blank\" rel=\"noopener\">Weather Channel</a> warns of significant flight delays in the East."
+        },
+        {
+          "source": "Jefferson Public Radio",
+          "date": "2026-12-18",
+          "headline": "Pacific storm brings up to three feet of Cascade snow and high surf to the Northwest",
+          "url": "https://www.ijpr.org/weather/2026-12-18/pacific-storm-brings-high-surf-high-winds-and-snow-throughout-northwest",
+          "summary": "Winter storm warnings run through Sunday for the Washington and Oregon Cascades, with 1-3 feet of snow above about 3,500 ft and gusts of 40-50 mph. Snow levels fall toward 2,500 ft by Saturday morning."
+        },
+        {
+          "source": "China Daily",
+          "date": "2026-12-18",
+          "headline": "China issues orange blizzard and yellow freezing warnings for its centre and east",
+          "url": "https://www.chinadaily.com.cn/a/202612/18/WS6b250b27e4b03ebf851a334e.html",
+          "summary": "The National Meteorological Center forecasts 5-15 cm of new snow, locally over 20 cm, and up to 8 mm of freezing rain in Guizhou, Hunan and Anhui. Temperatures will fall 4-8°C over two days."
+        },
+        {
+          "source": "Gulf News / AFP",
+          "date": "2026-12-18",
+          "headline": "Paraguay floods displace 32,830 families as the Paraguay River nears 8 metres",
+          "url": "https://gulfnews.com/world/americas/el-nino-floods-submerge-paraguay-village-displace-thousands-1.500788900",
+          "summary": "The Pilcomayo River flooded Nanawa near Asunción, forcing out almost all of its 6,000 residents. The government declared a 30-day emergency for the capital and five departments."
+        },
+        {
+          "source": "The Irish Times",
+          "date": "2026-12-18",
+          "headline": "Met Éireann expects weekend warnings but no named storm",
+          "url": "https://www.irishtimes.com/environment/2026/12/18/weekend-rain-to-clear-before-mild-weather-for-christmas-week/",
+          "summary": "Heavy rain reaches the west and southwest on Friday, followed by hail and thunder showers on Saturday. A yellow wind warning covers six western counties on Saturday night before a milder Christmas week."
+        },
+        {
+          "source": "The Watchers",
+          "date": "2026-12-17",
+          "headline": "BoM issues an extreme heatwave warning for southern Western Australia",
+          "url": "https://watchers.news/2026/12/17/western-australia-extreme-heatwave-warning/",
+          "summary": "The extreme warning covers the South Coastal district through 20 December, with severe heatwave warnings in five more WA districts. Severe heatwaves are also building in Queensland, South Australia and southeast NSW."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Germany added a record <a href=\"https://www.rechargenews.com/energy-transition/german-offshore-wind-onshore-wind-and-solar-installations-hit-record-highs-in-2026/2-1-2090088\" target=\"_blank\" rel=\"noopener\">2.4 GW of offshore and about 6 GW of onshore wind</a> in 2026, and renewables met <a href=\"https://www.cleanenergywire.org/news/renewables-cover-record-59-percent-german-electricity-use-2026\" target=\"_blank\" rel=\"noopener\">58.6% of power demand</a>. US batteries posted a <a href=\"https://www.latitudemedia.com/industry-news/u-s-energy-storage-market-posts-another-record-quarter-with-6-7-gw-of-installations/\" target=\"_blank\" rel=\"noopener\">record 6.7 GW quarter</a> as utility-scale system prices fell to $857/kW. In Denmark, <a href=\"https://energyglobal.com/energy-storage/16122026/battman-energy-and-edf-power-solutions-complete-financing-of-four-batteries-in-denmark\" target=\"_blank\" rel=\"noopener\">BattMan and EDF financed 549 MWh</a> of storage across four projects.",
+      "items": [
+        {
+          "source": "Recharge",
+          "date": "2026-12-16",
+          "headline": "Germany sets records for offshore wind, onshore wind and solar additions in 2026",
+          "url": "https://www.rechargenews.com/energy-transition/german-offshore-wind-onshore-wind-and-solar-installations-hit-record-highs-in-2026/2-1-2090088",
+          "summary": "Offshore additions reached 2.4 GW, up from 0.5 GW in 2025, with about 6 GW of onshore wind and <a href=\"https://www.cleanenergywire.org/news/renewables-cover-record-59-percent-german-electricity-use-2026\" target=\"_blank\" rel=\"noopener\">18.7 GW of solar</a>. Preliminary BDEW and ZSW figures put renewables at 58.6% of 2026 consumption."
+        },
+        {
+          "source": "Latitude Media",
+          "date": "2026-12-15",
+          "headline": "US installs a record 6.7 GW of battery storage in the third quarter",
+          "url": "https://www.latitudemedia.com/industry-news/u-s-energy-storage-market-posts-another-record-quarter-with-6-7-gw-of-installations/",
+          "summary": "Wood Mackenzie and ACP counted 6.7 GW/16.2 GWh in Q3 and raised their 2026 forecast by 18%. Utility-scale system prices fell to <a href=\"https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/\" target=\"_blank\" rel=\"noopener\">$857/kW from $938/kW</a> a year earlier, and data centres account for about 25% of the outlook."
+        },
+        {
+          "source": "Energy Global",
+          "date": "2026-12-16",
+          "headline": "BattMan Energy and EDF finance four Danish batteries totalling 178 MW/549 MWh",
+          "url": "https://energyglobal.com/energy-storage/16122026/battman-energy-and-edf-power-solutions-complete-financing-of-four-batteries-in-denmark",
+          "summary": "The four projects are due to be commissioned in stages during 2027."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A thin window for new research. Allianz’s climate risk award work uses the <a href=\"https://doi.org/10.1029/2024JD041869\" target=\"_blank\" rel=\"noopener\">PIKART atmospheric river catalogue</a> to show how <a href=\"https://www.allianz.com/en/mediacenter/news/media-releases/261215-allianz-climate-risk-award-following-the-rivers-in-the-sky.html\" target=\"_blank\" rel=\"noopener\">rivers in the sky carry extreme rain far inland</a>. arXiv and journal listings could not be checked directly this run, so recent preprints may be missing.",
+      "items": [
+        {
+          "source": "Allianz",
+          "date": "2026-12-15",
+          "headline": "Atmospheric river research tracks extreme rain thousands of kilometres inland",
+          "url": "https://www.allianz.com/en/mediacenter/news/media-releases/261215-allianz-climate-risk-award-following-the-rivers-in-the-sky.html",
+          "meta": "Vallejo-Bernal et al. · Allianz Climate Risk Award 2026",
+          "summary": "The work builds on <a href=\"https://doi.org/10.1029/2024JD041869\" target=\"_blank\" rel=\"noopener\">PIKART</a>, a global catalogue of atmospheric river tracks from 1940 to 2025 that separates ARs from other systems and accounts for rising moisture. Allianz frames it as input for insurers' inland flood exposure."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-17",
+          "title": "Ariane 6 launch of EUMETSAT's MetOp-SG B1 scrubbed over a ground system fault",
+          "body_html": "Arianespace called off flight VA272 on 17 December because of a <a href=\"https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/\" target=\"_blank\" rel=\"noopener\">ground systems issue</a>; the countdown <a href=\"https://newsminimalist.com/articles/ariane-6-launch-postponed-in-kourou-after-last-minute-alert-b82af438\" target=\"_blank\" rel=\"noopener\">stopped about a minute before liftoff</a> with rocket and satellite healthy. Arianespace's <a href=\"https://newsroom.arianespace.com/\" target=\"_blank\" rel=\"noopener\">newsroom</a> lists a new attempt on 19 December. B1 will add ocean surface wind, precipitation and soil moisture data for global models.",
+          "source_html": "<a href=\"https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/\">Spaceflight Now</a>"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Catastrophe bond issuance hits a record $25.9 billion in 2026",
+          "body_html": "Settled cat bond issuance reached <a href=\"https://www.artemis.bm/news/annual-catastrophe-bond-issuance-record-broken-at-25-9bn/\" target=\"_blank\" rel=\"noopener\">$25.9 billion as of 17 December</a>, passing 2025's $25.6 billion record, and Artemis projects about $27.5 billion for the full year. 144A property cat bonds alone topped $24 billion.",
+          "source_html": "<a href=\"https://www.artemis.bm/news/annual-catastrophe-bond-issuance-record-broken-at-25-9bn/\">Artemis</a>"
+        }
+      ]
+    }
+  }
+}
