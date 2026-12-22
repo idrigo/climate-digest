@@ -1,23 +1,16 @@
 {
-  "digest_date": "2026-12-21",
-  "metar": "DIGEST 210703Z DEC26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-12-22",
+  "metar": "DIGEST 220703Z DEC26 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "Another quiet policy week, so the dataset releases lead. Copernicus puts 2026 global wildfire carbon emissions at <a href=\"https://atmosphere.copernicus.eu/copernicus-global-biomass-burning-emissions-2026-their-lowest-level-2003\" target=\"_blank\" rel=\"noopener\">1,320 megatonnes to 12 December</a>, the lowest since its records began in 2003, even though Indonesia had its third-worst year. In the US, 2026 is <a href=\"https://kcur.org/environment-agriculture/2026-12-18/heat-record-climate-change-el-nino-weather\" target=\"_blank\" rel=\"noopener\">on track to be the warmest year on record</a> for the contiguous states, and climate experts say El Niño accounts for only part of that.",
+      "overview_html": "A quiet day for policy and datasets in the run-up to Christmas. The one new item is from Ireland, where a <a href=\"https://irishexaminer.com/news/arid-41952697.html\" target=\"_blank\" rel=\"noopener\">report published on 21 December</a> finds that several of the country's 2026 weather events, including Storm Chandra and the summer heat, would have been unlikely or impossible in a pre-industrial climate.",
       "items": [
         {
-          "source": "Copernicus (CAMS)",
-          "date": "2026-12-16",
-          "headline": "Copernicus puts 2026 global wildfire carbon emissions at the lowest level since 2003",
-          "url": "https://atmosphere.copernicus.eu/copernicus-global-biomass-burning-emissions-2026-their-lowest-level-2003",
-          "summary": "Wildfires released 1,320 megatonnes of carbon to 12 December, down from about 1,400 Mt over the same period of 2025, as burning in Africa fell. El Niño drought pushed Indonesia's emissions to the third highest since 2003, behind 2015 and 2006."
-        },
-        {
-          "source": "KCUR",
-          "date": "2026-12-18",
-          "headline": "2026 is on track to be the contiguous US's warmest year on record",
-          "url": "https://kcur.org/environment-agriculture/2026-12-18/heat-record-climate-change-el-nino-weather",
-          "summary": "Climate experts told KCUR that this winter's super El Niño explains only part of the record heat."
+          "source": "Irish Examiner",
+          "date": "2026-12-21",
+          "headline": "Irish report says several 2026 weather events were unlikely or impossible without warming",
+          "url": "https://irishexaminer.com/news/arid-41952697.html",
+          "summary": "The report links Storm Chandra's flooding, the summer heatwaves and high Celtic Sea temperatures to climate change. Earlier Maynooth University rapid studies found Chandra's seven-day rainfall about three times likelier and May's record heat not possible without human-caused warming."
         }
       ]
     },
@@ -25,175 +18,142 @@
       "major_events": [
         {
           "name": "US Christmas-week storm",
-          "status": "Forecast, peak impacts 23-25 Dec",
-          "impact": "A low crossing the country will bring snow to the Plains and Upper Midwest and heavy rain, gusty wind and possible thunderstorms to the Northeast from Wednesday into Christmas Day. Forecasters expect Wednesday and Christmas Eve to be the worst days for air and road travel."
+          "status": "Peak impacts 23-25 Dec",
+          "impact": "Upper Midwest: winter storm warnings for southern and eastern Minnesota and western Wisconsin, 4-9 in of snow Tuesday night to Thursday morning. Northeast: 2-4 in of rain, gusts near 50 mph and king-tide coastal flooding on Christmas Eve, clearing early Christmas Day."
         },
         {
-          "name": "Puget Sound snow and wind storm",
-          "status": "Outages and restoration, 20-21 Dec",
-          "impact": "Snow, wind and rain on 20 Dec left more than 400,000 Washington customers without power, over half of them in King County. The FAA put a ground stop on Sea-Tac. Puget Sound Energy warned that restoration could take at least 24 hours after the storm passed."
+          "name": "Queensland tropical low 04U",
+          "status": "Up to 35% cyclone chance, 25-26 Dec",
+          "impact": "Expected to form in the Gulf of Carpentaria midweek, cross Cape York on Christmas Day and enter the Coral Sea. Heavy falls possible north of Cairns and on Cape York whether or not a cyclone forms."
         },
         {
-          "name": "Ecuador and Peru El Niño rain",
-          "status": "Deaths rising, emergencies in force",
-          "impact": "Ecuador's flood toll from Friday's rain in Manabí has risen to 19, and 85 people have died in weather events since the El Niño alert in August. In Peru, a landslide in Ascensión, Huancavelica, killed 21 and left 13 missing, and a 60-day emergency is in force."
+          "name": "Ecuador and Peru El Niño rains",
+          "status": "National emergencies in force",
+          "impact": "San Vicente in Ecuador's Manabí province has 19 dead after floods. Ecuador has a 90-day emergency covering all 24 provinces; Peru keeps red alerts in Tumbes and Piura."
         },
         {
-          "name": "Paraguay floods",
-          "status": "Evacuations, 30-day emergency",
-          "impact": "Nearly all 6,000 residents of Nanawa, near Asunción, were evacuated after the Pilcomayo River overflowed. More than 30,000 families have been displaced across Asunción and five departments."
+          "name": "Paraguay River floods",
+          "status": "Asunción forecast ~8.75 m by 24 Dec",
+          "impact": "River reached 7.50 m at Asunción and was still rising; streets flooded in Puerto Antequera, where safe drinking water is short."
         },
         {
-          "name": "Queensland tropical low",
-          "status": "15% chance of cyclone from Wednesday",
-          "impact": "The BoM says a tropical low could form off Queensland from Wednesday, with a 15% chance of becoming a cyclone, and Christmas Day is forecast to be wet in the east. A landfall would be the second cyclone on Cape York Peninsula this year."
+          "name": "Sumatra, Java and Malaysia floods",
+          "status": "About 154,000 affected, week to 20 Dec",
+          "impact": "Floods across seven Sumatran provinces and parts of Java, 3 deaths in Sumatra. Malaysia reports ongoing flooding in Penang and Perak."
         }
       ],
-      "overview_html": "A snow and wind storm in western Washington cut power to <a href=\"https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/\" target=\"_blank\" rel=\"noopener\">more than 427,000 customers</a> on Sunday and stopped flights at Sea-Tac. Next comes the <a href=\"https://aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know\" target=\"_blank\" rel=\"noopener\">Christmas-week storm</a>, with snow for the Plains and Midwest and rain and wind for the Northeast from Wednesday. In South America, Ecuador's <a href=\"https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19\" target=\"_blank\" rel=\"noopener\">flood death toll more than doubled to 19</a>, and a Peruvian landslide <a href=\"https://andina.pe/ingles/noticia-tragedy-in-perus-huancavelica-landslide-leaves-21-dead-in-ascension-1104253.aspx\" target=\"_blank\" rel=\"noopener\">killed 21</a>.",
+      "overview_html": "The US Christmas-week storm is the main story. Winter storm warnings now cover the <a href=\"https://www.startribune.com/winter-storm-hit-twin-cities-snow-christmas-holiday-travel/601950197\" target=\"_blank\" rel=\"noopener\">Twin Cities and western Wisconsin</a> for 6-9 inches from Wednesday, while the Northeast faces <a href=\"https://washingtonpost.com/weather/2026/12/21/storm-bring-snow-rain-across-parts-us-amid-christmas-travel\" target=\"_blank\" rel=\"noopener\">2-3 inches of rain</a> and 50 mph gusts on Christmas Eve. In Australia, the BoM's odds that tropical low 04U becomes a cyclone have risen to <a href=\"https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400\" target=\"_blank\" rel=\"noopener\">35% on Boxing Day</a>. Floods in Indonesia affected about <a href=\"https://ahacentre.org/weekly-disaster-update/weekly-disaster-update-14-20-december-2026/\" target=\"_blank\" rel=\"noopener\">154,000 people</a> last week.",
       "items": [
         {
-          "source": "The Seattle Times",
-          "date": "2026-12-20",
-          "headline": "Snowstorm strands hundreds at Sea-Tac as more than 400,000 lose power in Washington",
-          "url": "https://www.seattletimes.com/seattle-news/weather/seattle-snowstorm-sea-tac-cancels-flights-snarling-holiday-travel/",
-          "summary": "Fallen trees, snow-laden branches and saturated soils brought down lines across the Puget Sound region, with Seattle tying its 20 December snowfall record. The Watchers counted <a href=\"https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/\" target=\"_blank\" rel=\"noopener\">more than 427,000 customers</a> out statewide, over half of them in King County."
-        },
-        {
-          "source": "Al Jazeera",
-          "date": "2026-12-20",
-          "headline": "Christmas-week storm threatens travel along the US East Coast",
-          "url": "https://aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
-          "summary": "The storm will bring snow on its cold side across the Plains and Upper Midwest and heavy rain and wind to the Northeast from Wednesday to Christmas Day. Forecasters expect Wednesday and Christmas Eve to be the hardest days to travel."
-        },
-        {
-          "source": "France 24",
+          "source": "Star Tribune",
           "date": "2026-12-21",
-          "headline": "Ecuador's El Niño flood death toll more than doubles to 19",
-          "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-          "summary": "Ecuador's risk agency raised the toll from nine to 19 after Friday's torrential rain in Manabí, with one person still missing in San Vicente. Violent weather has killed 85 people since the El Niño alert was declared in late August."
+          "headline": "Winter storm warning puts the Twin Cities in line for 6-9 inches before Christmas",
+          "url": "https://www.startribune.com/winter-storm-hit-twin-cities-snow-christmas-holiday-travel/601950197",
+          "summary": "The NWS warning runs from 6 a.m. Wednesday to noon Thursday across southern and eastern Minnesota, including the Twin Cities. The heavy band will be narrow, and <a href=\"https://www.cbsnews.com/minnesota/news/twin-cities-winter-storm-snow-totals-uncertain-christmas-eve/\" target=\"_blank\" rel=\"noopener\">CBS Minnesota</a> puts likely totals at 4-8 inches, with blowing snow and much colder air on Christmas Eve."
         },
         {
-          "source": "Andina",
-          "date": "2026-12-18",
-          "headline": "Rain-triggered landslide kills 21 in Peru's Huancavelica region",
-          "url": "https://andina.pe/ingles/noticia-tragedy-in-perus-huancavelica-landslide-leaves-21-dead-in-ascension-1104253.aspx",
-          "summary": "The 16 December slide buried homes in the Quinta Boliviana area of Ascensión, and 13 people remain missing. Peru has declared a 60-day emergency as <a href=\"https://www.socialnews.xyz/2026/12/20/el-nino-landslide-kills-21-in-peru-as-floods-and-displacement-spread-across-south-america/\" target=\"_blank\" rel=\"noopener\">floods also displace people in Ecuador and Paraguay</a>."
+          "source": "The Washington Post",
+          "date": "2026-12-21",
+          "headline": "Christmas Eve storm to bring heavy rain, 50 mph gusts and coastal flooding to Northeast",
+          "url": "https://washingtonpost.com/weather/2026/12/21/storm-bring-snow-rain-across-parts-us-amid-christmas-travel",
+          "summary": "NWS New York expects 2-3 inches widely and close to 4 inches in inland pockets, with the worst on Thursday 24 December. King tides raise the risk of minor to moderate <a href=\"https://dailyvoice.com/article/major-christmas-eve-storm-closes-in-latest-outlook-for-flooding-power-outages/\" target=\"_blank\" rel=\"noopener\">coastal flooding</a> around New York City and Long Island before the front moves offshore early Christmas Day."
         },
         {
           "source": "ABC News (Australia)",
           "date": "2026-12-21",
-          "headline": "BoM gives a Queensland tropical low a 15% chance of becoming a cyclone",
+          "headline": "BoM raises the chance that tropical low 04U becomes a cyclone to 35% by Boxing Day",
           "url": "https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400",
-          "summary": "The low could form from Wednesday, and heavy rain is forecast across Queensland through the week, with a wet Christmas Day in the east. A landfall would make it the second cyclone to hit Cape York Peninsula this year."
+          "summary": "A senior forecaster gave a 25% chance by Christmas evening and 35% on Boxing Day, up from 15% on Sunday. The low should form in the Gulf of Carpentaria, cross Cape York and move into the Coral Sea, where <a href=\"https://www.indailyqld.com.au/news/just-in/2026/12/22/christmas-washout-soggy-as-cyclone-threat-looms\" target=\"_blank\" rel=\"noopener\">the risk falls to low</a> from Monday."
         },
         {
-          "source": "The Olive Press",
-          "date": "2026-12-18",
-          "headline": "AEMET issues red warnings for 8-10 m waves as Storm Diane hits northern Spain",
-          "url": "https://www.theolivepress.es/spain-news/2026/12/18/storm-diane-spain-christmas-snow-wind/",
-          "summary": "AEMET's special warning for 19-20 December put the coast from Galicia to Cantabria on red alert, with gusts up to 88 km/h in Cantabria. Heavy snow and a polar air mass were also forecast, with the storm moving toward central Europe on Sunday."
+          "source": "AHA Centre",
+          "date": "2026-12-21",
+          "headline": "Floods affect about 154,000 people in Sumatra and Java in the week to 20 December",
+          "url": "https://ahacentre.org/weekly-disaster-update/weekly-disaster-update-14-20-december-2026/",
+          "summary": "The ASEAN disaster centre counts about 104,000 people affected in seven Sumatran provinces and 50,000 in Java, with 3 deaths in Sumatra. Malaysia's disaster agency reports ongoing flooding in Penang and Perak."
         }
       ]
     },
     "renewables": {
-      "overview_html": "Ørsted's <a href=\"https://orsted.com/en/media/news/2026/12/first-power-generated-at-hornsea-3-worlds-biggest-offshore-wind-farm\" target=\"_blank\" rel=\"noopener\">2.9 GW Hornsea 3</a> sent first power to the UK grid, and output will rise as more of its turbines connect. Weather drove the storage numbers: weak November solar cut German two-hour battery revenue by <a href=\"https://www.ess-news.com/2026/12/17/german-battery-revenue-drops-38-in-november-as-weak-solar-cuts-spreads/\" target=\"_blank\" rel=\"noopener\">38% month on month</a>. Sri Lankan solar curtailment <a href=\"http://colombogazette.com/2026/12/17/fred-urges-action-on-compensation-as-renewable-energy-curtailment-exceeds-70\" target=\"_blank\" rel=\"noopener\">passed 70% in November</a>, and in Japan, Kyushu Electric started <a href=\"https://pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar\" target=\"_blank\" rel=\"noopener\">retrofitting batteries</a> onto curtailed solar plants.",
+      "overview_html": "Offshore wind dominates a short list. Ørsted won the Crown Estate's re-run tender for the <a href=\"https://www.offshorewind.biz/2026/12/17/orsted-to-develop-15-gw-morgan-offshore-wind-project\" target=\"_blank\" rel=\"noopener\">1.5 GW Morgan site</a> in the Irish Sea, Vestas traced the Hollandse Kust West blade break to <a href=\"https://www.offshorewind.biz/2026/12/16/vestas-traces-hollandse-kust-west-blade-failure-to-handling-damage\" target=\"_blank\" rel=\"noopener\">handling damage</a> during finishing, and federal lawyers asked a judge to uphold the permit for the <a href=\"https://whro.org/environment/2026-12-16/federal-government-defends-virginia-offshore-wind-farm-in-court-despite-trumps-attempts-to-halt-it\" target=\"_blank\" rel=\"noopener\">2.6 GW Coastal Virginia</a> wind farm.",
       "items": [
         {
-          "source": "Ørsted",
+          "source": "offshoreWIND.biz",
           "date": "2026-12-17",
-          "headline": "Hornsea 3 delivers first power to the UK grid",
-          "url": "https://orsted.com/en/media/news/2026/12/first-power-generated-at-hornsea-3-worlds-biggest-offshore-wind-farm",
-          "summary": "At 2.9 GW, the Ørsted-Apollo project will be the world's largest single offshore wind farm once complete. Output will ramp up gradually as more of its 14 MW turbines are connected, with full completion expected toward the end of 2027."
+          "headline": "Ørsted wins the Crown Estate tender for the 1.5 GW Morgan offshore wind site",
+          "url": "https://www.offshorewind.biz/2026/12/17/orsted-to-develop-15-gw-morgan-offshore-wind-project",
+          "summary": "The Irish Sea site was re-tendered after EnBW and JERA Nex bp returned it when the project missed a CfD in Allocation Round 7. Ørsted expects to sign the agreement for lease in early 2027, which would take its UK development pipeline above 5 GW."
         },
         {
-          "source": "ESS News",
-          "date": "2026-12-17",
-          "headline": "German battery revenue falls 38% in November as weak solar narrows spreads",
-          "url": "https://www.ess-news.com/2026/12/17/german-battery-revenue-drops-38-in-november-as-weak-solar-cuts-spreads/",
-          "summary": "A two-hour battery could earn about €8,030 per MW in November, down 38% from October, as low solar output compressed intraday price spreads. Cumulative revenue for 2026 still exceeds the full-year 2025 total."
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-16",
+          "headline": "Vestas traces the Hollandse Kust West blade failure to handling damage",
+          "url": "https://www.offshorewind.biz/2026/12/16/vestas-traces-hollandse-kust-west-blade-failure-to-handling-damage",
+          "summary": "A local defect from the blade-finishing process grew under operating loads until the V236 blade broke. Vestas found no similar cases in records for all V236 blades, expects costs under €25 million in the fourth quarter and keeps its 2026 outlook."
         },
         {
-          "source": "pv magazine",
-          "date": "2026-12-17",
-          "headline": "Kyushu Electric launches a battery retrofit service for curtailed solar plants",
-          "url": "https://pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar",
-          "summary": "The Enebee FIP service moves feed-in-tariff plants to the feed-in premium scheme and adds storage. Stored solar sold later still earns the premium. From fiscal 2027, FIT output in Kyushu will be curtailed before FIP output, so plant owners have a reason to switch."
-        },
-        {
-          "source": "Colombo Gazette",
-          "date": "2026-12-17",
-          "headline": "Sri Lanka's solar curtailment exceeds 70% in November",
-          "url": "http://colombogazette.com/2026/12/17/fred-urges-action-on-compensation-as-renewable-energy-curtailment-exceeds-70",
-          "summary": "Curtailment rose from over 50% in October, according to the federation of renewable developers. It is pressing the system operator for compensation and for the regulator's solar-plus-storage tariff to be applied."
-        },
-        {
-          "source": "Recharge",
-          "date": "2026-12-17",
-          "headline": "Ocean Winds agrees to buy half of PGE's 1.3 GW Baltica 9+ offshore project",
-          "url": "https://www.rechargenews.com/offshore-wind/polands-offshore-wind-boom-draws-ocean-winds-to-buy-half-of-gigascale-project/2-1-2090436",
-          "summary": "The preliminary agreement with Poland's PGE covers a 50% stake in one of the largest projects in Poland's Baltic pipeline."
+          "source": "WHRO",
+          "date": "2026-12-16",
+          "headline": "Federal lawyers defend the 2.6 GW Coastal Virginia Offshore Wind permit in court",
+          "url": "https://whro.org/environment/2026-12-16/federal-government-defends-virginia-offshore-wind-farm-in-court-despite-trumps-attempts-to-halt-it",
+          "summary": "The filing asks a judge to rule for Dominion's project, arguing the plaintiffs lack standing and the review followed the rules. The plaintiffs say cumulative effects of East Coast wind farms on whales should have been assessed together."
         }
       ]
     },
     "science": {
-      "overview_html": "A thin week for papers we could confirm. FlowCast-ODE, a <a href=\"https://www.nature.com/articles/s43247-026-04262-9\" target=\"_blank\" rel=\"noopener\">continuous-time flow-matching model</a> for hourly global forecasts, moved from preprint to peer review. A <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD047942\" target=\"_blank\" rel=\"noopener\">numerical study of Typhoon Gaemi</a> isolates how Taiwan's mountains shape secondary eyewall formation. Truck GPS data from China show <a href=\"https://www.nature.com/articles/s43247-026-04276-3\" target=\"_blank\" rel=\"noopener\">extreme rain cutting intercity freight</a> by up to 80%.",
+      "overview_html": "A thin week for new papers. The most useful for forecasters is an arXiv study testing whether <a href=\"https://arxiv.org/abs/2612.31047\" target=\"_blank\" rel=\"noopener\">ML post-processing changes the value</a> of convection-permitting ensembles for hourly lightning guidance out to 48 hours. Two Earth observation preprints look at <a href=\"https://arxiv.org/abs/2612.28965\" target=\"_blank\" rel=\"noopener\">pruning foundation models</a> before fine-tuning and a <a href=\"https://arxiv.org/abs/2612.28858v1\" target=\"_blank\" rel=\"noopener\">single model for any optical band set</a>.",
       "items": [
         {
-          "source": "Communications Earth & Environment",
-          "date": "2026-12-14",
-          "headline": "FlowCast-ODE hourly AI forecast model is published after peer review",
-          "url": "https://www.nature.com/articles/s43247-026-04262-9",
-          "meta": "He et al. · Communications Earth & Environment",
-          "summary": "The model learns atmospheric evolution as a velocity field between successive states, pre-trained on 6-hourly data and then fine-tuned hourly with an ODE solver. In the preprint, the authors reported lower RMSE, less blurring and a model 15% smaller from low-rank AdaLN-Zero modulation. It runs to 120 h with a single model."
-        },
-        {
-          "source": "JGR: Atmospheres",
+          "source": "arXiv",
           "date": "2026-12-18",
-          "headline": "Taiwan's terrain shapes Typhoon Gaemi's secondary eyewall in model experiments",
-          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD047942",
-          "meta": "Wang et al. · Journal of Geophysical Research: Atmospheres",
-          "summary": "The authors reran Gaemi (2024) with real topography, a flattened Taiwan and an all-ocean surface to separate the terrain's role in eyewall replacement."
+          "headline": "Study asks if ML post-processing changes the value of km-scale ensembles for lightning",
+          "url": "https://arxiv.org/abs/2612.31047",
+          "meta": "arXiv:2612.31047 · physics.ao-ph, cs.LG · submitted to Weather and Forecasting",
+          "summary": "The authors compare ML thunderstorm guidance built on convection-permitting and on coarser NWP ensembles for hourly lightning forecasts out to 48 hours."
         },
         {
-          "source": "Communications Earth & Environment",
-          "date": "2026-12-19",
-          "headline": "Extreme rain can cut intercity highway freight in China by up to 80%",
-          "url": "https://www.nature.com/articles/s43247-026-04276-3",
-          "summary": "Using truck GPS records, the authors estimate how much heavy rain reduces freight flows and raises emissions."
+          "source": "arXiv",
+          "date": "2026-12-17",
+          "headline": "Pruning Earth observation foundation models before fine-tuning gives mixed results",
+          "url": "https://arxiv.org/abs/2612.28965",
+          "meta": "arXiv:2612.28965",
+          "summary": "The NewOrder framework applies structured pruning before full downstream fine-tuning. Task averages improve on HLS and DFC2020, stay close on MMEarth and fall on Five-Billion-Pixels."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-17",
+          "headline": "Any-Optical-Model aims to take any band subset from any optical satellite sensor",
+          "url": "https://arxiv.org/abs/2612.28858v1",
+          "meta": "arXiv:2612.28858",
+          "summary": "Its tokenizer projects each spectral band separately with a shared patch projection and adds an explicit band-identity encoding, so one model can ingest imagery from sensors with different band sets."
         }
       ]
     },
     "industry": {
       "items": [
         {
-          "date": "2026-12-15",
-          "title": "MDA Space completes its purchase of 70% of French ocean data firm CLS",
-          "body_html": "MDA Space closed the deal for <a href=\"https://newspaceeconomy.ca/2026/12/16/mda-space-completes-cls-majority-acquisition/\" target=\"_blank\" rel=\"noopener\">about 70% of Collecte Localisation Satellites</a>, and CNES keeps the remaining 30%. CLS processes ocean measurements, tracks fishing vessels and analyses satellite imagery, and it brings more than 1,200 staff in 19 countries. <a href=\"https://thedefensepost.com/2026/12/16/mda-buys-cls/\" target=\"_blank\" rel=\"noopener\">The Defense Post</a> puts the price at $609 million, and MDA says the deal doubles its recurring revenue.",
-          "source_html": "<a href=\"https://newspaceeconomy.ca/2026/12/16/mda-space-completes-cls-majority-acquisition/\">NewSpace Economy</a>"
+          "date": "2026-12-21",
+          "title": "Congress sends the Weather Act reauthorization to the president",
+          "body_html": "The House cleared S. 3923 by voice vote on 21 December, after the Senate passed it in November. It <a href=\"https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act\" target=\"_blank\" rel=\"noopener\">reauthorizes NOAA weather research and forecasting</a> for five years and covers radar replacement, atmospheric rivers and fire weather, at an <a href=\"https://weatherboy.com/congress-sends-weather-forecasting-overhaul-to-trump-for-signature/\" target=\"_blank\" rel=\"noopener\">estimated $2.9 billion</a> over five years subject to appropriations.",
+          "source_html": "<a href=\"https://www.spokesman.com/stories/2026/dec/21/weather-forecasting-modernization-bill-on-way-to-b/\">The Spokesman-Review</a>"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "NOAA picks seven firms, including Saildrone and XOCEAN, for uncrewed ocean data services",
+          "body_html": "The <a href=\"https://defence-blog.com/saildrone-and-six-other-firms-to-collect-ocean-data-for-noaa/\" target=\"_blank\" rel=\"noopener\">awards</a> under solicitation 1305M226R0029 go to Jaia Robotics, Saildrone, XOCEAN USA, Deep Exploration Solutions, SeaSatellites, @Orchard and Chance Technologies. The contract, run by NOAA's Uncrewed Systems Operations Center, replaces a 2023-2026 vehicle that had five vendors; no value was published.",
+          "source_html": "<a href=\"https://defence-blog.com/saildrone-and-six-other-firms-to-collect-ocean-data-for-noaa/\">Defence Blog</a>"
         },
         {
           "date": "2026-12-18",
-          "title": "MDA signs a multi-year Chorus radar data contract with a customer in India",
-          "body_html": "The undisclosed customer turned a letter of interest into a <a href=\"https://satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india\" target=\"_blank\" rel=\"noopener\">multi-year data deal</a> after Chorus's first satellites launched on 4 December.",
-          "source_html": "<a href=\"https://satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india\">Via Satellite</a>"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "NiMet signs a weather-forecast partnership with United Nigeria Airlines",
-          "body_html": "Nigeria's met agency signed its <a href=\"https://www.channelstv.com/2026/12/18/nimet-partners-united-nigeria-airlines-on-weather-forecasts-aviation-safety/\" target=\"_blank\" rel=\"noopener\">first deal with a domestic airline</a> in Abuja on 17 December. <a href=\"https://thesun.ng/nimet-united-nigeria-airlines-sign-5-year-deal-to-boost-weather-forecasting-aviation-safety/\" target=\"_blank\" rel=\"noopener\">The Sun reports</a> it runs five years, with the airline also helping distribute weather information to farmers and rural communities.",
-          "source_html": "<a href=\"https://www.channelstv.com/2026/12/18/nimet-partners-united-nigeria-airlines-on-weather-forecasts-aviation-safety/\">Channels Television</a>"
+          "title": "Planet ships 15 satellites, including its third Tanager, for Transporter-19",
+          "body_html": "Planet sent <a href=\"https://finviz.com/news/435342/planet-ships-pelican-13-pelican-14-tanager-3-and-flock-4k-to-launch-site\" target=\"_blank\" rel=\"noopener\">two Pelicans, Tanager-3 and 12 SuperDoves</a> to Vandenberg for SpaceX's next rideshare.",
+          "source_html": "<a href=\"https://finviz.com/news/435342/planet-ships-pelican-13-pelican-14-tanager-3-and-flock-4k-to-launch-site\">Finviz / Business Wire</a>"
         },
         {
           "date": "2026-12-17",
-          "title": "Senate passes bill letting NOAA buy up to nine Hurricane Hunter aircraft",
-          "body_html": "The bill passed unanimously and would <a href=\"https://www.foxweather.com/weather-news/bill-passed-expand-modernize-noaa-hurricane-hunter-fleet\" target=\"_blank\" rel=\"noopener\">authorize $2.5 billion</a> for new aircraft plus $45 million a year for NOAA aircraft operations. It still needs House action.",
-          "source_html": "<a href=\"https://www.foxweather.com/weather-news/bill-passed-expand-modernize-noaa-hurricane-hunter-fleet\">FOX Weather</a>"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "SHINE Technologies raises about $310 million in a Series F",
-          "body_html": "TechCrunch puts the round at <a href=\"https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/\" target=\"_blank\" rel=\"noopener\">$187 million equity plus $130 million debt</a> from investors including Fidelity, Baillie Gifford and Oaktree, taking SHINE's total past $1.3 billion. The money funds its Chrysalis isotope plant on the way to fusion power.",
-          "source_html": "<a href=\"https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/\">TechCrunch</a>"
+          "title": "ICEYE consortium finishes Finland's space-based ISR project two years early",
+          "body_html": "The ICEYE-led group <a href=\"https://satnews.com/2026/12/17/iceye-led-consortium-completes-finland-f-35-space-based-isr-project-two-years-ahead-of-schedule/\" target=\"_blank\" rel=\"noopener\">completed the project</a> for Finland's defence forces ahead of schedule. The work is for defence intelligence rather than weather, and no contract value was given.",
+          "source_html": "<a href=\"https://satnews.com/2026/12/17/iceye-led-consortium-completes-finland-f-35-space-based-isr-project-two-years-ahead-of-schedule/\">SatNews</a>"
         }
       ]
     }
