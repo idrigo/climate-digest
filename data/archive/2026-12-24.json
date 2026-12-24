@@ -1,0 +1,141 @@
+{
+  "digest_date": "2026-12-24",
+  "metar": "DIGEST 240700Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "The <a href=\"https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027\" target=\"_blank\" rel=\"noopener\">WMO says the El Niño is near its peak</a>, with Niño 3.4 at 3.2°C above average in November and a peak near 3.7°C expected in January. Australia's latest <a href=\"https://businessmirror.com.ph/2026/12/23/australia-to-miss-emissions-goals-as-green-policies-lag/\" target=\"_blank\" rel=\"noopener\">Paris transparency report</a> projects a 42% cut by 2030, one point short of its 43% target. No other major policy outcomes or headline datasets landed in the window.",
+      "items": [
+        {
+          "source": "WMO",
+          "date": "2026-12-22",
+          "headline": "WMO expects the El Niño to peak near 3.7°C above average in January",
+          "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+          "summary": "Niño 3.4 sea surface temperatures ran 3.2°C above average in November, and WMO projects 3.4°C in February and 2.8°C in March. WMO expects the event to weaken in early 2027 but says impacts will persist through the year."
+        },
+        {
+          "source": "Bloomberg via BusinessMirror",
+          "date": "2026-12-23",
+          "headline": "Australia projects a 42% emissions cut by 2030, short of its 43% target",
+          "url": "https://businessmirror.com.ph/2026/12/23/australia-to-miss-emissions-goals-as-green-policies-lag/",
+          "summary": "Australia's Paris Agreement transparency report projects it will narrowly miss its 2030 goal under current policies and also fall short for 2035. Minister Chris Bowen pointed to continued growth in renewable generation and storage investment."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "US Christmas storm",
+          "status": "Tornadoes South, blizzards Midwest",
+          "impact": "A tornado near Buna, Texas killed at least one person on 22 Dec and about 65,000 Texas customers lost power. Tornado watches covered Louisiana to Georgia on 23 Dec while blizzards closed Midwest roads."
+        },
+        {
+          "name": "Northeast Christmas Eve rain",
+          "status": "Flood watch, 2-6 in forecast",
+          "impact": "NWS flood watch covers all five NYC boroughs from Wednesday night into Friday morning, with gusts to 50 mph and a coastal flood watch for the city and Long Island."
+        },
+        {
+          "name": "Queensland tropical low 04U",
+          "status": "Crossing Cape York, 25-35% cyclone odds",
+          "impact": "BoM expects the low to cross near Weipa on 24-25 Dec and move into the Coral Sea, with 50-100 mm of rain in the far north. It would be named Owen if it strengthens."
+        },
+        {
+          "name": "South America El Niño floods",
+          "status": "At least 25 dead this week",
+          "impact": "Deaths reported across Ecuador, Peru and Bolivia. In Bolivia's La Paz department, floods and mudslides killed six and trapped about 35 miners near Sorata."
+        }
+      ],
+      "overview_html": "The US Christmas storm turned deadly when a <a href=\"https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100\" target=\"_blank\" rel=\"noopener\">tornado near Buna, Texas</a> killed at least one person, while <a href=\"https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates\" target=\"_blank\" rel=\"noopener\">blizzards shut Midwest interstates</a>. New York faces a <a href=\"https://fox5ny.com/news/nyc-flood-watch-christmas-eve-storm-rain-ny-nj-ct-weather\" target=\"_blank\" rel=\"noopener\">flood watch with 2-6 inches of rain</a> forecast through Christmas morning. In South America, <a href=\"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays\" target=\"_blank\" rel=\"noopener\">El Niño floods have killed at least 25 people</a> this week, including six in <a href=\"https://www.thestar.com.my/news/world/2026/12/23/urgent-floods-mudslides-leave-6-dead-trap-35-miners-in-northern-bolivia\" target=\"_blank\" rel=\"noopener\">northern Bolivia</a>.",
+      "items": [
+        {
+          "source": "NBC News",
+          "date": "2026-12-23",
+          "headline": "Tornado near Buna, Texas kills at least one as the Christmas storm hits the South",
+          "url": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100",
+          "summary": "The tornado struck southeast Texas on Tuesday evening and damaged a paper mill near Evadale. Nearly 65,000 Texas homes and businesses were without power on Wednesday."
+        },
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-23",
+          "headline": "More than 80 million under a severe storm threat from Louisiana to Georgia",
+          "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates",
+          "summary": "Two tornado watches and many flash flood warnings were in force Wednesday across parts of Louisiana, Mississippi, Georgia, South Carolina and Florida. The same system brought blizzards that closed interstates in the Midwest."
+        },
+        {
+          "source": "FOX 5 New York",
+          "date": "2026-12-23",
+          "headline": "Flood watch covers all of New York City for 2-6 inches of Christmas Eve rain",
+          "url": "https://fox5ny.com/news/nyc-flood-watch-christmas-eve-storm-rain-ny-nj-ct-weather",
+          "summary": "The NWS watch runs from Wednesday night into Friday morning across New York, New Jersey and Connecticut. Wind advisories call for gusts up to 50 mph, and a coastal flood watch covers the city and Long Island."
+        },
+        {
+          "source": "Al Jazeera",
+          "date": "2026-12-23",
+          "headline": "El Niño floods kill at least 25 people across South America this week",
+          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+          "summary": "Ecuador's risk agency counts 85 people killed since late August. Flash floods also trapped miners at a gold mine in Bolivia's Sorata area."
+        },
+        {
+          "source": "The Star / Xinhua",
+          "date": "2026-12-23",
+          "headline": "Floods and mudslides kill six and trap 35 miners in northern Bolivia",
+          "url": "https://www.thestar.com.my/news/world/2026/12/23/urgent-floods-mudslides-leave-6-dead-trap-35-miners-in-northern-bolivia",
+          "summary": "The deaths occurred across La Paz department after flash floods on 22 December. Local officials say the trapped cooperative miners are alive, and a rescue team and helicopter were sent to Sorata."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Grid batteries added <a href=\"https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/\" target=\"_blank\" rel=\"noopener\">just over 19 GWh worldwide in November</a>, 5% less than a year earlier but 41% more year to date. Record wind output in the week to 20 December <a href=\"https://serbia-energy.eu/france-leads-34-drop-as-record-wind-cuts-european-power-prices/\" target=\"_blank\" rel=\"noopener\">cut French power prices by 34%</a>, and Spain set an <a href=\"https://gironanoticies.com/en/aleasoft-more-wind-power-and-lower-demand-brought-down-european-electricity-market-prices-in-the-third-week-of-december\" target=\"_blank\" rel=\"noopener\">all-time daily wind record of 460 GWh</a>.",
+      "items": [
+        {
+          "source": "Energy-Storage.News",
+          "date": "2026-12-22",
+          "headline": "Global grid battery additions fall 5% in November but are up 41% for the year",
+          "url": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
+          "summary": "Just over 19 GWh of grid-scale storage came online worldwide in November. North America added 2.4 GWh, down 19%, led by FPL's 400 MW/1,600 MWh Lansing project."
+        },
+        {
+          "source": "Serbia Energy",
+          "date": "2026-12-22",
+          "headline": "Record wind cuts French wholesale power prices by 34% in the week to 20 December",
+          "url": "https://serbia-energy.eu/france-leads-34-drop-as-record-wind-cuts-european-power-prices/",
+          "summary": "Spanish and Portuguese prices fell to €27.27/MWh on 20 December, their lowest daily level since May. Spain set a daily wind record of 460 GWh on 19 December, <a href=\"https://gironanoticies.com/en/aleasoft-more-wind-power-and-lower-demand-brought-down-european-electricity-market-prices-in-the-third-week-of-december\" target=\"_blank\" rel=\"noopener\">AleaSoft reports</a>, after lower demand and gas prices added to the drop."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A University of Exeter and Met Office team published a <a href=\"https://acp.copernicus.org/articles/26/17931/2026/\" target=\"_blank\" rel=\"noopener\">Bayesian contrail predictor</a> in Atmospheric Chemistry and Physics, scoring an F1 of 0.801 on unseen data. Holiday-week output was otherwise thin, and arXiv listings could not be checked directly for this run.",
+      "items": [
+        {
+          "source": "Atmospheric Chemistry and Physics",
+          "date": "2026-12-23",
+          "headline": "Exeter and Met Office contrail predictor scores 0.801 F1 on unseen data",
+          "url": "https://acp.copernicus.org/articles/26/17931/2026/",
+          "meta": "Williams, Haywood, Chen, Morcrette · ACP 26",
+          "summary": "The Bayesian model was trained on ERA5 and OpenContrails detections over North America for 2019-2020 and is built to run on NWP output. The lead author <a href=\"https://www.miragenews.com/contrail-predictor-could-cut-flights-warming-1799104/\" target=\"_blank\" rel=\"noopener\">says airlines will not use it yet</a>."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-23",
+          "title": "Arianespace moves EUMETSAT's Metop-SGB1 launch to early January",
+          "body_html": "Flight VA272 was <a href=\"https://newspaceeconomy.ca/2026/12/23/arianespace-metop-sgb1-va272-january-2027-ground-equipment/\" target=\"_blank\" rel=\"noopener\">rescheduled to early January 2027</a> after a ground-support fault stopped the 22 December count before gantry removal. No new date is set, so the second EPS-SG satellite's scatterometer winds will not reach users before 2027.",
+          "source_html": "<a href=\"https://newspaceeconomy.ca/2026/12/23/arianespace-metop-sgb1-va272-january-2027-ground-equipment/\" target=\"_blank\" rel=\"noopener\">NewSpace Economy</a>"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Meteomatics starts NOAA drone flights from McAlester airport in Oklahoma",
+          "body_html": "Meteodrones began flying from McAlester on 17 December, <a href=\"https://oklahomavoice.com/2026/12/23/noaa-expands-pilot-weather-drone-program-to-mcalester/\" target=\"_blank\" rel=\"noopener\">Oklahoma Voice reports</a>, covering an area the Durant upper-air station cannot see past the Ouachita Mountains. NOAA buys the data under the National Mesonet Program and is weighing a national rollout, which would open a new paid boundary-layer data stream.",
+          "source_html": "<a href=\"https://oklahomavoice.com/2026/12/23/noaa-expands-pilot-weather-drone-program-to-mcalester/\" target=\"_blank\" rel=\"noopener\">Oklahoma Voice</a>"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Brazil's Cyan Analytics raises R$2 million from BR Angels",
+          "body_html": "The climate data firm <a href=\"https://www.descubre.vc/en/news/cyan-analytics-raises-r-2m-from-br-angels-to-expand-infrastructure-monitoring-2026-12-20\" target=\"_blank\" rel=\"noopener\">took about US$352,000</a>, bringing total funding to R$4 million. It sells climate risk data for crop insurance, credit and infrastructure and plans a platform for traders, banks and insurers in 2027.",
+          "source_html": "<a href=\"https://www.descubre.vc/en/news/cyan-analytics-raises-r-2m-from-br-angels-to-expand-infrastructure-monitoring-2026-12-20\" target=\"_blank\" rel=\"noopener\">Descubre.vc</a>"
+        }
+      ]
+    }
+  }
+}
