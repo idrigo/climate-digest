@@ -1,0 +1,163 @@
+{
+  "digest_date": "2026-12-25",
+  "metar": "DIGEST 250700Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "A <a href=\"https://washingtonpost.com/climate-environment/interactive/2026/12/23/how-global-heat-2027-could-preview-temperatures-expected-2035\" target=\"_blank\" rel=\"noopener\">Washington Post analysis</a> says projections favour 2027 as the warmest year on record, near 1.7°C above 1850-1900 in midrange scenarios. <a href=\"https://alaskaclimate.substack.com/p/arctic-sea-ice-at-winter-solstice\" target=\"_blank\" rel=\"noopener\">Rick Thoman reports</a> that Arctic sea-ice extent at the winter solstice was the lowest for the date since 1978 in all major analyses. No major policy outcomes landed over the holiday window.",
+      "items": [
+        {
+          "source": "The Washington Post",
+          "date": "2026-12-23",
+          "headline": "Projections favour 2027 as the warmest year on record at about 1.7°C",
+          "url": "https://washingtonpost.com/climate-environment/interactive/2026/12/23/how-global-heat-2027-could-preview-temperatures-expected-2035",
+          "summary": "Midrange scenarios put 2027 near 1.7°C above the 1850-1900 average, ahead of 2024 and 2026, driven by the record El Niño on top of long-term warming. The piece frames 2027 as a preview of typical temperatures expected around 2035."
+        },
+        {
+          "source": "Alaska & Arctic Climate Newsletter",
+          "date": "2026-12-22",
+          "headline": "Arctic sea ice at the winter solstice is the lowest for the date since 1978",
+          "url": "https://alaskaclimate.substack.com/p/arctic-sea-ice-at-winter-solstice",
+          "summary": "Climatologist Rick Thoman says extent on 21 December was the lowest for the date in all the major analyses, the third straight year of record lows at the solstice."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Kinshasa floods, DR Congo",
+          "status": "115 dead, 12 missing",
+          "impact": "Floods and landslides from Monday to Thursday affected about 5,600 households; 81 deaths were recorded in a single 24-hour period. Officials warn of cholera risk."
+        },
+        {
+          "name": "San Gabán mudslide, Peru",
+          "status": "61 dead, 60 missing",
+          "impact": "El Niño rains triggered a slide onto the Interoceanic Highway in Puno's Carabaya province. A state of emergency is in force and more than 10,000 residents are cut off."
+        },
+        {
+          "name": "Paraguay River floods",
+          "status": "National climate catastrophe, 120 days",
+          "impact": "At least 24 dead since 8 December and about 42,000 families affected. The river at Asunción is forecast to exceed 9.5 m between 26 Dec and 5 Jan, above the 1983 record of 9.01 m."
+        },
+        {
+          "name": "Queensland tropical low 04U",
+          "status": "Moderate cyclone chance 26-27 Dec",
+          "impact": "The low is bringing rain across the far north as far south as Townsville and Proserpine as it moves into the Coral Sea. Conditions turn unfavourable from Sunday."
+        },
+        {
+          "name": "US Northeast Christmas Eve storm",
+          "status": "Rain ending, river flooding lingers",
+          "impact": "New Jersey declared a statewide emergency; more than 248,000 US customers lost power on Christmas Eve and 350+ NYC-area flights were cancelled. A cold shot follows on Christmas Day."
+        }
+      ],
+      "overview_html": "Floods in <a href=\"https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa\" target=\"_blank\" rel=\"noopener\">Kinshasa have killed at least 115 people</a>, and a <a href=\"https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/\" target=\"_blank\" rel=\"noopener\">mudslide near San Gabán, Peru</a> has killed 61 with 60 missing. <a href=\"https://www.thestar.com.my/news/world/2026/12/23/paraguay-deploys-soldiers-to-tackle-039climate-catastrophe039-after-deadly-storms\" target=\"_blank\" rel=\"noopener\">Paraguay declared a national climate catastrophe</a> as the Paraguay River heads for a record above 9.5 m at Asunción. In the US, <a href=\"https://www.fox29.com/news/christmas-eve-storm-brings-state-emergency-flooding-jersey-shore-delays-phl\" target=\"_blank\" rel=\"noopener\">New Jersey declared a state of emergency</a> for the Christmas Eve storm.",
+      "items": [
+        {
+          "source": "US News / Reuters",
+          "date": "2026-12-24",
+          "headline": "Floods and landslides kill at least 115 people in Kinshasa",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa",
+          "summary": "Governor Daniel Bumba blamed collapsed walls, landslides and overflowing rivers; 12 people are missing and 5,600 households are affected. The national met agency had warned of above-normal rain for Kinshasa from December through February."
+        },
+        {
+          "source": "IOL / AFP",
+          "date": "2026-12-24",
+          "headline": "Mudslide near San Gabán in southeastern Peru kills at least 61",
+          "url": "https://iol.co.za/news/world/2026-12-24-at-least-61-dead-and-60-missing-after-devastating-mudslide-in-southeastern-peru/",
+          "summary": "About 60 people remain missing after the slide hit the Interoceanic Highway in Puno region. Officials link the rain to El Niño, and military helicopters and heavy machinery have joined the search."
+        },
+        {
+          "source": "The Star / AFP",
+          "date": "2026-12-23",
+          "headline": "Paraguay declares a 120-day climate catastrophe and deploys troops",
+          "url": "https://www.thestar.com.my/news/world/2026/12/23/paraguay-deploys-soldiers-to-tackle-039climate-catastrophe039-after-deadly-storms",
+          "summary": "Floods have killed at least 24 since 8 December and reach 16 of 17 departments. The Paraguay River at Asunción is forecast to pass 9.5 m by early January, above the 1983 record of 9.01 m."
+        },
+        {
+          "source": "FOX 29",
+          "date": "2026-12-24",
+          "headline": "New Jersey declares a statewide emergency for the Christmas Eve storm",
+          "url": "https://www.fox29.com/news/christmas-eve-storm-brings-state-emergency-flooding-jersey-shore-delays-phl",
+          "summary": "Heavy rain flooded roads in Passaic and along the Jersey Shore and delayed flights at Philadelphia. River flooding may last into the holiday weekend after the rain ends."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-25",
+          "headline": "Tropical low brings rain to far north Queensland on Christmas Day",
+          "url": "https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550",
+          "summary": "BoM gives the system a moderate chance of becoming a cyclone in the Coral Sea on Saturday and Sunday. Rain extends to Townsville and Proserpine, and a heatwave warning remains for parts of North Queensland."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "<a href=\"https://pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds\" target=\"_blank\" rel=\"noopener\">Shell is selling its Silicon Ranch stake</a> to Apollo-managed funds for $1.46 billion, extending its exit from renewables. <a href=\"https://www.ess-news.com/2026/12/22/neoenergia-to-deploy-250-mw-of-batteries-at-brazilian-wind-and-solar-sites/\" target=\"_blank\" rel=\"noopener\">Neoenergia plans 250 MW of batteries</a> at Brazilian wind and solar sites. New England states, with federal offshore wind stalled, are <a href=\"https://newhampshirebulletin.com/2026/12/24/new-englands-offshore-wind-dreams-stalled-can-canada-help\" target=\"_blank\" rel=\"noopener\">looking to Nova Scotia</a> for supply.",
+      "items": [
+        {
+          "source": "pv magazine",
+          "date": "2026-12-23",
+          "headline": "Shell sells its Silicon Ranch stake to Apollo funds for $1.46 billion",
+          "url": "https://pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds",
+          "summary": "Shell expects about $1.28 billion in net proceeds, with closing in the first half of 2027. It follows the completed sale of its Sprng Energy wind and solar platform in India."
+        },
+        {
+          "source": "ESS News",
+          "date": "2026-12-22",
+          "headline": "Neoenergia plans 250 MW of batteries at Brazilian wind and solar sites",
+          "url": "https://www.ess-news.com/2026/12/22/neoenergia-to-deploy-250-mw-of-batteries-at-brazilian-wind-and-solar-sites/",
+          "summary": "The seven storage projects in Piauí and Paraíba will be co-located with existing wind and solar plants in northeast Brazil."
+        },
+        {
+          "source": "New Hampshire Bulletin / Canary Media",
+          "date": "2026-12-24",
+          "headline": "New England states look to Nova Scotia offshore wind as US projects stall",
+          "url": "https://newhampshirebulletin.com/2026/12/24/new-englands-offshore-wind-dreams-stalled-can-canada-help",
+          "summary": "Federal hostility and project economics have stalled the region's offshore wind plans, so states are weighing imports from Canadian projects instead."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "An <a href=\"https://www.nature.com/articles/s41612-026-01686-0\" target=\"_blank\" rel=\"noopener\">npj Climate and Atmospheric Science paper</a> finds tropical cyclone intensification has sped up over the past decade, at about 1.6 times earlier rates in the western North Pacific. On arXiv, a <a href=\"https://arxiv.org/abs/2612.37961\" target=\"_blank\" rel=\"noopener\">generative sea-ice model</a> driven by data-driven weather ensembles beats physics-based systems on CRPS in the Barents region, and a <a href=\"https://arxiv.org/abs/2612.38227\" target=\"_blank\" rel=\"noopener\">diffusion model</a> generates forecast ensembles to cut data assimilation cost.",
+      "items": [
+        {
+          "source": "npj Climate and Atmospheric Science",
+          "date": "2026-12-23",
+          "headline": "Tropical cyclone intensification has sped up with faster upper-ocean warming",
+          "url": "https://www.nature.com/articles/s41612-026-01686-0",
+          "meta": "npj Climate and Atmospheric Science · open access",
+          "summary": "Intensification rates in the western North Pacific over the last decade are about 1.6 times those of earlier decades, linked to rapid upper-ocean warming."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-22",
+          "headline": "Generative sea-ice model driven by ML weather ensembles beats physics systems in the Barents",
+          "url": "https://arxiv.org/abs/2612.37961",
+          "meta": "McDonald et al. · arXiv preprint",
+          "summary": "The preprint couples a generative sea-ice forecast to data-driven atmospheric ensembles and reports lower CRPS than physics-based systems in the Barents region."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-23",
+          "headline": "Diffusion model generates 6-hourly forecast ensembles to speed up data assimilation",
+          "url": "https://arxiv.org/abs/2612.38227",
+          "meta": "arXiv preprint",
+          "summary": "The authors train a diffusion-based generative model to build ensembles of 6-hourly forecasts for use as background in atmospheric data assimilation at lower computational cost."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-21",
+          "title": "Weathernews links its emissions service to DNV's Veracity, with ZIM as first user",
+          "body_html": "Weathernews connected its Emissions Compliance Managed service, fed by its SeaNavigator platform, to <a href=\"https://maritime-executive.com/article/weathernews-and-veracity-by-dnv-join-forces-on-emissions-compliance\" target=\"_blank\" rel=\"noopener\">DNV’s Emissions Connect</a> for verified fuel and voyage reporting from the 2027 reporting year. Israeli container line ZIM is the first operator. The firms say they will also explore pairing Weathernews' met data with DNV verification.",
+          "source_html": "<a href=\"https://maritime-executive.com/article/weathernews-and-veracity-by-dnv-join-forces-on-emissions-compliance\">The Maritime Executive</a>"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "India's IMD confirms a week of cyberattacks disrupted its forecast websites",
+          "body_html": "Director general M. Mohapatra <a href=\"https://theprint.in/india/imd-website-facing-cyberattacks-since-past-week/3133553/\" target=\"_blank\" rel=\"noopener\">confirmed the attacks</a> after visitors were redirected to third-party pages and the Hyderabad site pointed to a slots page. Forecasts, satellite and radar products were hard to reach; IMD says no data was compromised and most services are back.",
+          "source_html": "<a href=\"https://theprint.in/india/imd-website-facing-cyberattacks-since-past-week/3133553/\">ThePrint</a>"
+        }
+      ]
+    }
+  }
+}
