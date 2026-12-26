@@ -1,0 +1,149 @@
+{
+  "digest_date": "2026-12-26",
+  "metar": "DIGEST 260700Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "No major climate policy outcomes or headline datasets appeared in the 72-hour holiday window. The most recent benchmark is still <a href=\"https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels\" target=\"_blank\" rel=\"noopener\">Copernicus's finding that November 2026 was the first month above 2°C</a> over pre-industrial levels. Copernicus and WMO publish their 2026 annual temperature figures on 14 January 2027.",
+      "items": []
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Tropical low 04U, Queensland",
+          "status": "Cyclone watch, may form Sunday",
+          "impact": "BoM watch zone runs from south of Lockhart River to Port Douglas, including Cooktown. Possible crossing between Cape Melville and Cooktown Sunday night or Monday, with gusts to about 100 km/h, flash flooding and higher than normal tides."
+        },
+        {
+          "name": "US Northeast river flooding",
+          "status": "Evacuations; second storm Monday",
+          "impact": "Christmas Eve rain pushed the Yantic River in Norwich, Connecticut, to major flood stage and the Pemigewasset in New Hampshire to nearly 20 ft. More than 200,000 lost power. A Monday coastal storm could add rain to swollen rivers in CT, RI and southeast MA."
+        },
+        {
+          "name": "Kinshasa floods, DR Congo",
+          "status": "115 dead, 12 missing",
+          "impact": "Four days of rain flooded the capital and affected more than 5,600 households. Officials say the toll is provisional."
+        },
+        {
+          "name": "Ecuador El Niño rains",
+          "status": "89 dead, 357,798 affected",
+          "impact": "Government count since the 29 August red alert. A 90-day national emergency has been in force since 13 December."
+        },
+        {
+          "name": "Paraguay storms and floods",
+          "status": "28 dead this month",
+          "impact": "Paraguay declared a 120-day climate catastrophe on 23 December and deployed troops as the Paraguay River rises."
+        }
+      ],
+      "overview_html": "Tropical low 04U is now <a href=\"https://www.bom.gov.au/warning/tropical-cyclone-advice/IDQ20023\" target=\"_blank\" rel=\"noopener\">forecast to reach cyclone strength on Sunday</a>, with a cyclone watch from Lockhart River to Port Douglas. In New England, the Christmas Eve storm <a href=\"https://www.bostonglobe.com/2026/12/25/metro/winter-storm-power-outage-christmas-day/\" target=\"_blank\" rel=\"noopener\">forced evacuations along flooding rivers</a>, and a second coastal storm is due Monday. Ecuador's <a href=\"https://www.abc.com.py/internacionales/2026/12/24/aumentan-a-89-los-fallecidos-y-a-357798-los-impactados-por-fenomeno-de-el-nino-en-ecuador/\" target=\"_blank\" rel=\"noopener\">El Niño death toll rose to 89</a> and Paraguay's storm toll reached <a href=\"https://english.news.cn/20261226/991977529fbb4ec6a7422dc4e7064820/c.html\" target=\"_blank\" rel=\"noopener\">28</a>.",
+      "items": [
+        {
+          "source": "Yahoo News Australia",
+          "date": "2026-12-26",
+          "headline": "BoM issues a cyclone watch for Cape York as tropical low 04U strengthens",
+          "url": "https://au.news.yahoo.com/aussies-cyclone-alert-wild-xmas-215218921.html",
+          "summary": "The Bureau expects 04U to become a cyclone on Sunday and possibly cross the coast between Cape Melville and Cooktown on Sunday night or Monday. <a href=\"https://www.bom.gov.au/warning/tropical-cyclone-advice/IDQ20023\" target=\"_blank\" rel=\"noopener\">BoM's advice</a> cites gusts to about 100 km/h and flash flooding risk."
+        },
+        {
+          "source": "The Boston Globe",
+          "date": "2026-12-25",
+          "headline": "River floods force evacuations in Connecticut and New Hampshire after Christmas Eve storm",
+          "url": "https://www.bostonglobe.com/2026/12/25/metro/winter-storm-power-outage-christmas-day/",
+          "summary": "Norwich, Connecticut, ordered evacuations as the Yantic River reached major flood stage, and the Pemigewasset River in New Hampshire rose to nearly 20 ft. Midcoast Maine also flooded. The <a href=\"https://bluehill.org/significant-weather-blog-friday-december-25-2026-6-pm/\" target=\"_blank\" rel=\"noopener\">Blue Hill Observatory</a> flags a Monday coastal storm as the next river-flood risk."
+        },
+        {
+          "source": "CNN via KQ2",
+          "date": "2026-12-25",
+          "headline": "Christmas storm cuts power to more than 200,000 and disrupts flights nationwide",
+          "url": "https://www.kq2.com/cnn-weather-environment/2026/12/25/winter-storm-wallops-the-northeast-wiping-out-power-and-stranding-holiday-travelers-nationwide/",
+          "summary": "About 1,500 flights were delayed and 350 cancelled as rain flooded parts of Queens. A cold front turned rain to snow, with up to 2 ft forecast for the Buffalo area."
+        },
+        {
+          "source": "Ecoticias",
+          "date": "2026-12-24",
+          "headline": "Lake-effect snow warning puts Buffalo in line for 8-14 inches through Saturday",
+          "url": "https://www.ecoticias.com/en/buffalo-lake-effect-snow-warning-christmas-day-2026-forecast/54946/",
+          "summary": "The warning ran from Thursday evening to 7 a.m. Saturday, with up to 20 inches possible in a narrow band. Totals were forecast to drop off sharply outside the band."
+        },
+        {
+          "source": "ABC Color",
+          "date": "2026-12-24",
+          "headline": "Ecuador's El Niño rain death toll rises to 89",
+          "url": "https://www.abc.com.py/internacionales/2026/12/24/aumentan-a-89-los-fallecidos-y-a-357798-los-impactados-por-fenomeno-de-el-nino-en-ecuador/",
+          "summary": "The latest government report counts 89 deaths and 357,798 people affected since late August. The toll was 85 on 20 December."
+        },
+        {
+          "source": "Xinhua",
+          "date": "2026-12-26",
+          "headline": "Paraguay's December storm and flood death toll rises to 28",
+          "url": "https://english.news.cn/20261226/991977529fbb4ec6a7422dc4e7064820/c.html",
+          "summary": "Local media figures carried by Xinhua put this month's deaths from severe storms and flooding at 28, up from earlier counts after the government declared a climate catastrophe."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Belgium <a href=\"https://www.offshorewind.biz/2026/12/21/belgium-launches-new-tender-for-first-princess-elisabeth-zone-offshore-wind-farm\" target=\"_blank\" rel=\"noopener\">relaunched its 700 MW Princess Elisabeth Zone tender</a> after the earlier procedure collapsed. Germany <a href=\"https://www.pv-magazine.de/2026/12/21/2026-bereits-mehr-als-500-000-batteriespeicher-installiert/\" target=\"_blank\" rel=\"noopener\">passed 3 million stationary batteries</a>, with more than 500,000 added in 2026. Scatec <a href=\"https://solarquarter.com/2026/12/24/scatec-reaches-financial-close-begins-construction-of-88-mw-176-mwh-battery-storage-project-in-romania\" target=\"_blank\" rel=\"noopener\">reached financial close on an 88 MW/176 MWh battery in Romania</a>.",
+      "items": [
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-21",
+          "headline": "Belgium relaunches the tender for its first 700 MW Princess Elisabeth Zone wind farm",
+          "url": "https://www.offshorewind.biz/2026/12/21/belgium-launches-new-tender-for-first-princess-elisabeth-zone-offshore-wind-farm",
+          "summary": "The site will connect through the Princess Elisabeth energy island, whose first phase now has a 1 October 2031 commissioning deadline. Two later sites of 1,400 MW each are planned."
+        },
+        {
+          "source": "pv magazine",
+          "date": "2026-12-21",
+          "headline": "Germany passes 3 million stationary battery systems after 500,000 additions in 2026",
+          "url": "https://www.pv-magazine.de/2026/12/21/2026-bereits-mehr-als-500-000-batteriespeicher-installiert/",
+          "summary": "The BSB count includes about 2.9 million home systems, more than 30,000 commercial units and about 700 large batteries of 1 MWh or more. RWTH Aachen's Battery Charts count about 22,000 fewer systems."
+        },
+        {
+          "source": "SolarQuarter",
+          "date": "2026-12-24",
+          "headline": "Scatec starts building an 88 MW/176 MWh battery in Romania",
+          "url": "https://solarquarter.com/2026/12/24/scatec-reaches-financial-close-begins-construction-of-88-mw-176-mwh-battery-storage-project-in-romania",
+          "summary": "Scatec reached financial close and began construction. Operations are expected in the second half of 2028."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A <a href=\"https://www.scilit.com/publications/f4019c0ca119f2cc993cc337e80d7ea3\" target=\"_blank\" rel=\"noopener\">GRL study</a> ties June's record Antarctic Peninsula heatwave to an eastward shift in tropical convection. NOAA researchers report in PNAS that <a href=\"https://cen.acs.org/environment/atmospheric-chemistry/sulfur-dioxide-aerosols-stratosphere/104/web/2026/12\" target=\"_blank\" rel=\"noopener\">aviation has raised lower-stratosphere SO₂ about fivefold</a> in the north. A <a href=\"https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7933/\" target=\"_blank\" rel=\"noopener\">new Ocean Science review</a> compares how heat reaches ice at both poles. arXiv listings were not reachable for this run.",
+      "items": [
+        {
+          "source": "Geophysical Research Letters",
+          "date": "2026-12-20",
+          "headline": "Shifted tropical convection amplified the record June 2026 Antarctic Peninsula heatwave",
+          "url": "https://www.scilit.com/publications/f4019c0ca119f2cc993cc337e80d7ea3",
+          "meta": "Geophysical Research Letters",
+          "summary": "Calendar-day records fell from late May to mid-June, with Esperanza reaching 15.4°C. The authors trace the warmth to tropical convection moving east, which turned the flow over the Peninsula from northwesterly to nearly northerly."
+        },
+        {
+          "source": "C&EN",
+          "date": "2026-12-24",
+          "headline": "Commercial aviation raises northern lower-stratosphere SO₂ about fivefold",
+          "url": "https://cen.acs.org/environment/atmospheric-chemistry/sulfur-dioxide-aerosols-stratosphere/104/web/2026/12",
+          "meta": "Rollins et al. · PNAS",
+          "summary": "A NOAA-led team used a decade of research-flight data from 2015 to 2025. The authors say aircraft exhaust alone cannot explain the aerosol excess, which points to chemistry downstream of emissions."
+        },
+        {
+          "source": "EGUsphere",
+          "date": "2026-12-24",
+          "headline": "Review compares how ocean heat reaches sea ice and ice shelves at both poles",
+          "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7933/",
+          "meta": "EGUsphere preprint · under review for Ocean Science",
+          "summary": "The review follows heat from the global ocean onto polar shelves, fjords and ice-shelf cavities. It finds the same processes at both poles but different routes, and names sparse year-round observations as a main uncertainty."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-21",
+          "title": "China's Fengyun-3H polar weather satellite enters operational service",
+          "body_html": "The <a href=\"https://news.cgtn.com/news/2026-12-21/China-s-Fengyun-3H-satellite-begins-operational-service-1T3CCHJop5S/p.html\" target=\"_blank\" rel=\"noopener\">China Meteorological Administration</a> said Fengyun-3H, launched in September 2025, and its ground system are now operational, replacing Fengyun-3D alongside 3E, 3F and 3G. It carries a greenhouse-gas sounder with a 100 km swath and feeds CMA's <a href=\"https://www.chinadaily.com.cn/a/202612/24/WS6b2c7399e4b03ebf851a420c.html\" target=\"_blank\" rel=\"noopener\">MAZU early-warning platform</a>.",
+          "source_html": "<a href=\"https://news.cgtn.com/news/2026-12-21/China-s-Fengyun-3H-satellite-begins-operational-service-1T3CCHJop5S/p.html\">CGTN</a>"
+        }
+      ]
+    }
+  }
+}
