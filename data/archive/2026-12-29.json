@@ -1,0 +1,118 @@
+{
+  "digest_date": "2026-12-29",
+  "metar": "DIGEST 290700Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "No major climate datasets or policy decisions landed in the past 72 hours. The next headline release is Copernicus's annual Global Climate Highlights on 14 January; its <a href=\"https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels\" target=\"_blank\" rel=\"noopener\">November bulletin</a> ranks 2026 second-warmest so far, behind 2024.",
+      "items": []
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Southeast Australia fire danger",
+          "status": "Catastrophic today in Victoria and SA",
+          "impact": "Catastrophic ratings cover the Mallee, Wimmera and South West in Victoria and the Riverland, Murraylands, Upper and Lower South East in South Australia. Mid-40s heat, winds up to 100 km/h and a gusty westerly change with possible dry lightning. One emergency warning active in western Victoria; SA Power Networks warned 75,000 customers of possible last-resort power cuts. Danger eases Wednesday."
+        },
+        {
+          "name": "New England nor'easter",
+          "status": "More than 230,000 lost power in Mass. and NH",
+          "impact": "Gusts of 60-70 mph across Greater Boston, with at least one 70 mph gust at Logan. More than 200 Logan flights cancelled. Saturated soil after the Christmas Eve storm made trees easier to topple. Heavy wet snow forecast for the Adirondacks and Catskills into Tuesday."
+        },
+        {
+          "name": "Ecuador El Niño rains",
+          "status": "108 dead nationwide",
+          "impact": "The risk agency's situation report 168 counts 108 dead, 20 rivers over their banks and about 374,000 people affected. Esmeraldas and San Vicente remain under emergency response."
+        },
+        {
+          "name": "Kinshasa floods, DR Congo",
+          "status": "115 dead, 12 missing",
+          "impact": "A health ministry report puts the week's toll at 115, with 5,600 households affected. The national met agency expects heavy rain to continue until at least February."
+        },
+        {
+          "name": "Paraguay and Mato Grosso do Sul floods",
+          "status": "41 Brazilian municipalities in emergency",
+          "impact": "Paraguay declared a nationwide climate catastrophe on 23 December. Across the border, Mato Grosso do Sul has 41 municipalities under emergency decrees, at least 976 people displaced and two deaths confirmed."
+        }
+      ],
+      "overview_html": "Southeast Australia is under its first catastrophic fire day of the season: <a href=\"https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258\" target=\"_blank\" rel=\"noopener\">three Victorian districts</a> and <a href=\"https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242\" target=\"_blank\" rel=\"noopener\">four in South Australia</a> carry the top rating as mid-40s heat meets strong northerlies. In New England, the nor'easter <a href=\"https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/\" target=\"_blank\" rel=\"noopener\">cut power to more than 230,000 customers</a> with gusts near 70 mph at Logan. Floods in <a href=\"https://acritica.net/cidades/chuvas-paraguai-ms-familias-atingidas-municipios-emergencia/\" target=\"_blank\" rel=\"noopener\">Mato Grosso do Sul</a> now put 41 municipalities under emergency decrees.",
+      "items": [
+        {
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "Victoria rates the Mallee, Wimmera and South West catastrophic for fire danger",
+          "url": "https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258",
+          "summary": "Three Victorian districts carry the top rating today, the season's first, with mid-40s heat and strong northerlies ahead of a gusty westerly change. Officials say conditions match 9 January, when fires destroyed dozens of homes."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "Four fires erupt in western Victoria as one emergency warning stays active",
+          "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
+          "summary": "Four fires broke out in quick succession on Tuesday afternoon; warnings for Grassmere and Winslow were downgraded to advice. A total fire ban covers Victoria except Gippsland until 11:59 pm."
+        },
+        {
+          "source": "InDaily",
+          "date": "2026-12-29",
+          "headline": "Lightning-sparked desert fire burns as South Australia faces catastrophic danger",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/12/29/desert-fire-as-firefighters-brace-for-catastrophic-day",
+          "summary": "A fire started by lightning is still burning as the Riverland, Murraylands and Upper and Lower South East face catastrophic ratings. Earlier, about 132 CFS volunteers in 43 trucks fought the Pata fires near Loxton."
+        },
+        {
+          "source": "The Boston Globe",
+          "date": "2026-12-28",
+          "headline": "Nor'easter knocks out power to more than 230,000 in Massachusetts and New Hampshire",
+          "url": "https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/",
+          "summary": "Gusts reached 60-70 mph in Greater Boston, including at least one 70 mph gust at Logan, where more than 200 flights were cancelled. More than 87,000 of the outages were in New Hampshire."
+        },
+        {
+          "source": "Boston 25 News",
+          "date": "2026-12-28",
+          "headline": "National Grid cites gusts over 75 mph that toppled trees and transmission lines",
+          "url": "https://www.boston25news.com/news/local/power-outages-climb-mass-noreasters-whipping-winds-topple-trees-down-wires/XP4JX7WZ3ZG4PGRRNKSUJSQZLY/",
+          "summary": "Soil saturated by the Christmas Eve storm let the wind uproot trees and drop wires across Massachusetts. National Grid positioned about 500 crews for restoration."
+        },
+        {
+          "source": "A Crítica",
+          "date": "2026-12-23",
+          "headline": "Mato Grosso do Sul reaches 41 municipalities under flood emergency decrees",
+          "url": "https://acritica.net/cidades/chuvas-paraguai-ms-familias-atingidas-municipios-emergencia/",
+          "summary": "The state counts at least 976 people out of their homes and two deaths from El Niño rains. The governor's 180-day emergency decree covers the whole state."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Holiday-week renewables news is thin. The weather-driven story is South Australia, where <a href=\"https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242\" target=\"_blank\" rel=\"noopener\">SA Power Networks warned 75,000 customers</a> of possible last-resort power cuts on a catastrophic fire day. In China, a <a href=\"https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-22-2026\" target=\"_blank\" rel=\"noopener\">720 MW offshore solar project in Tianjin</a> with 800 MWh of storage was selected for direct supply.",
+      "items": [
+        {
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "SA Power Networks warns 75,000 customers of possible last-resort power cuts",
+          "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+          "summary": "The warning comes as the Riverland, Murraylands and Upper and Lower South East face catastrophic fire danger, with mid-40s heat and winds forecast up to 100 km/h. Total fire bans cover eight South Australian districts."
+        },
+        {
+          "source": "TaiyangNews",
+          "date": "2026-12-22",
+          "headline": "Tianjin selects a 720 MW offshore solar project with 200 MW/800 MWh storage",
+          "url": "https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-22-2026",
+          "summary": "Tianjin Bohua Chemical Development plans the offshore PV plant and four-hour battery in the Nangang Industrial Zone with dedicated transmission for direct supply."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "A quiet week for new papers. The main result is a <a href=\"https://www.eurekalert.org/news-releases/1157352\" target=\"_blank\" rel=\"noopener\">typhoon study</a> showing that adding a physics-based 'fullness' index to deep-learning intensity models cuts central-pressure errors by up to 25% without new observations or larger networks.",
+      "items": [
+        {
+          "source": "EurekAlert",
+          "date": "2026-12-28",
+          "headline": "Adding storm fullness to deep-learning models cuts typhoon pressure errors by up to 25%",
+          "url": "https://www.eurekalert.org/news-releases/1157352",
+          "summary": "Fullness, defined as 1 minus RMW/R17, measures how much of the circulation strong winds fill; adding it cut maximum-wind errors by up to 23%. Gains for rapidly intensifying storms were smaller, up to 12% for pressure and 15% for wind."
+        }
+      ]
+    },
+    "industry": {
+      "items": []
+    }
+  }
+}

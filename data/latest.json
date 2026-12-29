@@ -1,140 +1,118 @@
 {
-  "digest_date": "2026-12-28",
-  "metar": "DIGEST 280700Z DEC26 · ROLLING 72H WINDOW",
+  "digest_date": "2026-12-29",
+  "metar": "DIGEST 290700Z DEC26 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "No major climate policy decisions, monthly bulletins or headline datasets came out in the window, which covers the Christmas holiday week. Copernicus and NOAA year-end temperature rankings for 2026 are due in January. Last week's ENSO and wildfire-emissions items remain the most recent headline data.",
+      "overview_html": "No major climate datasets or policy decisions landed in the past 72 hours. The next headline release is Copernicus's annual Global Climate Highlights on 14 January; its <a href=\"https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels\" target=\"_blank\" rel=\"noopener\">November bulletin</a> ranks 2026 second-warmest so far, behind 2024.",
       "items": []
     },
     "weather": {
       "major_events": [
         {
-          "name": "Tropical low 04U, far north Queensland",
-          "status": "Cyclone warning cancelled; still a tropical low",
-          "impact": "BoM cancelled the cyclone warning; the low was not named Owen. It crosses the coast north of Cape Flattery as a tropical low. Severe weather warning south to Port Douglas for gusts to 85 km/h and heavy to locally intense rain; life-threatening flash flooding possible from Cape Flattery to Wujal Wujal."
-        },
-        {
-          "name": "US East Coast nor'easter",
-          "status": "High wind warnings Monday; may bomb out",
-          "impact": "Gusts to 65 mph for Boston, the eastern Massachusetts coast, Cape Cod and the islands from 10 a.m. to 10 p.m. Monday; 60 mph or more for NYC, Long Island and coastal Connecticut. 1-3 inches of rain on saturated ground, moderate coastal flooding possible at Monday's tide, heavy snow in upstate New York and northern New England. Widespread outages possible."
-        },
-        {
           "name": "Southeast Australia fire danger",
-          "status": "Catastrophic Tuesday in Wimmera and Mallee",
-          "impact": "Temperatures in the mid-40s with strong northerlies before a gusty westerly change on Tuesday 29 December. All parks in the Wimmera and Mallee districts close; CFA tells residents to leave by Monday night. Extreme danger for Northern Country, North Central, South West and Central districts."
+          "status": "Catastrophic today in Victoria and SA",
+          "impact": "Catastrophic ratings cover the Mallee, Wimmera and South West in Victoria and the Riverland, Murraylands, Upper and Lower South East in South Australia. Mid-40s heat, winds up to 100 km/h and a gusty westerly change with possible dry lightning. One emergency warning active in western Victoria; SA Power Networks warned 75,000 customers of possible last-resort power cuts. Danger eases Wednesday."
+        },
+        {
+          "name": "New England nor'easter",
+          "status": "More than 230,000 lost power in Mass. and NH",
+          "impact": "Gusts of 60-70 mph across Greater Boston, with at least one 70 mph gust at Logan. More than 200 Logan flights cancelled. Saturated soil after the Christmas Eve storm made trees easier to topple. Heavy wet snow forecast for the Adirondacks and Catskills into Tuesday."
         },
         {
           "name": "Ecuador El Niño rains",
           "status": "108 dead nationwide",
-          "impact": "The national risk agency's 27 December report counts 108 dead, 90 injured and two missing across all 24 provinces since the rainy period began. Floods account for about 59% of incidents and landslides 18%. Esmeraldas province remains on alert."
+          "impact": "The risk agency's situation report 168 counts 108 dead, 20 rivers over their banks and about 374,000 people affected. Esmeraldas and San Vicente remain under emergency response."
         },
         {
           "name": "Kinshasa floods, DR Congo",
           "status": "115 dead, 12 missing",
-          "impact": "Four days of rain caused floods and landslides across the capital. The government confirmed the toll; search operations continue."
+          "impact": "A health ministry report puts the week's toll at 115, with 5,600 households affected. The national met agency expects heavy rain to continue until at least February."
+        },
+        {
+          "name": "Paraguay and Mato Grosso do Sul floods",
+          "status": "41 Brazilian municipalities in emergency",
+          "impact": "Paraguay declared a nationwide climate catastrophe on 23 December. Across the border, Mato Grosso do Sul has 41 municipalities under emergency decrees, at least 976 people displaced and two deaths confirmed."
         }
       ],
-      "overview_html": "The far north Queensland low did not become a cyclone: <a href=\"https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756\" target=\"_blank\" rel=\"noopener\">BoM cancelled its cyclone warning</a> and the system is crossing north of Cape Flattery as a tropical low, still carrying a flash-flood threat. Victoria's catastrophic fire rating for Tuesday now <a href=\"https://www.parks.vic.gov.au/news/2026/12/27/21/35/wimmera-and-mallee-park-closures-catastrophic-fire-danger-tuesday-29-december-2026\" target=\"_blank\" rel=\"noopener\">closes every park in the Wimmera and Mallee</a>. In the US, the nor'easter brings <a href=\"https://thecompanychronicle.com/story/noreaster-monday-boston-wind-warning-new-york-60-mph-16-inches-december-28-2026\" target=\"_blank\" rel=\"noopener\">65 mph gust warnings to Boston</a> on Monday, and Ecuador's El Niño rain toll has reached <a href=\"https://mx.ibtimes.com/ecuador-rains-108-dead-9202\" target=\"_blank\" rel=\"noopener\">108</a>.",
+      "overview_html": "Southeast Australia is under its first catastrophic fire day of the season: <a href=\"https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258\" target=\"_blank\" rel=\"noopener\">three Victorian districts</a> and <a href=\"https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242\" target=\"_blank\" rel=\"noopener\">four in South Australia</a> carry the top rating as mid-40s heat meets strong northerlies. In New England, the nor'easter <a href=\"https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/\" target=\"_blank\" rel=\"noopener\">cut power to more than 230,000 customers</a> with gusts near 70 mph at Logan. Floods in <a href=\"https://acritica.net/cidades/chuvas-paraguai-ms-familias-atingidas-municipios-emergencia/\" target=\"_blank\" rel=\"noopener\">Mato Grosso do Sul</a> now put 41 municipalities under emergency decrees.",
       "items": [
         {
-          "source": "The Nightly",
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "Victoria rates the Mallee, Wimmera and South West catastrophic for fire danger",
+          "url": "https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258",
+          "summary": "Three Victorian districts carry the top rating today, the season's first, with mid-40s heat and strong northerlies ahead of a gusty westerly change. Officials say conditions match 9 January, when fires destroyed dozens of homes."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "Four fires erupt in western Victoria as one emergency warning stays active",
+          "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
+          "summary": "Four fires broke out in quick succession on Tuesday afternoon; warnings for Grassmere and Winslow were downgraded to advice. A total fire ban covers Victoria except Gippsland until 11:59 pm."
+        },
+        {
+          "source": "InDaily",
+          "date": "2026-12-29",
+          "headline": "Lightning-sparked desert fire burns as South Australia faces catastrophic danger",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/12/29/desert-fire-as-firefighters-brace-for-catastrophic-day",
+          "summary": "A fire started by lightning is still burning as the Riverland, Murraylands and Upper and Lower South East face catastrophic ratings. Earlier, about 132 CFS volunteers in 43 trucks fought the Pata fires near Loxton."
+        },
+        {
+          "source": "The Boston Globe",
           "date": "2026-12-28",
-          "headline": "BoM cancels the cyclone warning as the far north Queensland low crosses as a tropical low",
-          "url": "https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756",
-          "summary": "The system will not be named Owen, but a severe weather warning stays in place as far south as Port Douglas for gusts to 85 km/h and heavy to locally intense rain. BoM warns of life-threatening flash flooding between Cape Flattery and Wujal Wujal."
+          "headline": "Nor'easter knocks out power to more than 230,000 in Massachusetts and New Hampshire",
+          "url": "https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/",
+          "summary": "Gusts reached 60-70 mph in Greater Boston, including at least one 70 mph gust at Logan, where more than 200 flights were cancelled. More than 87,000 of the outages were in New Hampshire."
         },
         {
-          "source": "Parks Victoria",
-          "date": "2026-12-27",
-          "headline": "Parks Victoria closes all Wimmera and Mallee parks for Tuesday's catastrophic fire danger",
-          "url": "https://www.parks.vic.gov.au/news/2026/12/27/21/35/wimmera-and-mallee-park-closures-catastrophic-fire-danger-tuesday-29-december-2026",
-          "summary": "Campers had to leave by Monday 28 December, and the closures cover every park in both fire weather districts. Northern Country, North Central, South West and Central districts are forecast to reach <a href=\"https://www.parks.vic.gov.au/news/2026/12/27/21/35/wimmera-and-mallee-park-closures-catastrophic-fire-danger-tuesday-29-december-2026\" target=\"_blank\" rel=\"noopener\">extreme fire danger</a>."
-        },
-        {
-          "source": "The Company Chronicle",
+          "source": "Boston 25 News",
           "date": "2026-12-28",
-          "headline": "NWS warns of 65 mph gusts for Boston and Cape Cod as the nor'easter arrives Monday",
-          "url": "https://thecompanychronicle.com/story/noreaster-monday-boston-wind-warning-new-york-60-mph-16-inches-december-28-2026",
-          "summary": "The high wind warning runs from 10 a.m. to 10 p.m. Monday, with outages expected and a chance of moderate coastal flooding at the afternoon tide. Upstate New York could get up to 16 inches of snow."
+          "headline": "National Grid cites gusts over 75 mph that toppled trees and transmission lines",
+          "url": "https://www.boston25news.com/news/local/power-outages-climb-mass-noreasters-whipping-winds-topple-trees-down-wires/XP4JX7WZ3ZG4PGRRNKSUJSQZLY/",
+          "summary": "Soil saturated by the Christmas Eve storm let the wind uproot trees and drop wires across Massachusetts. National Grid positioned about 500 crews for restoration."
         },
         {
-          "source": "ABC7 New York",
-          "date": "2026-12-28",
-          "headline": "High wind warning covers New York City and Long Island for 60 mph gusts",
-          "url": "https://abc7ny.com/live-updates/nyc-noreaster-live-updates-flood-watch-wind-rain/20197312/",
-          "summary": "The warning also covers coastal Connecticut and parts of northeast New Jersey. Gov. Hochul warned of up to 2 inches of rain, and the NWS says <a href=\"https://abc7ny.com/live-updates/nyc-noreaster-live-updates-flood-watch-wind-rain/20197312/\" target=\"_blank\" rel=\"noopener\">widespread power outages are possible</a> in southeast New York."
-        },
-        {
-          "source": "IBTimes",
-          "date": "2026-12-27",
-          "headline": "Ecuador's El Niño rain death toll reaches 108",
-          "url": "https://mx.ibtimes.com/ecuador-rains-108-dead-9202",
-          "summary": "The national risk agency's 27 December report lists 90 injured and two missing across all 24 provinces. Floods make up about 59% of recorded incidents and landslides about 18%."
+          "source": "A Crítica",
+          "date": "2026-12-23",
+          "headline": "Mato Grosso do Sul reaches 41 municipalities under flood emergency decrees",
+          "url": "https://acritica.net/cidades/chuvas-paraguai-ms-familias-atingidas-municipios-emergencia/",
+          "summary": "The state counts at least 976 people out of their homes and two deaths from El Niño rains. The governor's 180-day emergency decree covers the whole state."
         }
       ]
     },
     "renewables": {
-      "overview_html": "Italy dominated the week's auctions. Terna's 2028 capacity market <a href=\"http://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/\" target=\"_blank\" rel=\"noopener\">awarded 12 GW of nominal battery storage</a>, about 70% of new contracted capacity, and the first definitive FER-X round <a href=\"https://taiyangnews.info/markets/italy-awards-5-gw-solar-wind-fer-x-auction\" target=\"_blank\" rel=\"noopener\">allocated 5.1 GW of solar and onshore wind</a>. In India, SECI's latest assured peak-power tender <a href=\"http://www.pv-magazine-india.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/\" target=\"_blank\" rel=\"noopener\">cleared at INR 6.12-6.15/kWh</a>.",
+      "overview_html": "Holiday-week renewables news is thin. The weather-driven story is South Australia, where <a href=\"https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242\" target=\"_blank\" rel=\"noopener\">SA Power Networks warned 75,000 customers</a> of possible last-resort power cuts on a catastrophic fire day. In China, a <a href=\"https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-22-2026\" target=\"_blank\" rel=\"noopener\">720 MW offshore solar project in Tianjin</a> with 800 MWh of storage was selected for direct supply.",
       "items": [
         {
-          "source": "pv magazine",
-          "date": "2026-12-23",
-          "headline": "Italy's 2028 capacity auction awards 12 GW of battery storage",
-          "url": "http://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
-          "summary": "Terna's auction on 21-22 December awarded about 4.5 GW of derated capacity to batteries, roughly 70% of new capacity. A four-hour battery in the north can earn almost <a href=\"http://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/\" target=\"_blank\" rel=\"noopener\">five times as much per megawatt</a> as one in the south."
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "SA Power Networks warns 75,000 customers of possible last-resort power cuts",
+          "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+          "summary": "The warning comes as the Riverland, Murraylands and Upper and Lower South East face catastrophic fire danger, with mid-40s heat and winds forecast up to 100 km/h. Total fire bans cover eight South Australian districts."
         },
         {
           "source": "TaiyangNews",
-          "date": "2026-12-24",
-          "headline": "Italy's FER-X auction awards 5.1 GW of solar and onshore wind",
-          "url": "https://taiyangnews.info/markets/italy-awards-5-gw-solar-wind-fer-x-auction",
-          "summary": "GSE accepted 386 of 494 bids: about 3.4 GW of solar, 254 MW of NZIA-compliant solar and 1.4 GW of onshore wind. Projects are due to start construction in 2027 and come online in 2028-29."
-        },
-        {
-          "source": "pv magazine India",
-          "date": "2026-12-28",
-          "headline": "SECI's 1.2 GW assured peak-power tender clears at INR 6.12-6.15/kWh",
-          "url": "http://www.pv-magazine-india.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/",
-          "summary": "The 23 December auction for four hours of daily peak supply (4,800 MWh) drew 4,605 MW of bids, 3.8 times the volume. KPI Green bid lowest, and tariffs came in slightly above August's FDRE-IX round."
+          "date": "2026-12-22",
+          "headline": "Tianjin selects a 720 MW offshore solar project with 200 MW/800 MWh storage",
+          "url": "https://taiyangnews.info/markets/china-solar-pv-news-snippets-december-22-2026",
+          "summary": "Tianjin Bohua Chemical Development plans the offshore PV plant and four-hour battery in the Nangang Industrial Zone with dedicated transmission for direct supply."
         }
       ]
     },
     "science": {
-      "overview_html": "A quiet holiday week for new papers, with both items on the South Asian monsoon. An npj study finds <a href=\"https://www.nature.com/articles/s41612-026-01646-8\" target=\"_blank\" rel=\"noopener\">CMIP6 models miss how Indian Ocean warming shifts the monsoon north</a>, and an Earth's Future paper projects <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008619\" target=\"_blank\" rel=\"noopener\">stronger cross-equatorial monsoon winds and rainfall</a> by 2100.",
+      "overview_html": "A quiet week for new papers. The main result is a <a href=\"https://www.eurekalert.org/news-releases/1157352\" target=\"_blank\" rel=\"noopener\">typhoon study</a> showing that adding a physics-based 'fullness' index to deep-learning intensity models cuts central-pressure errors by up to 25% without new observations or larger networks.",
       "items": [
         {
-          "source": "npj Climate and Atmospheric Science",
-          "date": "2026-12-21",
-          "headline": "CMIP6 models miss the link between Indian Ocean warming and a northward monsoon shift",
-          "url": "https://www.nature.com/articles/s41612-026-01646-8",
-          "summary": "The study finds the models do not reproduce how Indian Ocean warming moves the South Asian monsoon north. The authors trace the gap to poorly represented ocean-atmosphere moisture exchange.",
-          "meta": "npj Climate and Atmospheric Science"
-        },
-        {
-          "source": "Earth's Future",
-          "date": "2026-12-26",
-          "headline": "Indian summer monsoon cross-equatorial winds strengthen markedly under warming",
-          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008619",
-          "summary": "The paper projects a substantial rise in Indian summer monsoon rainfall by 2100 under two medium-emission scenarios, alongside stronger cross-equatorial winds.",
-          "meta": "Sagar et al. · Earth's Future"
+          "source": "EurekAlert",
+          "date": "2026-12-28",
+          "headline": "Adding storm fullness to deep-learning models cuts typhoon pressure errors by up to 25%",
+          "url": "https://www.eurekalert.org/news-releases/1157352",
+          "summary": "Fullness, defined as 1 minus RMW/R17, measures how much of the circulation strong winds fill; adding it cut maximum-wind errors by up to 23%. Gains for rapidly intensifying storms were smaller, up to 12% for pressure and 15% for wind."
         }
       ]
     },
     "industry": {
-      "items": [
-        {
-          "date": "2026-12-26",
-          "title": "Met Office and Turing release FastNet v2.0 with 13% lower error than their global model",
-          "body_html": "The graph-transformer model produces 10-day deterministic forecasts at about 31 km and now predicts total precipitation. The <a href=\"https://arxiv.org/abs/2612.26768\" target=\"_blank\" rel=\"noopener\">technical paper</a> reports about 13% lower RMSE on average than the Met Office Global Model, but verifies FastNet against ERA5 and the physics model against its own analysis, and the physics model still wins at short lead times. It is released for research use only.",
-          "source_html": "<a href=\"https://www.chaincatcher.com/en/article/2315585\">ChainCatcher</a>"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Met Éireann's AI lead says AI models now beat physics models nearly every time",
-          "body_html": "Alan Hally, who leads the Irish service's AI team, told <a href=\"https://thejournal.ie/ai-weather-forecasting-met-eireann-7252969-Dec2026\" target=\"_blank\" rel=\"noopener\">TheJournal.ie</a> that forecasters used AI models to track two recent storms.",
-          "source_html": "<a href=\"https://thejournal.ie/ai-weather-forecasting-met-eireann-7252969-Dec2026\">TheJournal.ie</a>"
-        }
-      ]
+      "items": []
     }
   }
 }
