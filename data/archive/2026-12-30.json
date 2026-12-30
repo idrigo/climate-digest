@@ -1,0 +1,153 @@
+{
+  "digest_date": "2026-12-30",
+  "metar": "DIGEST 300700Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "<a href=\"https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report\" target=\"_blank\" rel=\"noopener\">World Weather Attribution</a> found climate change made 19 of the 24 extreme events it studied in 2026 more intense. It also tied record northern-summer heat stress to about <a href=\"https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/\" target=\"_blank\" rel=\"noopener\">50,000 excess deaths</a>. Copernicus has 2026 as <a href=\"https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels\" target=\"_blank\" rel=\"noopener\">second-warmest so far</a>, with its annual verdict due on 14 January.",
+      "items": [
+        {
+          "source": "Al Jazeera",
+          "date": "2026-12-29",
+          "headline": "World Weather Attribution links climate change to 19 of 24 extreme events studied in 2026",
+          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
+          "summary": "Two studies were inconclusive and three found no change. WWA says record heat stress hit more than 44% of analysed cities in the northern summer and <a href=\"https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/\" target=\"_blank\" rel=\"noopener\">contributed to about 50,000 heat-related excess deaths</a>, two-thirds of them caused by warming."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "California atmospheric river storms",
+          "status": "Sierra blizzard warning, through 2 January",
+          "impact": "Forecasts call for 6-12 feet of Sierra snow and 4-8 inches of rain in parts of Los Angeles, heaviest on New Year's Day. Gusts to 90 mph possible in the Bay Area. LA County issued burn-scar evacuation warnings; Palisades Tahoe and Kirkwood closed."
+        },
+        {
+          "name": "US East Coast nor'easter aftermath",
+          "status": "At least 5 dead, outages persist",
+          "impact": "Up to 2 feet of snow; outages peaked near 600,000 customers across several states. Virginia had more than 250,000 without power on Monday, and West Virginia declared an emergency in 15 counties."
+        },
+        {
+          "name": "Southeast Australia fire danger",
+          "status": "Warnings downgraded after catastrophic day",
+          "impact": "Victoria contained more than 50 fires with no homes confirmed lost. The cool change brings gusty, shifting winds and a dry-lightning risk."
+        }
+      ],
+      "overview_html": "California faces a run of storms into the new year, with <a href=\"https://krmg.com/2026/12/29/massive-storm-moves-into-california-with-blizzard-conditions-and-heavy-rain-likely/\" target=\"_blank\" rel=\"noopener\">6 to 12 feet of Sierra snow</a> and up to 8 inches of rain in parts of Los Angeles. In the East, the nor'easter has <a href=\"https://npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast\" target=\"_blank\" rel=\"noopener\">killed at least five</a> and left <a href=\"https://virginiamercury.com/2026/12/28/noreaster-slams-virginia-with-heaps-of-snow-and-strong-winds-leaves-over-250000-without-power/\" target=\"_blank\" rel=\"noopener\">more than 250,000 Virginia customers</a> without power. Victoria came through its catastrophic fire day with <a href=\"https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584\" target=\"_blank\" rel=\"noopener\">no homes confirmed lost</a>.",
+      "items": [
+        {
+          "source": "AP",
+          "date": "2026-12-29",
+          "headline": "Blizzard warnings cover the Sierra as a large storm moves into California",
+          "url": "https://krmg.com/2026/12/29/massive-storm-moves-into-california-with-blizzard-conditions-and-heavy-rain-likely/",
+          "summary": "Some places could get 6 to 12 feet of snow by the end of the week and parts of Los Angeles 4 to 8 inches of rain, heaviest on Friday. Gusts could reach 90 mph in the Bay Area, and flooding had started north of San Francisco."
+        },
+        {
+          "source": "CNN",
+          "date": "2026-12-29",
+          "headline": "El Niño storm train threatens California with flooding and up to 11 feet of snow",
+          "url": "https://www.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
+          "summary": "Back-to-back Pacific systems are lined up through New Year's weekend, bringing flood risk at low elevations and very heavy snow in the high Sierra."
+        },
+        {
+          "source": "NPR",
+          "date": "2026-12-29",
+          "headline": "Nor'easter leaves at least five dead along the East Coast",
+          "url": "https://npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+          "summary": "Most deaths involved falling trees. Hundreds of thousands of customers were still without power after the storm moved out."
+        },
+        {
+          "source": "Virginia Mercury",
+          "date": "2026-12-28",
+          "headline": "Nor'easter cuts power to more than 250,000 Virginia customers",
+          "url": "https://virginiamercury.com/2026/12/28/noreaster-slams-virginia-with-heaps-of-snow-and-strong-winds-leaves-over-250000-without-power/",
+          "summary": "Appalachian Power reported 140,000 outages and Dominion Energy more than 120,000 by 10 am Monday. State police handled 243 crashes in under 14 hours, and the southwest got more snow than forecast."
+        },
+        {
+          "source": "CNN",
+          "date": "2026-12-28",
+          "headline": "Bomb cyclone drops up to 2 feet of snow and knocks out power to 600,000",
+          "url": "https://localnews8.com/news/national-world/cnn-national/2026/12/28/bomb-cyclone-noreaster-dumps-2-feet-of-snow-knocks-out-power-for-600000-customers/",
+          "summary": "The storm deepened rapidly as it moved up the coast, and the 600,000 outage figure covers several states."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-29",
+          "headline": "Victoria contains more than 50 fires with no homes confirmed lost",
+          "url": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584",
+          "summary": "Emergency warnings for Kiata, Grassmere, Winslow and Cressy were cut to advice level. The Bureau of Meteorology said a cool change would bring better conditions on Wednesday."
+        },
+        {
+          "source": "South West Local News",
+          "date": "2026-12-29",
+          "headline": "Wind shift pushes the Winslow fire into a gully break and crews halt it",
+          "url": "https://southwestlocalnews.com.au/2026/12/29/watch-volunteers-praised-as-crews-halt-catastrophic-day-blaze-at-winslow/",
+          "summary": "No homes, major assets or livestock were lost, though fencing and pasture were damaged. Powerlines are an early suspected cause."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Scotland's 1.08 GW <a href=\"https://www.offshorewind.biz/2026/12/28/first-power-at-scotlands-11-gw-inch-cape-offshore-wind-project-reaches-uk\" target=\"_blank\" rel=\"noopener\">Inch Cape</a> offshore wind farm sent first power to the grid on 24 December. India's year-end review shows <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2250039\" target=\"_blank\" rel=\"noopener\">51.69 GW of renewables</a> added from January to November, 44.73 GW of it solar.",
+      "items": [
+        {
+          "source": "offshoreWIND.biz",
+          "date": "2026-12-28",
+          "headline": "Scotland's 1.08 GW Inch Cape wind farm delivers first power",
+          "url": "https://www.offshorewind.biz/2026/12/28/first-power-at-scotlands-11-gw-inch-cape-offshore-wind-project-reaches-uk",
+          "summary": "The first of 72 Vestas 15 MW turbines exported power on 24 December. Cadeler's Wind Mover will keep installing turbines until September 2027, with full commercial operation due in late 2027."
+        },
+        {
+          "source": "MNRE (PIB)",
+          "date": "2026-12-25",
+          "headline": "India adds 51.69 GW of renewable capacity from January to November",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2250039",
+          "summary": "Solar made up 44.73 GW and wind 5.26 GW, against 44.58 GW in the same months of 2025. Non-fossil sources now hold 55.9% of India's 569.35 GW installed capacity."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "Holiday-week arXiv listings carry three ML papers. <a href=\"https://arxiv.org/abs/2612.41805\" target=\"_blank\" rel=\"noopener\">HITS-G</a> changes how tropical cyclones appear in training data so a global ML model keeps compact inner-core winds. <a href=\"https://arxiv.org/abs/2612.40933\" target=\"_blank\" rel=\"noopener\">SGDG-MRE</a> fuses satellite and radar for longer-lead heavy-rain nowcasts.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-25",
+          "headline": "HITS-G keeps compact tropical cyclone cores that other ML weather models smooth out",
+          "url": "https://arxiv.org/abs/2612.41805",
+          "meta": "Zeyi Niu et al. · arXiv physics.ao-ph",
+          "summary": "The authors improve tropical cyclone representation in the training data of a graph-network and Transformer global model. Its near-surface wind forecasts resolve inner-core structure missed by other MLWP models, which bears on wind and marine hazard products."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-24",
+          "headline": "Satellite-guided mixture of radar experts improves heavy-rain nowcasts at longer leads",
+          "url": "https://arxiv.org/abs/2612.40933",
+          "meta": "Qifeng Zhou et al. · arXiv",
+          "summary": "The model fuses radar and satellite inputs and is tested on the SEVIR and MMGD datasets. Gains are largest at longer lead times and for strong precipitation."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-28",
+          "headline": "Deep-learning detector flags tropical cyclone recurvature in satellite image sequences",
+          "url": "https://arxiv.org/html/2612.46806",
+          "meta": "arXiv cs.CV",
+          "summary": "The framework treats recurving as a temporal anomaly and is evaluated on twelve cyclones over the Bay of Bengal and Arabian Sea, a small test set."
+        }
+      ]
+    },
+    "industry": {
+      "items": [
+        {
+          "date": "2026-12-28",
+          "title": "Vega-C puts six IRIDE radar satellites in orbit, taking Italy's network to 45",
+          "body_html": "Flight VV31 lifted off from Kourou at 09:44 UTC and <a href=\"https://cnes.fr/sites/default/files/2026-12/CP041-2026_-_Succes_VV31.pdf\" target=\"_blank\" rel=\"noopener\">placed all six</a> Thales Alenia Space-built SAR satellites in orbit. Italy's IRIDE constellation now <a href=\"https://beyondtmrw.org/article/six-radar-satellites-lift-italy-s-iride-network-to-45-craft-in-orbit\" target=\"_blank\" rel=\"noopener\">counts 45 spacecraft</a>, adding government all-weather radar imagery used for flood and hazard monitoring.",
+          "source_html": "<a href=\"https://satnews.com/2026/12/28/vega-c-deploys-six-nimbus-sar-satellites-for-italys-iride-constellation/\">SatNews</a>"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "GribStream says its weather API grew from 44 to 215 datasets in 2026",
+          "body_html": "Model-data API vendor <a href=\"https://gribstream.com/news\" target=\"_blank\" rel=\"noopener\">GribStream</a> says its catalogue reached 215 datasets by 27 December, up from 44 in March. It also reports NOAA plans NBM v5.2, with better snowfall, ice and precipitation guidance, for January 2027; an <a href=\"https://www.weather.gov/mdl/nbm_text?ele=nbx&sta=kdeq\" target=\"_blank\" rel=\"noopener\">MDL page</a> had targeted the end of November.",
+          "source_html": "<a href=\"https://gribstream.com/news\">GribStream</a>"
+        }
+      ]
+    }
+  }
+}
