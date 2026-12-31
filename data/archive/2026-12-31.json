@@ -1,0 +1,151 @@
+{
+  "digest_date": "2026-12-31",
+  "metar": "DIGEST 310700Z DEC26 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "Year-end tallies are starting to come in. Weather.com <a href=\"https://weather.com/2026/12/30/news/climate/record-warmest-year-us-cities-2026\" target=\"_blank\" rel=\"noopener\">lists more than 50 US cities</a> that have locked in their warmest year on record. A Phobos meteorologist <a href=\"https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640\" target=\"_blank\" rel=\"noopener\">expects Russia to beat its 2020 record</a>, though Rosgidromet has not yet ruled. The global ranking for 2026 waits on Copernicus on 14 January.",
+      "items": [
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-30",
+          "headline": "More than 50 US cities lock in their warmest year on record in 2026",
+          "url": "https://weather.com/2026/12/30/news/climate/record-warmest-year-us-cities-2026",
+          "summary": "The count comes from station records with one day of the year left. NOAA's official US and global annual rankings are due in mid-January."
+        },
+        {
+          "source": "The Moscow Times",
+          "date": "2026-12-30",
+          "headline": "Forecaster expects 2026 to be Russia's hottest year on record",
+          "url": "https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640",
+          "summary": "A meteorologist at the Phobos weather centre says 2026 will beat the record set in 2020. Rosgidromet's official assessment is still pending."
+        }
+      ]
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "California atmospheric river storms",
+          "status": "Threat shifting to Southern California",
+          "impact": "Santa Cruz County got nearly 6 inches overnight, with evacuations along the San Lorenzo River and up to about 92,000 customers without power. Sierra blizzard warnings run through Saturday. LA burn-scar evacuation warnings cover 6 pm Wednesday to 8 am Saturday 2 January."
+        },
+        {
+          "name": "Western Australia heatwave",
+          "status": "Extreme in the Kimberley, through 2 Jan",
+          "impact": "BoM heatwave warning IDW21013 rates the Kimberley extreme and the Pilbara, Gascoyne and North Interior severe."
+        },
+        {
+          "name": "Tasmania dry-lightning fires",
+          "status": "At least 5 fires in the south-west",
+          "impact": "About 7,000 lightning strikes overnight, mostly over remote south-west wilderness. The South Coast Track is closed and more fires are expected to show up in the coming days."
+        },
+        {
+          "name": "US Northeast nor'easter aftermath",
+          "status": "At least 6 dead, outages linger",
+          "impact": "Outages peaked above 650,000 customers. Four of the deaths were in Virginia, and thousands in New Hampshire were still without power on Wednesday."
+        }
+      ],
+      "overview_html": "California's storms dropped <a href=\"https://en.sedaily.com/world/2026/12/31/california-storm-dumps-a-month-of-rain-in-a-day-cuts-power\" target=\"_blank\" rel=\"noopener\">about a month of rainy-season rain in a day</a> on parts of the coast and cut power to <a href=\"https://english.news.cn/northamerica/20261231/0551fe22a44748cf851b77b7e19582f8/c.html\" target=\"_blank\" rel=\"noopener\">nearly 92,000 customers</a>, with the heaviest rain now moving south. Los Angeles County has <a href=\"https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/\" target=\"_blank\" rel=\"noopener\">debris-flow evacuation warnings</a> in force through 2 January. In Australia, <a href=\"https://abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330\" target=\"_blank\" rel=\"noopener\">7,000 lightning strikes</a> started fires in Tasmania's south-west while an extreme heatwave covers the Kimberley.",
+      "items": [
+        {
+          "source": "Seoul Economic Daily",
+          "date": "2026-12-31",
+          "headline": "California storm drops a month of rain in a day and cuts power to 85,000",
+          "url": "https://en.sedaily.com/world/2026/12/31/california-storm-dumps-a-month-of-rain-in-a-day-cuts-power",
+          "summary": "PowerOutage.us counted 25,526 customers out in Santa Cruz County and 21,255 in Monterey County early Wednesday. An NWS meteorologist said the coast got nearly a month of rainy-season rain in a single day."
+        },
+        {
+          "source": "Xinhua",
+          "date": "2026-12-31",
+          "headline": "Evacuations ordered along the San Lorenzo River as the storm moves south",
+          "url": "https://english.news.cn/northamerica/20261231/0551fe22a44748cf851b77b7e19582f8/c.html",
+          "summary": "Orders covered Paradise Park and Soquel Village and later part of Aptos Creek. PG&E said about 130,000 customers had lost power since Tuesday and about 75,000 were still out on Wednesday morning."
+        },
+        {
+          "source": "Yahoo News",
+          "date": "2026-12-30",
+          "headline": "Sierra-at-Tahoe measures 32 inches of snow in 12 hours",
+          "url": "https://www.yahoo.com/news/weather-news/articles/atmospheric-river-floods-northern-california-133247678.html",
+          "summary": "The resort closed on Wednesday. NWS forecasts call for 6 to 12 feet at the highest Sierra elevations, with blizzard warnings in place through Saturday."
+        },
+        {
+          "source": "WestsideToday",
+          "date": "2026-12-30",
+          "headline": "Los Angeles issues burn-scar evacuation warnings through 2 January",
+          "url": "https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/",
+          "summary": "The county debris-flow forecast runs from 6 pm Wednesday to 8 am Saturday and names the Palisades, Franklin and Sunset burn scars. Warnings also cover Malibu, Topanga and Calabasas."
+        },
+        {
+          "source": "ABC News",
+          "date": "2026-12-30",
+          "headline": "Dry lightning starts at least five fires in Tasmania's south-west",
+          "url": "https://abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330",
+          "summary": "BoM recorded about 7,000 lightning strikes across the state overnight, mostly in the south-west. The South Coast Track was closed as a precaution."
+        },
+        {
+          "source": "NBC News",
+          "date": "2026-12-30",
+          "headline": "Nor'easter death toll rises to at least six",
+          "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+          "summary": "Four of the deaths were in Virginia, two of them in storm-related crashes. The storm put an estimated 60 million people under flood alerts."
+        },
+        {
+          "source": "Insurance Journal",
+          "date": "2026-12-29",
+          "headline": "Nor'easter outages peaked at 650,000 homes and businesses",
+          "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm",
+          "summary": "Outages were concentrated in Virginia, West Virginia, Maine and Massachusetts as the storm weakened toward Canada."
+        },
+        {
+          "source": "Saudi Gazette",
+          "date": "2026-12-28",
+          "headline": "El Niño-linked heat kills 13 in southern Bolivia",
+          "url": "https://saudigazette.com.sa/article/667263/world/el-nino-linked-heat-kills-13-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+          "summary": "Officials are still checking whether heat directly caused every death. Separately, floods in La Paz killed nine people and Paraguay evacuated a town."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "A quiet holiday week. Strong wind and clear skies pushed <a href=\"https://spglobal.com/energy/en/news-research/latest-news/energy-transition/122826-stiff-winds-clear-skies-push-texas-power-prices-deep-into-negative-numbers\" target=\"_blank\" rel=\"noopener\">ERCOT hub prices below zero for eight hours</a> on 26 December. In Chile, regulators approved Copenhagen Infrastructure Partners' <a href=\"https://www.ess-news.com/2026/12/30/chile-approves-3-83-gwh-battery-storage-project-paired-with-wind-and-solar/\" target=\"_blank\" rel=\"noopener\">Llanura Solar hybrid project</a> with about 3.8 GWh of batteries.",
+      "items": [
+        {
+          "source": "S&P Global",
+          "date": "2026-12-28",
+          "headline": "Wind and solar push ERCOT real-time prices below zero over Christmas",
+          "url": "https://spglobal.com/energy/en/news-research/latest-news/energy-transition/122826-stiff-winds-clear-skies-push-texas-power-prices-deep-into-negative-numbers",
+          "summary": "Systemwide hub real-time prices were negative for eight hours on 26 December and seven hours on 25 December, and the on-peak average was near zero."
+        },
+        {
+          "source": "ESS News",
+          "date": "2026-12-30",
+          "headline": "Chile approves a 3.83 GWh battery paired with wind and solar",
+          "url": "https://www.ess-news.com/2026/12/30/chile-approves-3-83-gwh-battery-storage-project-paired-with-wind-and-solar/",
+          "summary": "The Antofagasta regional commission cleared CIP's Llanura Solar project unanimously. Construction is set to begin in April 2029 and finish in March 2031."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "Holiday-week output is thin. An <a href=\"https://arxiv.org/abs/2612.44662\" target=\"_blank\" rel=\"noopener\">arXiv preprint</a> finds that adding a physics-guided loss on the regional rainfall total lifts a CNN's all-India monsoon skill score from +0.06 to +0.17. A <a href=\"https://www.eurekalert.org/news-releases/1157476\" target=\"_blank\" rel=\"noopener\">new study</a> identifies three seasonal windows for using ocean thermal memory in global temperature prediction.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-28",
+          "headline": "Physics-guided loss lifts ML skill for grid-scale Indian monsoon rainfall",
+          "url": "https://arxiv.org/abs/2612.44662",
+          "meta": "arXiv physics.ao-ph",
+          "summary": "The authors test ML models on June-September gridded rainfall across India. Penalising errors in the all-India total raises a convolutional network's skill score from +0.06 to +0.17 (p=0.035)."
+        },
+        {
+          "source": "EurekAlert",
+          "date": "2026-12-28",
+          "headline": "Study finds three seasonal windows for using ocean thermal memory in temperature forecasts",
+          "url": "https://www.eurekalert.org/news-releases/1157476",
+          "meta": "Ocean-Land-Atmosphere Research",
+          "summary": "The work identifies three windows across the seasons for drawing on the ocean's thermal memory, with the aim of improving longer-range global surface temperature forecasts."
+        }
+      ]
+    },
+    "industry": {
+      "items": []
+    }
+  }
+}
