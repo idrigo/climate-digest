@@ -1,146 +1,155 @@
 {
-  "digest_date": "2026-12-31",
-  "metar": "DIGEST 310700Z DEC26 · ROLLING 72H WINDOW",
+  "digest_date": "2027-01-01",
+  "metar": "DIGEST 010700Z JAN27 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "Year-end tallies are starting to come in. Weather.com <a href=\"https://weather.com/2026/12/30/news/climate/record-warmest-year-us-cities-2026\" target=\"_blank\" rel=\"noopener\">lists more than 50 US cities</a> that have locked in their warmest year on record. A Phobos meteorologist <a href=\"https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640\" target=\"_blank\" rel=\"noopener\">expects Russia to beat its 2020 record</a>, though Rosgidromet has not yet ruled. The global ranking for 2026 waits on Copernicus on 14 January.",
-      "items": [
-        {
-          "source": "The Weather Channel",
-          "date": "2026-12-30",
-          "headline": "More than 50 US cities lock in their warmest year on record in 2026",
-          "url": "https://weather.com/2026/12/30/news/climate/record-warmest-year-us-cities-2026",
-          "summary": "The count comes from station records with one day of the year left. NOAA's official US and global annual rankings are due in mid-January."
-        },
-        {
-          "source": "The Moscow Times",
-          "date": "2026-12-30",
-          "headline": "Forecaster expects 2026 to be Russia's hottest year on record",
-          "url": "https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640",
-          "summary": "A meteorologist at the Phobos weather centre says 2026 will beat the record set in 2020. Rosgidromet's official assessment is still pending."
-        }
-      ]
+      "overview_html": "A quiet holiday week for climate datasets and policy, with nothing new that meets the bar. The Met Office has said its <a href=\"https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2026-will-be-the-uks-warmest-year-on-record\" target=\"_blank\" rel=\"noopener\">full provisional 2026 UK statistics</a> follow on 4 January, and Rosgidromet's annual assessment is due early in 2027 after a forecaster called 2026 <a href=\"https://themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640\" target=\"_blank\" rel=\"noopener\">Russia's likely hottest year</a>. Global annual rankings from Copernicus, NOAA and NASA are expected in mid-January.",
+      "items": []
     },
     "weather": {
       "major_events": [
         {
-          "name": "California atmospheric river storms",
-          "status": "Threat shifting to Southern California",
-          "impact": "Santa Cruz County got nearly 6 inches overnight, with evacuations along the San Lorenzo River and up to about 92,000 customers without power. Sierra blizzard warnings run through Saturday. LA burn-scar evacuation warnings cover 6 pm Wednesday to 8 am Saturday 2 January."
+          "name": "Southern California New Year's storm",
+          "status": "WPC high risk of flash flooding, 1 Jan",
+          "impact": "High risk covers central and southern LA County, southwest San Bernardino and southern Ventura counties. Evacuation warnings cover LA burn scars, with mandatory orders for 227 properties in the city of Los Angeles, mostly near the Palisades scar, until 8 am Saturday. The Rose Parade moved to 2 January."
         },
         {
-          "name": "Western Australia heatwave",
-          "status": "Extreme in the Kimberley, through 2 Jan",
-          "impact": "BoM heatwave warning IDW21013 rates the Kimberley extreme and the Pilbara, Gascoyne and North Interior severe."
+          "name": "Storm Eric, UK and France",
+          "status": "Snow, ice and gales on New Year's Day",
+          "impact": "Met Office warnings for snow and ice in northern England and Scotland on New Year's Eve, then snow and wind for Wales, the southern Midlands and central southern England on Friday. Météo-France expects gusts above 100 km/h on the Atlantic coast."
         },
         {
-          "name": "Tasmania dry-lightning fires",
-          "status": "At least 5 fires in the south-west",
-          "impact": "About 7,000 lightning strikes overnight, mostly over remote south-west wilderness. The South Coast Track is closed and more fires are expected to show up in the coming days."
+          "name": "Northern WA heatwave",
+          "status": "Kimberley and North Interior, through 2 Jan",
+          "impact": "WA Health warned of exceptionally hot nights in Broome, Bidyadanga, Derby and Kalumburu as the heat intensified this week."
         },
         {
-          "name": "US Northeast nor'easter aftermath",
-          "status": "At least 6 dead, outages linger",
-          "impact": "Outages peaked above 650,000 customers. Four of the deaths were in Virginia, and thousands in New Hampshire were still without power on Wednesday."
+          "name": "Northern Australia tropical lows",
+          "status": "Two lows could become cyclones this week",
+          "impact": "BoM is watching one low near the NT's Top End and one near the Solomon Islands. The next names on the Australian list are Owen and Peta."
         }
       ],
-      "overview_html": "California's storms dropped <a href=\"https://en.sedaily.com/world/2026/12/31/california-storm-dumps-a-month-of-rain-in-a-day-cuts-power\" target=\"_blank\" rel=\"noopener\">about a month of rainy-season rain in a day</a> on parts of the coast and cut power to <a href=\"https://english.news.cn/northamerica/20261231/0551fe22a44748cf851b77b7e19582f8/c.html\" target=\"_blank\" rel=\"noopener\">nearly 92,000 customers</a>, with the heaviest rain now moving south. Los Angeles County has <a href=\"https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/\" target=\"_blank\" rel=\"noopener\">debris-flow evacuation warnings</a> in force through 2 January. In Australia, <a href=\"https://abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330\" target=\"_blank\" rel=\"noopener\">7,000 lightning strikes</a> started fires in Tasmania's south-west while an extreme heatwave covers the Kimberley.",
+      "overview_html": "The Weather Prediction Center has put parts of Los Angeles under a <a href=\"https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/\" target=\"_blank\" rel=\"noopener\">rare high risk of excessive rainfall</a> for New Year's Day, and the <a href=\"https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm\" target=\"_blank\" rel=\"noopener\">Rose Parade was postponed</a> for the first time in its history. In the UK, <a href=\"https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued\" target=\"_blank\" rel=\"noopener\">Storm Eric</a> brings snow and ice into the new year while <a href=\"https://thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h\" target=\"_blank\" rel=\"noopener\">France braces for gusts above 100 km/h</a>. Floods have <a href=\"https://english.news.cn/20261231/89479a9e4413412aa8bf1c9eb5f3ae96/c.html\" target=\"_blank\" rel=\"noopener\">killed 26 people in Tanzania</a>.",
       "items": [
         {
-          "source": "Seoul Economic Daily",
-          "date": "2026-12-31",
-          "headline": "California storm drops a month of rain in a day and cuts power to 85,000",
-          "url": "https://en.sedaily.com/world/2026/12/31/california-storm-dumps-a-month-of-rain-in-a-day-cuts-power",
-          "summary": "PowerOutage.us counted 25,526 customers out in Santa Cruz County and 21,255 in Monterey County early Wednesday. An NWS meteorologist said the coast got nearly a month of rainy-season rain in a single day."
+          "source": "NBC Los Angeles",
+          "date": "2026-12-30",
+          "headline": "WPC puts central and southern LA County under a high risk of flash flooding",
+          "url": "https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/",
+          "summary": "The top-tier risk also covers southwest San Bernardino and southern Ventura counties, with moderate risk in Orange, Riverside and northern LA County. The NWS warned of flash flooding, debris flows, mudslides and rockslides as the storm peaks on 1 January."
         },
         {
-          "source": "Xinhua",
-          "date": "2026-12-31",
-          "headline": "Evacuations ordered along the San Lorenzo River as the storm moves south",
-          "url": "https://english.news.cn/northamerica/20261231/0551fe22a44748cf851b77b7e19582f8/c.html",
-          "summary": "Orders covered Paradise Park and Soquel Village and later part of Aptos Creek. PG&E said about 130,000 customers had lost power since Tuesday and about 75,000 were still out on Wednesday morning."
+          "source": "NBC Palm Springs",
+          "date": "2026-12-30",
+          "headline": "Rose Parade postponed to 2 January, a first in its history",
+          "url": "https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm",
+          "summary": "Organisers moved the parade because of the storm forecast for Southern California. It has been cancelled four times, most recently in 2021, but never postponed. The Rose Bowl game was expected to go ahead on 1 January."
         },
         {
           "source": "Yahoo News",
           "date": "2026-12-30",
-          "headline": "Sierra-at-Tahoe measures 32 inches of snow in 12 hours",
-          "url": "https://www.yahoo.com/news/weather-news/articles/atmospheric-river-floods-northern-california-133247678.html",
-          "summary": "The resort closed on Wednesday. NWS forecasts call for 6 to 12 feet at the highest Sierra elevations, with blizzard warnings in place through Saturday."
+          "headline": "Los Angeles orders evacuations for 227 properties near the Palisades burn scar",
+          "url": "https://www.yahoo.com/news/articles/evacuation-warnings-issued-palisades-hurst-214944338.html",
+          "summary": "Evacuation warnings cover several LA burn-scar neighbourhoods ahead of the storm, with the mandatory orders in force until 8 am Saturday. <a href=\"https://www.nbclosangeles.com/weather-news/california-storms-flooding-forecast-new-years-live-updates/3987225/\" target=\"_blank\" rel=\"noopener\">NBC's live coverage</a> tracks the rain as it moves in."
         },
         {
-          "source": "WestsideToday",
+          "source": "ITV News",
           "date": "2026-12-30",
-          "headline": "Los Angeles issues burn-scar evacuation warnings through 2 January",
-          "url": "https://westsidetoday.com/2026/12/30/westside-flood-watch-and-evacuation-warnings-for-new-years-storm/",
-          "summary": "The county debris-flow forecast runs from 6 pm Wednesday to 8 am Saturday and names the Palisades, Franklin and Sunset burn scars. Warnings also cover Malibu, Topanga and Calabasas."
+          "headline": "Storm Eric brings snow and ice warnings across the UK for New Year",
+          "url": "https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued",
+          "summary": "Warnings cover snow and ice in northern England and Scotland on New Year's Eve morning, then snow and wind in southern England and Wales on New Year's Day. The Met Office expects snow over Wales, the southern Midlands and central southern England early on Friday, <a href=\"https://uk.news.yahoo.com/storm-eric-bring-rain-wind-000135012.html\" target=\"_blank\" rel=\"noopener\">turning to sleet and rain</a> by afternoon."
         },
         {
-          "source": "ABC News",
+          "source": "The Local France",
           "date": "2026-12-30",
-          "headline": "Dry lightning starts at least five fires in Tasmania's south-west",
-          "url": "https://abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330",
-          "summary": "BoM recorded about 7,000 lightning strikes across the state overnight, mostly in the south-west. The South Coast Track was closed as a precaution."
+          "headline": "Météo-France warns of New Year's Day gusts above 100 km/h",
+          "url": "https://thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
+          "summary": "Météo-France said strong winds or a storm are possible, though the track was still uncertain. Some Atlantic coast towns cancelled their New Year's Day sea swims."
         },
         {
-          "source": "NBC News",
-          "date": "2026-12-30",
-          "headline": "Nor'easter death toll rises to at least six",
-          "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
-          "summary": "Four of the deaths were in Virginia, two of them in storm-related crashes. The storm put an estimated 60 million people under flood alerts."
+          "source": "Xinhua",
+          "date": "2026-12-31",
+          "headline": "Rain and floods kill 26 people across five Tanzanian regions",
+          "url": "https://english.news.cn/20261231/89479a9e4413412aa8bf1c9eb5f3ae96/c.html",
+          "summary": "Local authorities put the toll from several weeks of heavy rain at 26, with homes and infrastructure damaged."
         },
         {
-          "source": "Insurance Journal",
-          "date": "2026-12-29",
-          "headline": "Nor'easter outages peaked at 650,000 homes and businesses",
-          "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm",
-          "summary": "Outages were concentrated in Virginia, West Virginia, Maine and Massachusetts as the storm weakened toward Canada."
-        },
-        {
-          "source": "Saudi Gazette",
-          "date": "2026-12-28",
-          "headline": "El Niño-linked heat kills 13 in southern Bolivia",
-          "url": "https://saudigazette.com.sa/article/667263/world/el-nino-linked-heat-kills-13-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-          "summary": "Officials are still checking whether heat directly caused every death. Separately, floods in La Paz killed nine people and Paraguay evacuated a town."
+          "source": "Weatherzone",
+          "date": "2026-12-31",
+          "headline": "Two tropical lows could become cyclones near Australia in the first week of 2027",
+          "url": "https://www.weatherzone.com/au/news/twin-tropical-cyclone-risk-in-first-week-of-2027/1891734",
+          "summary": "The Bureau of Meteorology is tracking one low near the NT's Top End and another near the Solomon Islands. The next two names on the Australian list are Owen and Peta."
         }
       ]
     },
     "renewables": {
-      "overview_html": "A quiet holiday week. Strong wind and clear skies pushed <a href=\"https://spglobal.com/energy/en/news-research/latest-news/energy-transition/122826-stiff-winds-clear-skies-push-texas-power-prices-deep-into-negative-numbers\" target=\"_blank\" rel=\"noopener\">ERCOT hub prices below zero for eight hours</a> on 26 December. In Chile, regulators approved Copenhagen Infrastructure Partners' <a href=\"https://www.ess-news.com/2026/12/30/chile-approves-3-83-gwh-battery-storage-project-paired-with-wind-and-solar/\" target=\"_blank\" rel=\"noopener\">Llanura Solar hybrid project</a> with about 3.8 GWh of batteries.",
+      "overview_html": "Adani Green took its <a href=\"https://www.prnewswire.com/news-releases/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-build-out-302976370.html\" target=\"_blank\" rel=\"noopener\">Khavda battery fleet to 10.14 GWh</a>, nearly half of India's grid-connected storage, as India's solar additions for 2026 reached 44.7 GW through November. <a href=\"https://irishtimes.com/business/2026/12/31/offshore-wind-developers-threaten-to-cancel-or-delay-european-projects\" target=\"_blank\" rel=\"noopener\">European offshore wind developers</a> warn that costs and rates could force cancellations, and <a href=\"https://mezha.net/eng/news/mezha-e2d4eb3fb8f5a7013e3056ee_ukraine_on_course/\" target=\"_blank\" rel=\"noopener\">Ukraine is on course</a> for its largest wind additions since the invasion.",
       "items": [
         {
-          "source": "S&P Global",
-          "date": "2026-12-28",
-          "headline": "Wind and solar push ERCOT real-time prices below zero over Christmas",
-          "url": "https://spglobal.com/energy/en/news-research/latest-news/energy-transition/122826-stiff-winds-clear-skies-push-texas-power-prices-deep-into-negative-numbers",
-          "summary": "Systemwide hub real-time prices were negative for eight hours on 26 December and seven hours on 25 December, and the on-peak average was near zero."
+          "source": "PR Newswire",
+          "date": "2026-12-30",
+          "headline": "Adani Green brings Khavda battery storage to 10.14 GWh",
+          "url": "https://www.prnewswire.com/news-releases/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-build-out-302976370.html",
+          "summary": "That is nearly half of India's grid-connected battery storage, according to the company. India added about 44.7 GW of solar in the first 11 months of 2026, up 28% and above the 37.9 GW installed in all of 2025."
         },
         {
-          "source": "ESS News",
-          "date": "2026-12-30",
-          "headline": "Chile approves a 3.83 GWh battery paired with wind and solar",
-          "url": "https://www.ess-news.com/2026/12/30/chile-approves-3-83-gwh-battery-storage-project-paired-with-wind-and-solar/",
-          "summary": "The Antofagasta regional commission cleared CIP's Llanura Solar project unanimously. Construction is set to begin in April 2029 and finish in March 2031."
+          "source": "The Irish Times",
+          "date": "2026-12-31",
+          "headline": "Offshore wind developers threaten to cancel or delay European projects",
+          "url": "https://irishtimes.com/business/2026/12/31/offshore-wind-developers-threaten-to-cancel-or-delay-european-projects",
+          "summary": "Developers cite higher interest rates, rising copper and steel costs and weaker demand from large power buyers as squeezing returns."
+        },
+        {
+          "source": "Mezha / The Guardian",
+          "date": "2026-12-29",
+          "headline": "Ukraine may add more wind in 2026 than in the previous four years combined",
+          "url": "https://mezha.net/eng/news/mezha-e2d4eb3fb8f5a7013e3056ee_ukraine_on_course/",
+          "summary": "Rystad Energy analysis for The Guardian forecasts about 600 MW of new wind, against 394 MW connected from 2022 to 2025, and about 2 GW of solar. The new plants cannot prevent winter blackouts caused by attacks on the grid."
         }
       ]
     },
     "science": {
-      "overview_html": "Holiday-week output is thin. An <a href=\"https://arxiv.org/abs/2612.44662\" target=\"_blank\" rel=\"noopener\">arXiv preprint</a> finds that adding a physics-guided loss on the regional rainfall total lifts a CNN's all-India monsoon skill score from +0.06 to +0.17. A <a href=\"https://www.eurekalert.org/news-releases/1157476\" target=\"_blank\" rel=\"noopener\">new study</a> identifies three seasonal windows for using ocean thermal memory in global temperature prediction.",
+      "overview_html": "Year-end arXiv postings lead the section. <a href=\"https://arxiv.org/abs/2612.49145\" target=\"_blank\" rel=\"noopener\">Loocas</a>, a 9.9M-parameter looped network, runs 50 ten-day ensemble members in 23 seconds on one A100 and beats IFS-ENS CRPS on 96% of targets. A separate study finds <a href=\"https://arxiv.org/abs/2612.49687\" target=\"_blank\" rel=\"noopener\">AI ENSO models need only three well-chosen climate simulations</a> to match training on the full archive, and a <a href=\"https://arxiv.org/abs/2612.48496\" target=\"_blank\" rel=\"noopener\">CMIP6 emulator</a> trained on 10 models stays stable over multi-century runs.",
       "items": [
         {
           "source": "arXiv",
-          "date": "2026-12-28",
-          "headline": "Physics-guided loss lifts ML skill for grid-scale Indian monsoon rainfall",
-          "url": "https://arxiv.org/abs/2612.44662",
-          "meta": "arXiv physics.ao-ph",
-          "summary": "The authors test ML models on June-September gridded rainfall across India. Penalising errors in the all-India total raises a convolutional network's skill score from +0.06 to +0.17 (p=0.035)."
+          "date": "2026-12-31",
+          "headline": "Loocas, a 9.9M-parameter looped network, beats IFS-ENS on 96% of targets",
+          "url": "https://arxiv.org/abs/2612.49145",
+          "meta": "Hua, Ma · arXiv physics.ao-ph",
+          "summary": "The model reuses a few Transformer and convolutional blocks several times per step to forecast 69 variables on a 1.4° grid. Its 50-member ensemble has lower CRPS than IFS-ENS on WeatherBench 2 for 2020 at days 1 to 10, and 50 ten-day forecasts take 23 seconds on one A100."
         },
         {
-          "source": "EurekAlert",
-          "date": "2026-12-28",
-          "headline": "Study finds three seasonal windows for using ocean thermal memory in temperature forecasts",
-          "url": "https://www.eurekalert.org/news-releases/1157476",
-          "meta": "Ocean-Land-Atmosphere Research",
-          "summary": "The work identifies three windows across the seasons for drawing on the ocean's thermal memory, with the aim of improving longer-range global surface temperature forecasts."
+          "source": "arXiv",
+          "date": "2026-12-31",
+          "headline": "Three well-chosen climate simulations recover AI ENSO skill from the full archive",
+          "url": "https://arxiv.org/abs/2612.49687",
+          "meta": "arXiv",
+          "summary": "Networks trained on only the three simulations that contribute most to skill match those trained on the whole model archive."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-30",
+          "headline": "AI emulator trained on 10 CMIP6 models stays stable over multi-century runs",
+          "url": "https://arxiv.org/abs/2612.48496",
+          "meta": "arXiv physics.ao-ph, cs.LG",
+          "summary": "The emulator uses a predict-constrain framework to replicate core capabilities of CMIP6 models, and the authors report stable multi-century rollouts."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-29",
+          "headline": "Review surveys rare event sampling methods for weather and climate extremes",
+          "url": "https://arxiv.org/abs/2612.47291",
+          "meta": "arXiv physics.ao-ph",
+          "summary": "The review covers algorithms that concentrate model runs on extreme events and releases a shared code base."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-29",
+          "headline": "Portugal study proposes a year-round heat and cold health warning indicator",
+          "url": "https://arxiv.org/abs/2612.46489",
+          "meta": "arXiv stat.AP",
+          "summary": "The authors use temperature-mortality associations to update mainland Portugal's heat and cold warning systems into one high-resolution risk indicator."
         }
       ]
     },

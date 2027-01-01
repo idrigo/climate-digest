@@ -1,0 +1,160 @@
+{
+  "digest_date": "2027-01-01",
+  "metar": "DIGEST 010700Z JAN27 · ROLLING 72H WINDOW",
+  "sections": {
+    "climate": {
+      "overview_html": "A quiet holiday week for climate datasets and policy, with nothing new that meets the bar. The Met Office has said its <a href=\"https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2026-will-be-the-uks-warmest-year-on-record\" target=\"_blank\" rel=\"noopener\">full provisional 2026 UK statistics</a> follow on 4 January, and Rosgidromet's annual assessment is due early in 2027 after a forecaster called 2026 <a href=\"https://themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640\" target=\"_blank\" rel=\"noopener\">Russia's likely hottest year</a>. Global annual rankings from Copernicus, NOAA and NASA are expected in mid-January.",
+      "items": []
+    },
+    "weather": {
+      "major_events": [
+        {
+          "name": "Southern California New Year's storm",
+          "status": "WPC high risk of flash flooding, 1 Jan",
+          "impact": "High risk covers central and southern LA County, southwest San Bernardino and southern Ventura counties. Evacuation warnings cover LA burn scars, with mandatory orders for 227 properties in the city of Los Angeles, mostly near the Palisades scar, until 8 am Saturday. The Rose Parade moved to 2 January."
+        },
+        {
+          "name": "Storm Eric, UK and France",
+          "status": "Snow, ice and gales on New Year's Day",
+          "impact": "Met Office warnings for snow and ice in northern England and Scotland on New Year's Eve, then snow and wind for Wales, the southern Midlands and central southern England on Friday. Météo-France expects gusts above 100 km/h on the Atlantic coast."
+        },
+        {
+          "name": "Northern WA heatwave",
+          "status": "Kimberley and North Interior, through 2 Jan",
+          "impact": "WA Health warned of exceptionally hot nights in Broome, Bidyadanga, Derby and Kalumburu as the heat intensified this week."
+        },
+        {
+          "name": "Northern Australia tropical lows",
+          "status": "Two lows could become cyclones this week",
+          "impact": "BoM is watching one low near the NT's Top End and one near the Solomon Islands. The next names on the Australian list are Owen and Peta."
+        }
+      ],
+      "overview_html": "The Weather Prediction Center has put parts of Los Angeles under a <a href=\"https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/\" target=\"_blank\" rel=\"noopener\">rare high risk of excessive rainfall</a> for New Year's Day, and the <a href=\"https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm\" target=\"_blank\" rel=\"noopener\">Rose Parade was postponed</a> for the first time in its history. In the UK, <a href=\"https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued\" target=\"_blank\" rel=\"noopener\">Storm Eric</a> brings snow and ice into the new year while <a href=\"https://thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h\" target=\"_blank\" rel=\"noopener\">France braces for gusts above 100 km/h</a>. Floods have <a href=\"https://english.news.cn/20261231/89479a9e4413412aa8bf1c9eb5f3ae96/c.html\" target=\"_blank\" rel=\"noopener\">killed 26 people in Tanzania</a>.",
+      "items": [
+        {
+          "source": "NBC Los Angeles",
+          "date": "2026-12-30",
+          "headline": "WPC puts central and southern LA County under a high risk of flash flooding",
+          "url": "https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/",
+          "summary": "The top-tier risk also covers southwest San Bernardino and southern Ventura counties, with moderate risk in Orange, Riverside and northern LA County. The NWS warned of flash flooding, debris flows, mudslides and rockslides as the storm peaks on 1 January."
+        },
+        {
+          "source": "NBC Palm Springs",
+          "date": "2026-12-30",
+          "headline": "Rose Parade postponed to 2 January, a first in its history",
+          "url": "https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm",
+          "summary": "Organisers moved the parade because of the storm forecast for Southern California. It has been cancelled four times, most recently in 2021, but never postponed. The Rose Bowl game was expected to go ahead on 1 January."
+        },
+        {
+          "source": "Yahoo News",
+          "date": "2026-12-30",
+          "headline": "Los Angeles orders evacuations for 227 properties near the Palisades burn scar",
+          "url": "https://www.yahoo.com/news/articles/evacuation-warnings-issued-palisades-hurst-214944338.html",
+          "summary": "Evacuation warnings cover several LA burn-scar neighbourhoods ahead of the storm, with the mandatory orders in force until 8 am Saturday. <a href=\"https://www.nbclosangeles.com/weather-news/california-storms-flooding-forecast-new-years-live-updates/3987225/\" target=\"_blank\" rel=\"noopener\">NBC's live coverage</a> tracks the rain as it moves in."
+        },
+        {
+          "source": "ITV News",
+          "date": "2026-12-30",
+          "headline": "Storm Eric brings snow and ice warnings across the UK for New Year",
+          "url": "https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued",
+          "summary": "Warnings cover snow and ice in northern England and Scotland on New Year's Eve morning, then snow and wind in southern England and Wales on New Year's Day. The Met Office expects snow over Wales, the southern Midlands and central southern England early on Friday, <a href=\"https://uk.news.yahoo.com/storm-eric-bring-rain-wind-000135012.html\" target=\"_blank\" rel=\"noopener\">turning to sleet and rain</a> by afternoon."
+        },
+        {
+          "source": "The Local France",
+          "date": "2026-12-30",
+          "headline": "Météo-France warns of New Year's Day gusts above 100 km/h",
+          "url": "https://thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
+          "summary": "Météo-France said strong winds or a storm are possible, though the track was still uncertain. Some Atlantic coast towns cancelled their New Year's Day sea swims."
+        },
+        {
+          "source": "Xinhua",
+          "date": "2026-12-31",
+          "headline": "Rain and floods kill 26 people across five Tanzanian regions",
+          "url": "https://english.news.cn/20261231/89479a9e4413412aa8bf1c9eb5f3ae96/c.html",
+          "summary": "Local authorities put the toll from several weeks of heavy rain at 26, with homes and infrastructure damaged."
+        },
+        {
+          "source": "Weatherzone",
+          "date": "2026-12-31",
+          "headline": "Two tropical lows could become cyclones near Australia in the first week of 2027",
+          "url": "https://www.weatherzone.com/au/news/twin-tropical-cyclone-risk-in-first-week-of-2027/1891734",
+          "summary": "The Bureau of Meteorology is tracking one low near the NT's Top End and another near the Solomon Islands. The next two names on the Australian list are Owen and Peta."
+        }
+      ]
+    },
+    "renewables": {
+      "overview_html": "Adani Green took its <a href=\"https://www.prnewswire.com/news-releases/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-build-out-302976370.html\" target=\"_blank\" rel=\"noopener\">Khavda battery fleet to 10.14 GWh</a>, nearly half of India's grid-connected storage, as India's solar additions for 2026 reached 44.7 GW through November. <a href=\"https://irishtimes.com/business/2026/12/31/offshore-wind-developers-threaten-to-cancel-or-delay-european-projects\" target=\"_blank\" rel=\"noopener\">European offshore wind developers</a> warn that costs and rates could force cancellations, and <a href=\"https://mezha.net/eng/news/mezha-e2d4eb3fb8f5a7013e3056ee_ukraine_on_course/\" target=\"_blank\" rel=\"noopener\">Ukraine is on course</a> for its largest wind additions since the invasion.",
+      "items": [
+        {
+          "source": "PR Newswire",
+          "date": "2026-12-30",
+          "headline": "Adani Green brings Khavda battery storage to 10.14 GWh",
+          "url": "https://www.prnewswire.com/news-releases/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-build-out-302976370.html",
+          "summary": "That is nearly half of India's grid-connected battery storage, according to the company. India added about 44.7 GW of solar in the first 11 months of 2026, up 28% and above the 37.9 GW installed in all of 2025."
+        },
+        {
+          "source": "The Irish Times",
+          "date": "2026-12-31",
+          "headline": "Offshore wind developers threaten to cancel or delay European projects",
+          "url": "https://irishtimes.com/business/2026/12/31/offshore-wind-developers-threaten-to-cancel-or-delay-european-projects",
+          "summary": "Developers cite higher interest rates, rising copper and steel costs and weaker demand from large power buyers as squeezing returns."
+        },
+        {
+          "source": "Mezha / The Guardian",
+          "date": "2026-12-29",
+          "headline": "Ukraine may add more wind in 2026 than in the previous four years combined",
+          "url": "https://mezha.net/eng/news/mezha-e2d4eb3fb8f5a7013e3056ee_ukraine_on_course/",
+          "summary": "Rystad Energy analysis for The Guardian forecasts about 600 MW of new wind, against 394 MW connected from 2022 to 2025, and about 2 GW of solar. The new plants cannot prevent winter blackouts caused by attacks on the grid."
+        }
+      ]
+    },
+    "science": {
+      "overview_html": "Year-end arXiv postings lead the section. <a href=\"https://arxiv.org/abs/2612.49145\" target=\"_blank\" rel=\"noopener\">Loocas</a>, a 9.9M-parameter looped network, runs 50 ten-day ensemble members in 23 seconds on one A100 and beats IFS-ENS CRPS on 96% of targets. A separate study finds <a href=\"https://arxiv.org/abs/2612.49687\" target=\"_blank\" rel=\"noopener\">AI ENSO models need only three well-chosen climate simulations</a> to match training on the full archive, and a <a href=\"https://arxiv.org/abs/2612.48496\" target=\"_blank\" rel=\"noopener\">CMIP6 emulator</a> trained on 10 models stays stable over multi-century runs.",
+      "items": [
+        {
+          "source": "arXiv",
+          "date": "2026-12-31",
+          "headline": "Loocas, a 9.9M-parameter looped network, beats IFS-ENS on 96% of targets",
+          "url": "https://arxiv.org/abs/2612.49145",
+          "meta": "Hua, Ma · arXiv physics.ao-ph",
+          "summary": "The model reuses a few Transformer and convolutional blocks several times per step to forecast 69 variables on a 1.4° grid. Its 50-member ensemble has lower CRPS than IFS-ENS on WeatherBench 2 for 2020 at days 1 to 10, and 50 ten-day forecasts take 23 seconds on one A100."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-31",
+          "headline": "Three well-chosen climate simulations recover AI ENSO skill from the full archive",
+          "url": "https://arxiv.org/abs/2612.49687",
+          "meta": "arXiv",
+          "summary": "Networks trained on only the three simulations that contribute most to skill match those trained on the whole model archive."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-30",
+          "headline": "AI emulator trained on 10 CMIP6 models stays stable over multi-century runs",
+          "url": "https://arxiv.org/abs/2612.48496",
+          "meta": "arXiv physics.ao-ph, cs.LG",
+          "summary": "The emulator uses a predict-constrain framework to replicate core capabilities of CMIP6 models, and the authors report stable multi-century rollouts."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-29",
+          "headline": "Review surveys rare event sampling methods for weather and climate extremes",
+          "url": "https://arxiv.org/abs/2612.47291",
+          "meta": "arXiv physics.ao-ph",
+          "summary": "The review covers algorithms that concentrate model runs on extreme events and releases a shared code base."
+        },
+        {
+          "source": "arXiv",
+          "date": "2026-12-29",
+          "headline": "Portugal study proposes a year-round heat and cold health warning indicator",
+          "url": "https://arxiv.org/abs/2612.46489",
+          "meta": "arXiv stat.AP",
+          "summary": "The authors use temperature-mortality associations to update mainland Portugal's heat and cold warning systems into one high-resolution risk indicator."
+        }
+      ]
+    },
+    "industry": {
+      "items": []
+    }
+  }
+}
