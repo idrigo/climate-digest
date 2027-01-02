@@ -1,160 +1,164 @@
 {
-  "digest_date": "2027-01-01",
-  "metar": "DIGEST 010700Z JAN27 · ROLLING 72H WINDOW",
+  "digest_date": "2027-01-02",
+  "metar": "DIGEST 020700Z JAN27 · ROLLING 72H WINDOW",
   "sections": {
     "climate": {
-      "overview_html": "A quiet holiday week for climate datasets and policy, with nothing new that meets the bar. The Met Office has said its <a href=\"https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2026-will-be-the-uks-warmest-year-on-record\" target=\"_blank\" rel=\"noopener\">full provisional 2026 UK statistics</a> follow on 4 January, and Rosgidromet's annual assessment is due early in 2027 after a forecaster called 2026 <a href=\"https://themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640\" target=\"_blank\" rel=\"noopener\">Russia's likely hottest year</a>. Global annual rankings from Copernicus, NOAA and NASA are expected in mid-January.",
-      "items": []
+      "overview_html": "Year-end national tallies lead a short section. The <a href=\"https://www.dwd.de/DE/presse/pressemitteilungen/DE/2026/20261230_deutschlandwetter_jahr2026_news.html\" target=\"_blank\" rel=\"noopener\">Deutscher Wetterdienst</a> puts 2026 among Germany's ten warmest years at about 10.4°C, with Baden-Württemberg and Saarland on course for their warmest. The <a href=\"https://www.thebrief.news/en/standard/article/53974/uk-carbon-border-tariffs-take-effect-with-payments-from-2028\" target=\"_blank\" rel=\"noopener\">UK carbon border adjustment mechanism</a> took effect on 1 January, with payments from 2028. Global 2026 rankings from Copernicus, NOAA and NASA are expected in mid-January.",
+      "items": [
+        {
+          "source": "Deutscher Wetterdienst",
+          "date": "2026-12-30",
+          "headline": "DWD ranks 2026 among Germany's ten warmest years since 1881",
+          "url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2026/20261230_deutschlandwetter_jahr2026_news.html",
+          "summary": "Germany averaged about 10.4°C in 2026, roughly 2.2°C above 1961-1990, in DWD's provisional review. Baden-Württemberg and Saarland are expected to post their warmest years, and rainfall was about 13% below average at 683 mm."
+        },
+        {
+          "source": "The Brief",
+          "date": "2027-01-02",
+          "headline": "UK carbon border tariff takes effect, with first payments due in 2028",
+          "url": "https://www.thebrief.news/en/standard/article/53974/uk-carbon-border-tariffs-take-effect-with-payments-from-2028",
+          "summary": "The UK CBAM covers imports of aluminium, cement, fertiliser, hydrogen, iron and steel from 1 January 2027. Importers only keep records in the first year, and payments on high-carbon imports begin in May 2028."
+        },
+        {
+          "source": "KJZZ",
+          "date": "2026-12-31",
+          "headline": "Phoenix closes out 2026 as its hottest year on record",
+          "url": "https://www.kjzz.org/science/2026-12-31/2026-was-phoenixs-hottest-year-on-record",
+          "summary": "Phoenix averaged 79.5°F across 2026, about four degrees above normal, according to National Weather Service data."
+        }
+      ]
     },
     "weather": {
       "major_events": [
         {
           "name": "Southern California New Year's storm",
-          "status": "WPC high risk of flash flooding, 1 Jan",
-          "impact": "High risk covers central and southern LA County, southwest San Bernardino and southern Ventura counties. Evacuation warnings cover LA burn scars, with mandatory orders for 227 properties in the city of Los Angeles, mostly near the Palisades scar, until 8 am Saturday. The Rose Parade moved to 2 January."
+          "status": "Peaked 1 Jan; weaker storm due Sunday",
+          "impact": "Los Angeles County reported 34 rescues and nearly 10,000 evacuation warnings. The Mojave River overtopped in Victorville, where 111 people were rescued from a mobile home park, under a flash flood emergency until 4:15 am Saturday. The Rose Parade runs Saturday at 8 am under a mainly dry forecast."
         },
         {
-          "name": "Storm Eric, UK and France",
-          "status": "Snow, ice and gales on New Year's Day",
-          "impact": "Met Office warnings for snow and ice in northern England and Scotland on New Year's Eve, then snow and wind for Wales, the southern Midlands and central southern England on Friday. Météo-France expects gusts above 100 km/h on the Atlantic coast."
+          "name": "Storm Éric, France and UK",
+          "status": "Passed 1 Jan; power restoration under way",
+          "impact": "About 400,000 French households were without power on Friday afternoon, with alerts over two-thirds of France and regional trains cancelled in the west and north. In the UK, snow cancelled trains in Wales and Cheltenham's New Year's Day races were called off. Heavy Alpine snow raised avalanche risk."
         },
         {
-          "name": "Northern WA heatwave",
-          "status": "Kimberley and North Interior, through 2 Jan",
-          "impact": "WA Health warned of exceptionally hot nights in Broome, Bidyadanga, Derby and Kalumburu as the heat intensified this week."
+          "name": "Top End tropical low, northern Australia",
+          "status": "Could become Cyclone Owen by Monday",
+          "impact": "BoM expects the low to develop off the Top End on Friday and Saturday, then move into the Gulf of Carpentaria and reach Queensland's Gulf Country by Monday evening or Tuesday. Rain and storms are expected from Sunday, with flooding possible at Kowanyama and Normanton."
         },
         {
-          "name": "Northern Australia tropical lows",
-          "status": "Two lows could become cyclones this week",
-          "impact": "BoM is watching one low near the NT's Top End and one near the Solomon Islands. The next names on the Australian list are Owen and Peta."
+          "name": "Western Australia heatwave",
+          "status": "Extreme in the Kimberley, 1-4 Jan",
+          "impact": "BoM has an extreme heatwave warning for the Kimberley and a severe warning for the Pilbara through Monday. Perth was forecast to reach 42°C on New Year's Day, and DFES warned of elevated fire danger across the state."
         }
       ],
-      "overview_html": "The Weather Prediction Center has put parts of Los Angeles under a <a href=\"https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/\" target=\"_blank\" rel=\"noopener\">rare high risk of excessive rainfall</a> for New Year's Day, and the <a href=\"https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm\" target=\"_blank\" rel=\"noopener\">Rose Parade was postponed</a> for the first time in its history. In the UK, <a href=\"https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued\" target=\"_blank\" rel=\"noopener\">Storm Eric</a> brings snow and ice into the new year while <a href=\"https://thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h\" target=\"_blank\" rel=\"noopener\">France braces for gusts above 100 km/h</a>. Floods have <a href=\"https://english.news.cn/20261231/89479a9e4413412aa8bf1c9eb5f3ae96/c.html\" target=\"_blank\" rel=\"noopener\">killed 26 people in Tanzania</a>.",
+      "overview_html": "California's storm peaked on New Year's Day: Los Angeles County logged <a href=\"https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino\" target=\"_blank\" rel=\"noopener\">34 rescues and nearly 10,000 evacuation warnings</a>, and the Mojave River <a href=\"https://abc7.com/post/least-2-levees-fail-victorville-triggering-life-threatening-flooding/20220389/\" target=\"_blank\" rel=\"noopener\">flooded Old Town Victorville</a>. <a href=\"https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783\" target=\"_blank\" rel=\"noopener\">Storm Éric</a> left about 400,000 French households without power. In Australia, BoM gives a <a href=\"https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724\" target=\"_blank\" rel=\"noopener\">Top End tropical low</a> a moderate chance of becoming the season's first cyclone as it heads for Queensland's Gulf Country.",
       "items": [
         {
-          "source": "NBC Los Angeles",
-          "date": "2026-12-30",
-          "headline": "WPC puts central and southern LA County under a high risk of flash flooding",
-          "url": "https://www.nbclosangeles.com/weather-news/high-risk-excessive-rainfall-la-storm-rain/3987459/",
-          "summary": "The top-tier risk also covers southwest San Bernardino and southern Ventura counties, with moderate risk in Orange, Riverside and northern LA County. The NWS warned of flash flooding, debris flows, mudslides and rockslides as the storm peaks on 1 January."
+          "source": "CNN",
+          "date": "2027-01-01",
+          "headline": "Los Angeles County reports 34 rescues and nearly 10,000 evacuation warnings",
+          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
+          "summary": "Pacoima Dam and Tujunga Reservoir spilled over for the first time since 2005; officials said the system was working as designed. Interstate 10 closed in both directions at Mount Vernon Avenue because of flooding."
         },
         {
-          "source": "NBC Palm Springs",
-          "date": "2026-12-30",
-          "headline": "Rose Parade postponed to 2 January, a first in its history",
-          "url": "https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm",
-          "summary": "Organisers moved the parade because of the storm forecast for Southern California. It has been cancelled four times, most recently in 2021, but never postponed. The Rose Bowl game was expected to go ahead on 1 January."
+          "source": "ABC7 Los Angeles",
+          "date": "2027-01-01",
+          "headline": "Mojave River floods Old Town Victorville and 111 are rescued from a mobile home park",
+          "url": "https://abc7.com/post/least-2-levees-fail-victorville-triggering-life-threatening-flooding/20220389/",
+          "summary": "Victorville said at least two levees failed, but San Bernardino County Fire later said the water <a href=\"https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20220957/\" target=\"_blank\" rel=\"noopener\">overflowed the levees without breaching them</a>. A flash flood emergency covered Victorville, Hesperia and Spring Valley Lake until 4:15 am Saturday."
+        },
+        {
+          "source": "The Weather Channel",
+          "date": "2026-12-31",
+          "headline": "NWS confirms a tornado touched down in fire-scarred Altadena",
+          "url": "https://weather.com/2026/12/31/storms/severe/tornado-hits-fire-scarred-altadena-as-california-storm-floods-buries-state-in",
+          "summary": "The tornado touched down at 12:15 pm PST on Thursday. More than 6 inches of rain flooded rivers, creeks and streets in central California on the same day."
+        },
+        {
+          "source": "ABC News (AP)",
+          "date": "2027-01-01",
+          "headline": "Storm Éric leaves about 400,000 French households without power",
+          "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
+          "summary": "Météo-France put about two-thirds of the country on alert and forecast isolated gusts of 87 mph between Brittany and Normandy. Regional trains were cancelled for the day across western and northern France."
         },
         {
           "source": "Yahoo News",
-          "date": "2026-12-30",
-          "headline": "Los Angeles orders evacuations for 227 properties near the Palisades burn scar",
-          "url": "https://www.yahoo.com/news/articles/evacuation-warnings-issued-palisades-hurst-214944338.html",
-          "summary": "Evacuation warnings cover several LA burn-scar neighbourhoods ahead of the storm, with the mandatory orders in force until 8 am Saturday. <a href=\"https://www.nbclosangeles.com/weather-news/california-storms-flooding-forecast-new-years-live-updates/3987225/\" target=\"_blank\" rel=\"noopener\">NBC's live coverage</a> tracks the rain as it moves in."
+          "date": "2027-01-01",
+          "headline": "Storm Éric snow cancels Cheltenham races and trains in Wales",
+          "url": "https://www.yahoo.com/news/weather-news/articles/storm-eric-pummels-france-britain-200338063.html",
+          "summary": "Heavy rain, wind and snow disrupted travel in Wales and central and southern England. About 50,000 racegoers had been expected at Cheltenham."
         },
         {
-          "source": "ITV News",
-          "date": "2026-12-30",
-          "headline": "Storm Eric brings snow and ice warnings across the UK for New Year",
-          "url": "https://www.itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued",
-          "summary": "Warnings cover snow and ice in northern England and Scotland on New Year's Eve morning, then snow and wind in southern England and Wales on New Year's Day. The Met Office expects snow over Wales, the southern Midlands and central southern England early on Friday, <a href=\"https://uk.news.yahoo.com/storm-eric-bring-rain-wind-000135012.html\" target=\"_blank\" rel=\"noopener\">turning to sleet and rain</a> by afternoon."
+          "source": "ABC News (Australia)",
+          "date": "2027-01-01",
+          "headline": "Top End tropical low could become a cyclone and head for Queensland",
+          "url": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724",
+          "summary": "BoM gives the low a moderate chance of becoming the season's first cyclone, which would be named Owen. Forecasters expect it to <a href=\"https://thenightly.com.au/australia/tropical-low-in-australias-northern-coast-could-lead-to-heavy-rain-and-flooding-warns-bom-c-23359140\" target=\"_blank\" rel=\"noopener\">reach the Gulf Country by Monday evening or early Tuesday</a>, bringing rain and possible flooding to Kowanyama and Normanton."
         },
         {
-          "source": "The Local France",
-          "date": "2026-12-30",
-          "headline": "Météo-France warns of New Year's Day gusts above 100 km/h",
-          "url": "https://thelocal.fr/20261230/forecast-storms-to-hit-france-on-new-years-day-with-winds-to-top-100km-h",
-          "summary": "Météo-France said strong winds or a storm are possible, though the track was still uncertain. Some Atlantic coast towns cancelled their New Year's Day sea swims."
+          "source": "ABC News (Australia)",
+          "date": "2027-01-01",
+          "headline": "Perth forecast to reach 42°C on New Year's Day",
+          "url": "https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594",
+          "summary": "BoM has an <a href=\"https://www.bom.gov.au/warning/heatwave-warning/IDW21013\" target=\"_blank\" rel=\"noopener\">extreme heatwave warning</a> for the Kimberley and a severe warning for the Pilbara from 1 to 4 January."
         },
         {
-          "source": "Xinhua",
-          "date": "2026-12-31",
-          "headline": "Rain and floods kill 26 people across five Tanzanian regions",
-          "url": "https://english.news.cn/20261231/89479a9e4413412aa8bf1c9eb5f3ae96/c.html",
-          "summary": "Local authorities put the toll from several weeks of heavy rain at 26, with homes and infrastructure damaged."
-        },
-        {
-          "source": "Weatherzone",
-          "date": "2026-12-31",
-          "headline": "Two tropical lows could become cyclones near Australia in the first week of 2027",
-          "url": "https://www.weatherzone.com/au/news/twin-tropical-cyclone-risk-in-first-week-of-2027/1891734",
-          "summary": "The Bureau of Meteorology is tracking one low near the NT's Top End and another near the Solomon Islands. The next two names on the Australian list are Owen and Peta."
+          "source": "WUSF",
+          "date": "2027-01-01",
+          "headline": "Models show no polar vortex disruption under way and no imminent US Arctic outbreak",
+          "url": "https://www.wusf.org/weather/2027-01-01/2027-to-turn-mild-with-uncertainties-when-arctic-air-will-arrive",
+          "summary": "Forecasters say pattern changes take weeks to set in. <a href=\"https://www.severe-weather.eu/long-range-2/january-2027-forecast-stratospheric-warming-polar-vortex-disruption-cold-signals-united-states-canada-europe-fa/\" target=\"_blank\" rel=\"noopener\">Severe Weather Europe</a> reports 60% to 75% of scenarios across three systems reverse stratospheric winds in mid to late January."
         }
       ]
     },
     "renewables": {
-      "overview_html": "Adani Green took its <a href=\"https://www.prnewswire.com/news-releases/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-build-out-302976370.html\" target=\"_blank\" rel=\"noopener\">Khavda battery fleet to 10.14 GWh</a>, nearly half of India's grid-connected storage, as India's solar additions for 2026 reached 44.7 GW through November. <a href=\"https://irishtimes.com/business/2026/12/31/offshore-wind-developers-threaten-to-cancel-or-delay-european-projects\" target=\"_blank\" rel=\"noopener\">European offshore wind developers</a> warn that costs and rates could force cancellations, and <a href=\"https://mezha.net/eng/news/mezha-e2d4eb3fb8f5a7013e3056ee_ukraine_on_course/\" target=\"_blank\" rel=\"noopener\">Ukraine is on course</a> for its largest wind additions since the invasion.",
+      "overview_html": "A quiet holiday week for renewables news. China's industry ministry said it will <a href=\"https://www.businesstoday.com.my/2026/12/26/china-to-curb-solar-and-battery-production-capacity-in-2027/\" target=\"_blank\" rel=\"noopener\">manage solar and lithium-battery capacity in 2027</a> but gave no quotas, while battery export VAT refunds <a href=\"https://www.caixinglobal.com/2026-01-10/china-to-eliminate-export-tax-rebates-for-solar-and-batteries-by-2027-102402312.html\" target=\"_blank\" rel=\"noopener\">end on 1 January</a> under a rule set last January. A <a href=\"http://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/\" target=\"_blank\" rel=\"noopener\">pv magazine review</a> tracks large batteries being paired with Gulf solar projects.",
       "items": [
         {
-          "source": "PR Newswire",
+          "source": "Business Today",
+          "date": "2026-12-26",
+          "headline": "China plans 2027 capacity controls for solar and lithium batteries without quotas",
+          "url": "https://www.businesstoday.com.my/2026/12/26/china-to-curb-solar-and-battery-production-capacity-in-2027/",
+          "summary": "The industry ministry gave no targets, quotas or deadlines. The firm change is fiscal: battery export VAT refunds fall to zero from 1 January 2027 under a <a href=\"https://www.caixinglobal.com/2026-01-10/china-to-eliminate-export-tax-rebates-for-solar-and-batteries-by-2027-102402312.html\" target=\"_blank\" rel=\"noopener\">January 2026 finance ministry notice</a>."
+        },
+        {
+          "source": "pv magazine",
           "date": "2026-12-30",
-          "headline": "Adani Green brings Khavda battery storage to 10.14 GWh",
-          "url": "https://www.prnewswire.com/news-releases/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-build-out-302976370.html",
-          "summary": "That is nearly half of India's grid-connected battery storage, according to the company. India added about 44.7 GW of solar in the first 11 months of 2026, up 28% and above the 37.9 GW installed in all of 2025."
-        },
-        {
-          "source": "The Irish Times",
-          "date": "2026-12-31",
-          "headline": "Offshore wind developers threaten to cancel or delay European projects",
-          "url": "https://irishtimes.com/business/2026/12/31/offshore-wind-developers-threaten-to-cancel-or-delay-european-projects",
-          "summary": "Developers cite higher interest rates, rising copper and steel costs and weaker demand from large power buyers as squeezing returns."
-        },
-        {
-          "source": "Mezha / The Guardian",
-          "date": "2026-12-29",
-          "headline": "Ukraine may add more wind in 2026 than in the previous four years combined",
-          "url": "https://mezha.net/eng/news/mezha-e2d4eb3fb8f5a7013e3056ee_ukraine_on_course/",
-          "summary": "Rystad Energy analysis for The Guardian forecasts about 600 MW of new wind, against 394 MW connected from 2022 to 2025, and about 2 GW of solar. The new plants cannot prevent winter blackouts caused by attacks on the grid."
+          "headline": "Abu Dhabi's solar target rises above 35 GW by 2035, with up to 15 GW of storage",
+          "url": "http://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/",
+          "summary": "The pv magazine 2026 yearbook for the Middle East also notes Saudi Arabia qualified 20 developers for two solar projects totalling 1.9 GW."
         }
       ]
     },
     "science": {
-      "overview_html": "Year-end arXiv postings lead the section. <a href=\"https://arxiv.org/abs/2612.49145\" target=\"_blank\" rel=\"noopener\">Loocas</a>, a 9.9M-parameter looped network, runs 50 ten-day ensemble members in 23 seconds on one A100 and beats IFS-ENS CRPS on 96% of targets. A separate study finds <a href=\"https://arxiv.org/abs/2612.49687\" target=\"_blank\" rel=\"noopener\">AI ENSO models need only three well-chosen climate simulations</a> to match training on the full archive, and a <a href=\"https://arxiv.org/abs/2612.48496\" target=\"_blank\" rel=\"noopener\">CMIP6 emulator</a> trained on 10 models stays stable over multi-century runs.",
+      "overview_html": "The holiday week brought few new papers. A new <a href=\"https://aiweather126.github.io/CN-AEBench/\" target=\"_blank\" rel=\"noopener\">CN-AEBench dataset</a> fuses Chinese station and air-quality monitoring with ECMWF IFS fields into hourly training data for forecast models. NOAA's <a href=\"https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf\" target=\"_blank\" rel=\"noopener\">weekly ENSO update</a> says eastern Pacific warming slowed or reversed in December, with El Niño still expected to last through March-May 2027.",
       "items": [
         {
           "source": "arXiv",
           "date": "2026-12-31",
-          "headline": "Loocas, a 9.9M-parameter looped network, beats IFS-ENS on 96% of targets",
-          "url": "https://arxiv.org/abs/2612.49145",
-          "meta": "Hua, Ma · arXiv physics.ao-ph",
-          "summary": "The model reuses a few Transformer and convolutional blocks several times per step to forecast 69 variables on a 1.4° grid. Its 50-member ensemble has lower CRPS than IFS-ENS on WeatherBench 2 for 2020 at days 1 to 10, and 50 ten-day forecasts take 23 seconds on one A100."
+          "headline": "CN-AEBench fuses Chinese station data and ECMWF IFS into an hourly dataset from 2023",
+          "url": "https://aiweather126.github.io/CN-AEBench/",
+          "meta": "physics.ao-ph · dataset",
+          "summary": "The dataset, listed in <a href=\"https://arxiv.org/list/physics.ao-ph/new\" target=\"_blank\" rel=\"noopener\">physics.ao-ph</a> on 31 December, combines ground weather observations, environmental monitoring such as O3, CO and AQI, and IFS data. Its L3 subset on Hugging Face is built for training end-to-end forecast models, with fog-haze, typhoon rain and dust-storm case studies."
         },
         {
-          "source": "arXiv",
-          "date": "2026-12-31",
-          "headline": "Three well-chosen climate simulations recover AI ENSO skill from the full archive",
-          "url": "https://arxiv.org/abs/2612.49687",
-          "meta": "arXiv",
-          "summary": "Networks trained on only the three simulations that contribute most to skill match those trained on the whole model archive."
-        },
-        {
-          "source": "arXiv",
-          "date": "2026-12-30",
-          "headline": "AI emulator trained on 10 CMIP6 models stays stable over multi-century runs",
-          "url": "https://arxiv.org/abs/2612.48496",
-          "meta": "arXiv physics.ao-ph, cs.LG",
-          "summary": "The emulator uses a predict-constrain framework to replicate core capabilities of CMIP6 models, and the authors report stable multi-century rollouts."
-        },
-        {
-          "source": "arXiv",
-          "date": "2026-12-29",
-          "headline": "Review surveys rare event sampling methods for weather and climate extremes",
-          "url": "https://arxiv.org/abs/2612.47291",
-          "meta": "arXiv physics.ao-ph",
-          "summary": "The review covers algorithms that concentrate model runs on extreme events and releases a shared code base."
-        },
-        {
-          "source": "arXiv",
-          "date": "2026-12-29",
-          "headline": "Portugal study proposes a year-round heat and cold health warning indicator",
-          "url": "https://arxiv.org/abs/2612.46489",
-          "meta": "arXiv stat.AP",
-          "summary": "The authors use temperature-mortality associations to update mainland Portugal's heat and cold warning systems into one high-resolution risk indicator."
+          "source": "NOAA CPC",
+          "date": "2026-12-28",
+          "headline": "CPC says eastern Pacific warming slowed or reversed in December",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+          "summary": "Sea surface temperatures warmed from spring through November before the trend stalled. CPC expects El Niño to persist through March-May 2027, with ENSO-neutral favoured from April-June."
         }
       ]
     },
     "industry": {
-      "items": []
+      "items": [
+        {
+          "date": "2026-12-29",
+          "title": "Orient Securities makes China's first interbank weather derivative trade",
+          "body_html": "Orient Securities <a href=\"https://www.artemis.bm/news/orient-securities-executes-chinas-first-interbank-weather-derivatives-transaction/\" target=\"_blank\" rel=\"noopener\">executed the first trade</a> referencing the Yangtze River Delta temperature index on the China Foreign Exchange Trade System, the first weather derivative by a Chinese securities firm in the interbank market. The index includes <a href=\"https://www.fow.com/insights/gfex-to-develop-temperature-index-futures-and-options\" target=\"_blank\" rel=\"noopener\">daily average temperature, cooling and heating indices</a>, so pricing these contracts needs degree-day forecasts for the region.",
+          "source_html": "<a href=\"https://www.artemis.bm/news/orient-securities-executes-chinas-first-interbank-weather-derivatives-transaction/\">Artemis</a>"
+        }
+      ]
     }
   }
 }
